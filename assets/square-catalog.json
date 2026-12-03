@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:52:32Z",
+  "updated": "2026-12-03T20:15:42Z",
   "store": "https://buccaneersalvage.square.site/",
   "count": 1235,
   "items": [
@@ -2320,6 +2320,7 @@
       ],
       "condition_id": "3000",
       "stock": 1,
+      "pickup_only": true,
       "part_numbers": [],
       "interchange": []
     },
@@ -110002,6 +110003,7 @@
       ],
       "condition_id": "3000",
       "stock": 1,
+      "pickup_only": true,
       "part_numbers": [],
       "interchange": [],
       "vehicles": []
@@ -162204,6 +162206,7 @@
       ],
       "condition_id": "7000",
       "stock": 1,
+      "pickup_only": true,
       "interchange": []
     },
     {
@@ -204773,5 +204776,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-03T19:52:32Z"
+  "fitment_built": "2026-12-03T20:15:42Z"
 }
