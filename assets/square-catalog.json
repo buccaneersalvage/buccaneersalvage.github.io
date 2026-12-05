@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T17:01:15Z",
+  "updated": "2026-12-05T03:23:57Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1237,
+  "count": 1236,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -107438,88 +107438,6 @@
       "interchange": []
     },
     {
-      "id": "54JOWHUTZLXVNFAVOW4FQPHS",
-      "name": "AP Exhaust 9235 Dual Port Flange NOS Exhaust 1986-1990 Ranger EG24812 GT79812",
-      "price": 26.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c8f101d8fd8ff5bf2bad6203e5b89ac07b7647a4/original.jpeg",
-      "url": "https://square.link/u/PRLQoWVX",
-      "category": "exhaust",
-      "checkout": true,
-      "variation_id": "STWPRNF4NUBU3CRRCE7IKEQM",
-      "part_numbers": [
-        "9235",
-        "EG24812",
-        "31395",
-        "60688",
-        "GT79812"
-      ],
-      "vehicles": [
-        "1986\u20131990 Ford Bronco II",
-        "1986\u20131990 Ford Ranger"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "9235",
-          "EG24812",
-          "31395",
-          "60688",
-          "GT79812"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 1986,
-            "year_to": 1990,
-            "make": "Ford",
-            "model": "Bronco II",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1986,
-            "year_to": 1990,
-            "make": "Ford",
-            "model": "Ranger",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1986\u20131990 Ford Bronco II",
-          "1986\u20131990 Ford Ranger"
-        ],
-        "raw_compat_rows": 207,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "398357222425",
-        "type": "Dual Port Flange",
-        "brand": "AP Exhaust",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exhaust & Emission Systems:Exhaust Gaskets",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "AP Exhaust 9235 Dual Port Flange NOS Exhaust 1986-1990 Ranger EG24812 GT79812"
-      },
-      "vehicle_count_raw": 207,
-      "ebay_item_id": "398357222425",
-      "ebay_type": "Dual Port Flange",
-      "ebay_brand": "AP Exhaust",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exhaust & Emission Systems:Exhaust Gaskets",
-      "images": [
-        "../assets/pdp-gallery/54JOWHUTZLXVNFAVOW4FQPHS/02.webp",
-        "../assets/pdp-gallery/54JOWHUTZLXVNFAVOW4FQPHS/03.webp",
-        "../assets/pdp-gallery/54JOWHUTZLXVNFAVOW4FQPHS/04.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
-    },
-    {
       "id": "OGFO2WBVACCZV6MHGVZAJOSJ",
       "name": "Borg Warner S-931 Front Headlight Switch 1984-1989 Daytona Direct NOS",
       "price": 31.99,
@@ -139125,7 +139043,6 @@
       ],
       "condition_id": "3000",
       "stock": 1,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -166134,7 +166051,6 @@
       ],
       "condition_id": "3000",
       "stock": 1,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -170971,7 +170887,6 @@
       ],
       "condition_id": "3000",
       "stock": 1,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -171313,7 +171228,6 @@
       ],
       "condition_id": "3000",
       "stock": 1,
-      "pickup_only": true,
       "interchange": []
     },
     {
@@ -185153,7 +185067,6 @@
       ],
       "condition_id": "3000",
       "stock": 1,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -199415,7 +199328,6 @@
       ],
       "condition_id": "3000",
       "stock": 1,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -204534,5 +204446,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-04T17:01:15Z"
+  "fitment_built": "2026-12-05T03:23:57Z"
 }
