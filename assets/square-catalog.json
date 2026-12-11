@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-05T03:23:57Z",
+  "updated": "2026-12-11T20:01:24Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1236,
+  "count": 1231,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -24280,84 +24280,6 @@
       "stock": 1
     },
     {
-      "id": "YUE4BUX4MHLAIFD7SJQHN3DT",
-      "name": "Carlson H5675 Front Disc Brake Hardware Kit Dodge Dakota Durango 00-02",
-      "price": 12.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d0ca8e40a3956b1792977c7efd465909fa4c7aab/original.jpeg",
-      "url": "https://square.link/u/HYLLH7d7",
-      "category": "brake",
-      "checkout": true,
-      "variation_id": "PWW75S2MOI7SBKRERY7ABEYK",
-      "part_numbers": [
-        "H5675",
-        "30044296A",
-        "117.67005"
-      ],
-      "vehicles": [
-        "2000\u20132002 Dodge Dakota",
-        "2000\u20132002 Dodge Durango"
-      ],
-      "fitment_source": "ebay_listing+carlson_specs",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "H5675",
-          "30044296A",
-          "117.67005"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 2000,
-            "year_to": 2002,
-            "make": "Dodge",
-            "model": "Dakota",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2000,
-            "year_to": 2002,
-            "make": "Dodge",
-            "model": "Durango",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "2000\u20132002 Dodge Dakota",
-          "2000\u20132002 Dodge Durango"
-        ],
-        "raw_compat_rows": 131,
-        "source": "ebay_listing+carlson_specs",
-        "confidence": "high",
-        "ebay_item_id": "398070091739",
-        "type": "Disc Brake Hardware Kit",
-        "brand": "Carlson",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Carlson H5675 Front Disc Brake Hardware Kit Dodge Dakota Durango 00-02"
-      },
-      "vehicle_count_raw": 131,
-      "ebay_item_id": "398070091739",
-      "ebay_type": "Disc Brake Hardware Kit",
-      "ebay_brand": "Carlson",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
-      "images": [
-        "../assets/pdp-gallery/YUE4BUX4MHLAIFD7SJQHN3DT/02.webp",
-        "../assets/pdp-gallery/YUE4BUX4MHLAIFD7SJQHN3DT/03.webp",
-        "../assets/pdp-gallery/YUE4BUX4MHLAIFD7SJQHN3DT/04.webp"
-      ],
-      "condition_id": "1000",
-      "stock": 1,
-      "interchange": []
-    },
-    {
       "id": "POHZLGDPPCTOZ4WXUWAQUGZE",
       "name": "Carlson H5677Q Front Disc Brake Pro Kit Ford Explorer Ranger B-Series 02-05 New",
       "price": 12.99,
@@ -36936,140 +36858,6 @@
       ],
       "condition_id": "1500",
       "stock": 2
-    },
-    {
-      "id": "OM7I4RJVT4BDE754HVILSGSO",
-      "name": "Bosch 3300 Premium Oil Filter NOS Ford Escort Aspire Chevy City Express 94-18",
-      "price": 12.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/479c161a2769fcc560a5654138af2246036e650c/original.jpeg",
-      "url": "https://square.link/u/hUxMP3yb",
-      "category": "filters",
-      "checkout": true,
-      "variation_id": "K5COYXCBW5N3XL4KZOESNNHL",
-      "part_numbers": [
-        "3300"
-      ],
-      "vehicles": [
-        "1996\u20132014 Chevrolet Express 1500",
-        "1996\u20132018 Chevrolet Express 2500",
-        "1996\u20132018 Chevrolet Express 3500",
-        "2009\u20132018 Chevrolet Express 4500",
-        "1994\u20131997 Ford Aspire",
-        "1994\u20132002 Ford Escort",
-        "2015\u20132018 Chevrolet City Express"
-      ],
-      "fitment_source": "ebay_listing+title",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "3300"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 2015,
-            "year_to": 2018,
-            "make": "Chevrolet",
-            "model": "City Express",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1996,
-            "year_to": 2014,
-            "make": "Chevrolet",
-            "model": "Express 1500",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 1996,
-            "year_to": 2018,
-            "make": "Chevrolet",
-            "model": "Express 2500",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 1996,
-            "year_to": 2018,
-            "make": "Chevrolet",
-            "model": "Express 3500",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 2009,
-            "year_to": 2018,
-            "make": "Chevrolet",
-            "model": "Express 4500",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 1994,
-            "year_to": 1997,
-            "make": "Ford",
-            "model": "Aspire",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1994,
-            "year_to": 2002,
-            "make": "Ford",
-            "model": "Escort",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1996\u20132014 Chevrolet Express 1500",
-          "1996\u20132018 Chevrolet Express 2500",
-          "1996\u20132018 Chevrolet Express 3500",
-          "2009\u20132018 Chevrolet Express 4500",
-          "1994\u20131997 Ford Aspire",
-          "1994\u20132002 Ford Escort",
-          "2015\u20132018 Chevrolet City Express"
-        ],
-        "raw_compat_rows": 91,
-        "source": "ebay_listing+title",
-        "confidence": "high",
-        "ebay_item_id": "398411821734",
-        "type": "Oil Filter",
-        "brand": "Bosch",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Oil Filters",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Bosch 3300 Premium Oil Filter NOS Ford Escort Aspire Chevy City Express 94-18"
-      },
-      "vehicle_count_raw": 91,
-      "ebay_item_id": "398411821734",
-      "ebay_type": "Oil Filter",
-      "ebay_brand": "Bosch",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Oil Filters",
-      "images": [
-        "../assets/pdp-gallery/OM7I4RJVT4BDE754HVILSGSO/02.webp",
-        "../assets/pdp-gallery/OM7I4RJVT4BDE754HVILSGSO/03.webp",
-        "../assets/pdp-gallery/OM7I4RJVT4BDE754HVILSGSO/04.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
     },
     {
       "id": "CBTIILXWV6EWPFJHFUOMAZHC",
@@ -63295,99 +63083,6 @@
         "../assets/pdp-gallery/TJGVJLO4F6BVZLZEVHBMBQC3/03.webp",
         "../assets/pdp-gallery/TJGVJLO4F6BVZLZEVHBMBQC3/04.webp",
         "../assets/pdp-gallery/TJGVJLO4F6BVZLZEVHBMBQC3/05.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1
-    },
-    {
-      "id": "CEEI3WBUDYMH7X2XJV7R4DB2",
-      "name": "1988-1992 KEM W3044 Distributor Cap NOS 2.2L Ford Probe Mazda 626 MX-6 FD-171",
-      "price": 14.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c7cb3f3dd30346031ad8eae03759d18cb495ff62/original.jpeg",
-      "url": "https://square.link/u/4taTEoO1",
-      "category": "ignition",
-      "checkout": true,
-      "variation_id": "LBBVULT7WUWLWLT2JJIXPV23",
-      "part_numbers": [
-        "W3044"
-      ],
-      "interchange": [
-        "Standard FD-171"
-      ],
-      "vehicles": [
-        "1989\u20131992 Ford Probe",
-        "1988\u20131992 Mazda 626",
-        "1988\u20131992 Mazda MX-6"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "W3044"
-        ],
-        "interchange": [
-          "Standard FD-171"
-        ],
-        "vehicles": [
-          {
-            "year_from": 1989,
-            "year_to": 1992,
-            "make": "Ford",
-            "model": "Probe",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1988,
-            "year_to": 1992,
-            "make": "Mazda",
-            "model": "626",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1988,
-            "year_to": 1992,
-            "make": "Mazda",
-            "model": "MX-6",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1989\u20131992 Ford Probe",
-          "1988\u20131992 Mazda 626",
-          "1988\u20131992 Mazda MX-6"
-        ],
-        "raw_compat_rows": 41,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "920138448170",
-        "type": "Distributor Cap",
-        "brand": "KEM",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Distributor Caps",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "1988-1992 KEM W3044 Distributor Cap NOS 2.2L Ford Probe Mazda 626 MX-6 FD-171"
-      },
-      "vehicle_count_raw": 41,
-      "ebay_item_id": "920138448170",
-      "ebay_type": "Distributor Cap",
-      "ebay_brand": "KEM",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Distributor Caps",
-      "images": [
-        "../assets/pdp-gallery/CEEI3WBUDYMH7X2XJV7R4DB2/02.webp",
-        "../assets/pdp-gallery/CEEI3WBUDYMH7X2XJV7R4DB2/03.webp",
-        "../assets/pdp-gallery/CEEI3WBUDYMH7X2XJV7R4DB2/04.webp",
-        "../assets/pdp-gallery/CEEI3WBUDYMH7X2XJV7R4DB2/05.webp",
-        "../assets/pdp-gallery/CEEI3WBUDYMH7X2XJV7R4DB2/06.webp",
-        "../assets/pdp-gallery/CEEI3WBUDYMH7X2XJV7R4DB2/07.webp"
       ],
       "condition_id": "1500",
       "stock": 1
@@ -101075,80 +100770,6 @@
       ],
       "condition_id": "1500",
       "stock": 1
-    },
-    {
-      "id": "X2ZXO6DC76YGNBQ363L6I23S",
-      "name": "Gates T115 Neoprene Timing Belt NOS Engine 1985-1994 Subaru XT Loyale 1800",
-      "price": 24.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f32281fd3f7e761ec284962cd1b7e626518fb2f5/original.jpeg",
-      "url": "https://square.link/u/m7c0LrIE",
-      "category": "driveline",
-      "checkout": true,
-      "variation_id": "GAWEFPJJNDHF7CCXAQF6EIAY",
-      "part_numbers": [
-        "T115"
-      ],
-      "vehicles": [
-        "1990\u20131994 Subaru Loyale",
-        "1985\u20131991 Subaru XT"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "T115"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 1990,
-            "year_to": 1994,
-            "make": "Subaru",
-            "model": "Loyale",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1985,
-            "year_to": 1991,
-            "make": "Subaru",
-            "model": "XT",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1990\u20131994 Subaru Loyale",
-          "1985\u20131991 Subaru XT"
-        ],
-        "raw_compat_rows": 25,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "920080374548",
-        "type": "Timing Belt",
-        "brand": "Gates",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Timing Components & Kits:Timing Belts",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Gates T115 Neoprene Timing Belt NOS Engine 1985-1994 Subaru XT Loyale 1800"
-      },
-      "vehicle_count_raw": 25,
-      "ebay_item_id": "920080374548",
-      "ebay_type": "Timing Belt",
-      "ebay_brand": "Gates",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Timing Components & Kits:Timing Belts",
-      "images": [
-        "../assets/pdp-gallery/X2ZXO6DC76YGNBQ363L6I23S/02.webp",
-        "../assets/pdp-gallery/X2ZXO6DC76YGNBQ363L6I23S/03.webp",
-        "../assets/pdp-gallery/X2ZXO6DC76YGNBQ363L6I23S/04.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
     },
     {
       "id": "YQ7JJSUOBFZBESSMYSRD65TU",
@@ -139227,54 +138848,6 @@
       "condition_id": "1500",
       "stock": 1,
       "interchange": []
-    },
-    {
-      "id": "J4AK7OFXZBJFJMC3QCALNJRS",
-      "name": "Dryer Gas Valve Solenoid 25M16V Type 780 12VDC Vintage",
-      "price": 19.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/17c4380d4920b3295bacb6a2b96d8ca17851913a/original.jpeg",
-      "url": "https://square.link/u/REhYsXh4",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "4J6SBIR3CSMC5JCX2JJC2CJB",
-      "part_numbers": [
-        "25M16V"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "medium",
-      "fitment": {
-        "part_numbers": [
-          "25M16V"
-        ],
-        "interchange": [],
-        "vehicles": [],
-        "vehicle_labels": [],
-        "raw_compat_rows": 0,
-        "source": "ebay_listing",
-        "confidence": "medium",
-        "ebay_item_id": "398444062591",
-        "type": "Gas Valve",
-        "brand": "Unbranded",
-        "ebay_category": "Home & Garden:Major Appliances:Major Appliances Parts & Accessories:Washer & Dryer Parts",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Dryer Gas Valve Solenoid 25M16V Type 780 12VDC Vintage"
-      },
-      "vehicle_count_raw": 0,
-      "ebay_item_id": "398444062591",
-      "ebay_type": "Gas Valve",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Home & Garden:Major Appliances:Major Appliances Parts & Accessories:Washer & Dryer Parts",
-      "images": [
-        "../assets/pdp-gallery/J4AK7OFXZBJFJMC3QCALNJRS/02.webp",
-        "../assets/pdp-gallery/J4AK7OFXZBJFJMC3QCALNJRS/03.webp",
-        "../assets/pdp-gallery/J4AK7OFXZBJFJMC3QCALNJRS/04.webp",
-        "../assets/pdp-gallery/J4AK7OFXZBJFJMC3QCALNJRS/05.webp"
-      ],
-      "condition_id": "3000",
-      "stock": 1,
-      "interchange": [],
-      "vehicles": []
     },
     {
       "id": "NIDNGHN2VFKTNZP3GMZ6XO3T",
@@ -204446,5 +204019,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-05T03:23:57Z"
+  "fitment_built": "2026-12-11T20:01:24Z"
 }
