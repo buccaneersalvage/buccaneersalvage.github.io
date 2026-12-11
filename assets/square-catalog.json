@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11T20:01:24Z",
+  "updated": "2026-12-11T21:01:29Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1231,
+  "count": 1232,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -100770,6 +100770,80 @@
       ],
       "condition_id": "1500",
       "stock": 1
+    },
+    {
+      "id": "X2ZXO6DC76YGNBQ363L6I23S",
+      "name": "Gates T115 Neoprene Timing Belt NOS Engine 1985-1994 Subaru XT Loyale 1800",
+      "price": 24.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f32281fd3f7e761ec284962cd1b7e626518fb2f5/original.jpeg",
+      "url": "https://square.link/u/zX8KAOaL",
+      "category": "driveline",
+      "checkout": true,
+      "variation_id": "GAWEFPJJNDHF7CCXAQF6EIAY",
+      "ebay_item_id": "920080374548",
+      "condition_id": "1500",
+      "stock": 1,
+      "part_numbers": [
+        "T115"
+      ],
+      "interchange": [],
+      "vehicles": [
+        "1990\u20131994 Subaru Loyale",
+        "1985\u20131991 Subaru XT"
+      ],
+      "vehicle_count_raw": 25,
+      "ebay_type": "Timing Belt",
+      "ebay_brand": "Gates",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Timing Components & Kits:Timing Belts",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "high",
+      "fitment": {
+        "part_numbers": [
+          "T115"
+        ],
+        "interchange": [],
+        "vehicles": [
+          {
+            "year_from": 1990,
+            "year_to": 1994,
+            "make": "Subaru",
+            "model": "Loyale",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1985,
+            "year_to": 1991,
+            "make": "Subaru",
+            "model": "XT",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "1990\u20131994 Subaru Loyale",
+          "1985\u20131991 Subaru XT"
+        ],
+        "raw_compat_rows": 25,
+        "source": "ebay_listing",
+        "confidence": "high",
+        "ebay_item_id": "920080374548",
+        "type": "Timing Belt",
+        "brand": "Gates",
+        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Timing Components & Kits:Timing Belts",
+        "ebay_category_id": "262134",
+        "fetched": true,
+        "fetch_title": "Gates T115 Neoprene Timing Belt NOS Engine 1985-1994 Subaru XT Loyale 1800"
+      },
+      "images": [
+        "../assets/pdp-gallery/X2ZXO6DC76YGNBQ363L6I23S/02.webp",
+        "../assets/pdp-gallery/X2ZXO6DC76YGNBQ363L6I23S/03.webp",
+        "../assets/pdp-gallery/X2ZXO6DC76YGNBQ363L6I23S/04.webp"
+      ]
     },
     {
       "id": "YQ7JJSUOBFZBESSMYSRD65TU",
@@ -204019,5 +204093,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-11T20:01:24Z"
+  "fitment_built": "2026-12-11T21:01:29Z"
 }
