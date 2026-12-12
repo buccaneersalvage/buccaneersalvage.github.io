@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T14:36:59Z",
+  "updated": "2026-12-12T15:03:57Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1257,
+  "count": 1259,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -83914,7 +83914,7 @@
     },
     {
       "id": "N7N7EJKSGUVQJ7KAWTH4VSUP",
-      "name": "Standard CH409 Distributor Cap NOS V8 61-93 Dodge D100 D150 D200 D300 Chrysler",
+      "name": "Standard CH409 Distributor Cap NOS V8 66-95 Dodge Charger Challenger Ramcharger",
       "price": 21.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/59033d72157dcd2f8e3236c7ff3f0079788cc58c/original.jpeg",
       "url": "https://square.link/u/miBBgpad",
@@ -83932,21 +83932,29 @@
         "Kem 1932"
       ],
       "vehicles": [
-        "1975\u20131989 Dodge D100",
-        "1977\u20131993 Dodge D150",
-        "1975\u20131980 Dodge D200",
-        "1975\u20131980 Dodge D300",
+        "1970\u20131974 Dodge Challenger",
+        "1966\u20131978 Dodge Charger",
+        "1974\u20131995 Dodge Ramcharger",
         "1962\u20131971 Chrysler 300",
-        "1975\u20131983 Chrysler Cordoba",
         "1983\u20131989 Chrysler Fifth Avenue",
-        "1961\u20131975 Chrysler Imperial",
+        "1961\u20131983 Chrysler Imperial",
+        "1977\u20131982 Chrysler LeBaron",
         "1962\u20131982 Chrysler New Yorker",
-        "1962\u20131981 Chrysler Newport",
-        "1959 Chrysler Windsor",
-        "1963\u20131964 Dodge 330",
-        "1970\u20131976 Plymouth Duster"
+        "1961\u20131981 Chrysler Newport",
+        "1961\u20131981 Chrysler Town & Country",
+        "1989\u20131993 Dodge Dakota",
+        "1960\u20131976 Dodge Dart",
+        "1978\u20131982 Dodge Magnum",
+        "1968 Dodge P375",
+        "1972\u20131974 Dodge R300",
+        "1964\u20131974 Plymouth Barracuda",
+        "1959\u20131970 Plymouth Belvedere",
+        "1970\u20131976 Plymouth Duster",
+        "1967\u20131971 Plymouth GTX",
+        "1968\u20131975 Plymouth Road Runner",
+        "1964\u20131976 Plymouth Valiant"
       ],
-      "fitment_source": "ebay_listing+title",
+      "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -83971,16 +83979,6 @@
             "trim_count": null
           },
           {
-            "year_from": 1975,
-            "year_to": 1983,
-            "make": "Chrysler",
-            "model": "Cordoba",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
             "year_from": 1983,
             "year_to": 1989,
             "make": "Chrysler",
@@ -83992,9 +83990,19 @@
           },
           {
             "year_from": 1961,
-            "year_to": 1975,
+            "year_to": 1983,
             "make": "Chrysler",
             "model": "Imperial",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1982,
+            "make": "Chrysler",
+            "model": "LeBaron",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
@@ -84011,7 +84019,7 @@
             "trim_count": null
           },
           {
-            "year_from": 1962,
+            "year_from": 1961,
             "year_to": 1981,
             "make": "Chrysler",
             "model": "Newport",
@@ -84021,63 +84029,113 @@
             "trim_count": null
           },
           {
-            "year_from": 1959,
-            "year_to": 1959,
+            "year_from": 1961,
+            "year_to": 1981,
             "make": "Chrysler",
-            "model": "Windsor",
+            "model": "Town & Country",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
             "trim_count": null
           },
           {
-            "year_from": 1963,
-            "year_to": 1964,
+            "year_from": 1970,
+            "year_to": 1974,
             "make": "Dodge",
-            "model": "330",
+            "model": "Challenger",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
             "trim_count": null
           },
           {
-            "year_from": 1975,
-            "year_to": 1989,
+            "year_from": 1966,
+            "year_to": 1978,
             "make": "Dodge",
-            "model": "D100",
+            "model": "Charger",
             "notes": "",
-            "source": "title",
-            "confidence": "low",
+            "source": "ebay_compat",
+            "confidence": "high",
             "trim_count": null
           },
           {
-            "year_from": 1977,
+            "year_from": 1989,
             "year_to": 1993,
             "make": "Dodge",
-            "model": "D150",
+            "model": "Dakota",
             "notes": "",
-            "source": "title",
-            "confidence": "low",
+            "source": "ebay_compat",
+            "confidence": "high",
             "trim_count": null
           },
           {
-            "year_from": 1975,
-            "year_to": 1980,
+            "year_from": 1960,
+            "year_to": 1976,
             "make": "Dodge",
-            "model": "D200",
+            "model": "Dart",
             "notes": "",
-            "source": "title",
-            "confidence": "low",
+            "source": "ebay_compat",
+            "confidence": "high",
             "trim_count": null
           },
           {
-            "year_from": 1975,
-            "year_to": 1980,
+            "year_from": 1978,
+            "year_to": 1982,
             "make": "Dodge",
-            "model": "D300",
+            "model": "Magnum",
             "notes": "",
-            "source": "title",
-            "confidence": "low",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1968,
+            "make": "Dodge",
+            "model": "P375",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1972,
+            "year_to": 1974,
+            "make": "Dodge",
+            "model": "R300",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1974,
+            "year_to": 1995,
+            "make": "Dodge",
+            "model": "Ramcharger",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1964,
+            "year_to": 1974,
+            "make": "Plymouth",
+            "model": "Barracuda",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1959,
+            "year_to": 1970,
+            "make": "Plymouth",
+            "model": "Belvedere",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
             "trim_count": null
           },
           {
@@ -84089,25 +84147,63 @@
             "source": "ebay_compat",
             "confidence": "high",
             "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1971,
+            "make": "Plymouth",
+            "model": "GTX",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1975,
+            "make": "Plymouth",
+            "model": "Road Runner",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1964,
+            "year_to": 1976,
+            "make": "Plymouth",
+            "model": "Valiant",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
           }
         ],
         "vehicle_labels": [
-          "1975\u20131989 Dodge D100",
-          "1977\u20131993 Dodge D150",
-          "1975\u20131980 Dodge D200",
-          "1975\u20131980 Dodge D300",
+          "1970\u20131974 Dodge Challenger",
+          "1966\u20131978 Dodge Charger",
+          "1974\u20131995 Dodge Ramcharger",
           "1962\u20131971 Chrysler 300",
-          "1975\u20131983 Chrysler Cordoba",
           "1983\u20131989 Chrysler Fifth Avenue",
-          "1961\u20131975 Chrysler Imperial",
+          "1961\u20131983 Chrysler Imperial",
+          "1977\u20131982 Chrysler LeBaron",
           "1962\u20131982 Chrysler New Yorker",
-          "1962\u20131981 Chrysler Newport",
-          "1959 Chrysler Windsor",
-          "1963\u20131964 Dodge 330",
-          "1970\u20131976 Plymouth Duster"
+          "1961\u20131981 Chrysler Newport",
+          "1961\u20131981 Chrysler Town & Country",
+          "1989\u20131993 Dodge Dakota",
+          "1960\u20131976 Dodge Dart",
+          "1978\u20131982 Dodge Magnum",
+          "1968 Dodge P375",
+          "1972\u20131974 Dodge R300",
+          "1964\u20131974 Plymouth Barracuda",
+          "1959\u20131970 Plymouth Belvedere",
+          "1970\u20131976 Plymouth Duster",
+          "1967\u20131971 Plymouth GTX",
+          "1968\u20131975 Plymouth Road Runner",
+          "1964\u20131976 Plymouth Valiant"
         ],
-        "raw_compat_rows": 775,
-        "source": "ebay_listing+title",
+        "raw_compat_rows": 1888,
+        "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398357239925",
         "type": "Distributor Cap",
@@ -84115,9 +84211,9 @@
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Distributor Caps",
         "ebay_category_id": "262180",
         "fetched": true,
-        "fetch_title": "Standard CH409 Distributor Cap NOS V8 61-93 Dodge D100 D150 D200 D300 Chrysler"
+        "fetch_title": "Standard CH409 Distributor Cap NOS V8 66-95 Dodge Charger Challenger Ramcharger"
       },
-      "vehicle_count_raw": 775,
+      "vehicle_count_raw": 1888,
       "ebay_item_id": "398357239925",
       "ebay_type": "Distributor Cap",
       "ebay_brand": "Standard",
@@ -97395,7 +97491,7 @@
         "../assets/pdp-gallery/KSBTUH6GYOSCQJLEI4YPXAIQ/06.webp"
       ],
       "condition_id": "1500",
-      "stock": 1,
+      "stock": 2,
       "interchange": []
     },
     {
@@ -132466,7 +132562,7 @@
         "../assets/pdp-gallery/VN5D5KT2E2VIJEHNTWNNPXKK/04.webp"
       ],
       "condition_id": "1500",
-      "stock": 1
+      "stock": 2
     },
     {
       "id": "SGDHQRXB3KZXOVKZ7EBJ2ZU4",
@@ -159188,21 +159284,12 @@
       "category": "other",
       "checkout": true,
       "variation_id": "IOI6GGQYBMQRRWUGJIYDZLGN",
-      "ebay_item_id": "920247465822",
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "555970"
       ],
-      "interchange": [],
       "vehicles": [
         "GM"
       ],
-      "vehicle_count_raw": 1,
-      "ebay_type": "Glove Box Catch/Latch Assembly",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Interior Parts & Accessories:Dash Panels & Glove Boxes:Glove Boxes, Doors & Latches",
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
       "fitment": {
@@ -159236,6 +159323,15 @@
         "fetched": true,
         "fetch_title": "General Motors 555970 Glove Box Door Lock Case Latch Assembly NOS Black GM OEM"
       },
+      "vehicle_count_raw": 1,
+      "ebay_item_id": "920247465822",
+      "ebay_type": "Glove Box Catch/Latch Assembly",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Interior Parts & Accessories:Dash Panels & Glove Boxes:Glove Boxes, Doors & Latches",
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": [],
       "images": []
     },
     {
@@ -159247,21 +159343,12 @@
       "category": "other",
       "checkout": true,
       "variation_id": "4734D5YNQIGIF55H43CDKKZW",
-      "ebay_item_id": "920247482759",
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "9655646"
       ],
-      "interchange": [],
       "vehicles": [
         "GM"
       ],
-      "vehicle_count_raw": 1,
-      "ebay_type": "Door Hinge Pin",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Doors, Trunk Lids & Hatches:Lift Supports, Latches, Hinges & Additional Parts",
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
       "fitment": {
@@ -159295,10 +159382,19 @@
         "fetched": true,
         "fetch_title": "General Motors 9655646 Front Door Upper Hinge Pin NOS Genuine GM OEM Obsolete"
       },
+      "vehicle_count_raw": 1,
+      "ebay_item_id": "920247482759",
+      "ebay_type": "Door Hinge Pin",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Doors, Trunk Lids & Hatches:Lift Supports, Latches, Hinges & Additional Parts",
       "images": [
         "../assets/pdp-gallery/B4OSEGBJEJHL6IKONKEX4LIX/02.webp",
         "../assets/pdp-gallery/B4OSEGBJEJHL6IKONKEX4LIX/03.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": []
     },
     {
       "id": "OLBHPBPDZQJ56VREPWWYQ6VX",
@@ -160508,9 +160604,9 @@
     {
       "id": "Z4K7VWM5F2UVK4LAD4TCIMHI",
       "name": "GM 20194374 Lock Case and Rotor NOS General Motors Genuine OEM Gr 10.266 Silver",
-      "price": 32.99,
+      "price": 22.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/088253cc4df821b8b4e538423594457c695466bf/original.jpeg",
-      "url": "https://square.link/u/er4GBRAM",
+      "url": "https://square.link/u/B9Il27Ln",
       "category": "other",
       "checkout": true,
       "variation_id": "FJQBZYGZXH6UYOXTR23KQ6D6",
@@ -166873,6 +166969,54 @@
       "interchange": []
     },
     {
+      "id": "F2PADI5236SVJHONV4A5BJT5",
+      "name": "Innova 3300A Digital Multimeter Hands-Free DMM Tester Volt Ohm Meter NOS",
+      "price": 20.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0ab2b8d7fbfa4e10f19616f6989c647b8626a580/original.jpeg",
+      "url": "https://square.link/u/hgUuGQdE",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "2S4VMFHNZTMRDE76RW4E654K",
+      "ebay_item_id": "920247519643",
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "3300A"
+      ],
+      "interchange": [],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Digital Multimeter",
+      "ebay_brand": "Innova",
+      "ebay_category": "Business & Industrial:Test, Measurement & Inspection:Test Meters & Detectors:Multimeters",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [
+          "3300A"
+        ],
+        "interchange": [],
+        "vehicles": [],
+        "vehicle_labels": [],
+        "raw_compat_rows": 0,
+        "source": "ebay_listing",
+        "confidence": "medium",
+        "ebay_item_id": "920247519643",
+        "type": "Digital Multimeter",
+        "brand": "Innova",
+        "ebay_category": "Business & Industrial:Test, Measurement & Inspection:Test Meters & Detectors:Multimeters",
+        "ebay_category_id": "58277",
+        "fetched": true,
+        "fetch_title": "Innova 3300A Digital Multimeter Hands-Free DMM Tester Volt Ohm Meter NOS"
+      },
+      "images": [
+        "../assets/pdp-gallery/F2PADI5236SVJHONV4A5BJT5/02.webp",
+        "../assets/pdp-gallery/F2PADI5236SVJHONV4A5BJT5/03.webp",
+        "../assets/pdp-gallery/F2PADI5236SVJHONV4A5BJT5/04.webp"
+      ]
+    },
+    {
       "id": "ZXALW2LYZ4CTQHO7J7INXLHW",
       "name": "Insignia 40-T95011-M9224C Main Board NS32-FEFL26 T95011 TP.MS3553W Power Board",
       "price": 34.99,
@@ -172943,19 +173087,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "DTP457E7YUQTOVYTZXJVG3UN",
-      "ebay_item_id": "920247458846",
-      "condition_id": "3000",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "M24FB"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Microwave Magnetron",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Microwave Parts",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -172976,6 +173110,16 @@
         "fetched": true,
         "fetch_title": "M24FB-610A Microwave Oven Magnetron Tube Pulled From Working Microwave Used"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920247458846",
+      "ebay_type": "Microwave Magnetron",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Microwave Parts",
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": [],
+      "vehicles": [],
       "images": []
     },
     {
@@ -184541,6 +184685,57 @@
       ],
       "condition_id": "1500",
       "stock": 1
+    },
+    {
+      "id": "RLCR46BKBAP7MBCI7B2QI53W",
+      "name": "Perfection CF491 Clutch Disc 10-3/8\" NOS 10 Spline 1-3/8\" Shaft Made in USA",
+      "price": 89.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9792acd9112440bff9351e727ed882eaad19c8b1/original.jpeg",
+      "url": "https://square.link/u/axutAUTh",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "7QZZ3T524VLNANZU46N6M7OP",
+      "ebay_item_id": "920247543745",
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "CF491"
+      ],
+      "interchange": [],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Clutch Friction Disc",
+      "ebay_brand": "Perfection",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [
+          "CF491"
+        ],
+        "interchange": [],
+        "vehicles": [],
+        "vehicle_labels": [],
+        "raw_compat_rows": 0,
+        "source": "ebay_listing",
+        "confidence": "medium",
+        "ebay_item_id": "920247543745",
+        "type": "Clutch Friction Disc",
+        "brand": "Perfection",
+        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
+        "ebay_category_id": "262087",
+        "fetched": true,
+        "fetch_title": "Perfection CF491 Clutch Disc 10-3/8\" NOS 10 Spline 1-3/8\" Shaft Made in USA"
+      },
+      "images": [
+        "../assets/pdp-gallery/RLCR46BKBAP7MBCI7B2QI53W/02.webp",
+        "../assets/pdp-gallery/RLCR46BKBAP7MBCI7B2QI53W/03.webp",
+        "../assets/pdp-gallery/RLCR46BKBAP7MBCI7B2QI53W/04.webp",
+        "../assets/pdp-gallery/RLCR46BKBAP7MBCI7B2QI53W/05.webp",
+        "../assets/pdp-gallery/RLCR46BKBAP7MBCI7B2QI53W/06.webp",
+        "../assets/pdp-gallery/RLCR46BKBAP7MBCI7B2QI53W/07.webp"
+      ]
     },
     {
       "id": "M62NMO67GI7R7RKWLOZDP5RP",
@@ -206681,19 +206876,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "V2PH4OOEJ33RX3Z55CC67X4H",
-      "ebay_item_id": "920247463347",
-      "condition_id": "3000",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "3352004C"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Washer Timer",
-      "ebay_brand": "Whirlpool",
-      "ebay_category": "Home & Garden:Major Appliances:Major Appliances Parts & Accessories:Washer & Dryer Parts",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -206714,6 +206899,16 @@
         "fetched": true,
         "fetch_title": "Whirlpool FSP 3352004C Washing Machine Washer Timer Control Used Genuine OEM"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920247463347",
+      "ebay_type": "Washer Timer",
+      "ebay_brand": "Whirlpool",
+      "ebay_category": "Home & Garden:Major Appliances:Major Appliances Parts & Accessories:Washer & Dryer Parts",
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": [],
+      "vehicles": [],
       "images": []
     },
     {
@@ -206911,5 +207106,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-12T14:36:59Z"
+  "fitment_built": "2026-12-12T15:03:57Z"
 }
