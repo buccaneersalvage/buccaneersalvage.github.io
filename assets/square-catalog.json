@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T21:03:10Z",
+  "updated": "2026-12-12T22:03:06Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1258,
+  "count": 1260,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -123941,6 +123941,80 @@
       "interchange": []
     },
     {
+      "id": "UUYUCPLUPMCWBK2J4WDKLULK",
+      "name": "1991-1996 General Motors 10150385 Door Lock Switch NOS Chevrolet Beretta Corsica",
+      "price": 19.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b0b84ca8ae4c666630b40359f45f696ee129eb03/original.jpeg",
+      "url": "https://square.link/u/7ICFIaCP",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "EF7NNHZ5RRORUOL4MV3GHTZE",
+      "ebay_item_id": "920248497344",
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "10150385"
+      ],
+      "interchange": [],
+      "vehicles": [
+        "1991\u20131996 Chevrolet Beretta",
+        "1991\u20131996 Chevrolet Corsica"
+      ],
+      "vehicle_count_raw": 45,
+      "ebay_type": "Door Lock Switch Assembly",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Interior Parts & Accessories:Switches & Controls",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "high",
+      "fitment": {
+        "part_numbers": [
+          "10150385"
+        ],
+        "interchange": [],
+        "vehicles": [
+          {
+            "year_from": 1991,
+            "year_to": 1996,
+            "make": "Chevrolet",
+            "model": "Beretta",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1991,
+            "year_to": 1996,
+            "make": "Chevrolet",
+            "model": "Corsica",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "1991\u20131996 Chevrolet Beretta",
+          "1991\u20131996 Chevrolet Corsica"
+        ],
+        "raw_compat_rows": 45,
+        "source": "ebay_listing",
+        "confidence": "high",
+        "ebay_item_id": "920248497344",
+        "type": "Door Lock Switch Assembly",
+        "brand": "General Motors",
+        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Interior Parts & Accessories:Switches & Controls",
+        "ebay_category_id": "50459",
+        "fetched": true,
+        "fetch_title": "1991-1996 General Motors 10150385 Door Lock Switch NOS Chevrolet Beretta Corsica"
+      },
+      "images": [
+        "../assets/pdp-gallery/UUYUCPLUPMCWBK2J4WDKLULK/02.webp",
+        "../assets/pdp-gallery/UUYUCPLUPMCWBK2J4WDKLULK/03.webp"
+      ]
+    },
+    {
       "id": "XIPEJCXZRTJH42IH2M37AHLN",
       "name": "1991-1999 4T60-E 4T60E Transaxle Oil Pan Gasket NOS Replaces GM 8676250",
       "price": 23.99,
@@ -160106,6 +160180,106 @@
       ],
       "condition_id": "3000",
       "stock": 1
+    },
+    {
+      "id": "3JY6OCSF5ULF3K334X4TZTFJ",
+      "name": "GM 15551470 Wheel Lug Nut NOS Genuine OEM 1990 Chevrolet C1500 K1500 C2500 K2500",
+      "price": 12.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2358e3e76048b030df65d7bb94c18109cd7e16a7/original.jpeg",
+      "url": "https://square.link/u/n4byK0SS",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "AD2QZ5VIAWLPJ2FU7KRGT2JG",
+      "ebay_item_id": "920248499666",
+      "condition_id": "1500",
+      "stock": 3,
+      "pickup_only": true,
+      "part_numbers": [
+        "15551470"
+      ],
+      "interchange": [],
+      "vehicles": [
+        "1990 Chevrolet C1500",
+        "1990 Chevrolet C2500",
+        "1990 Chevrolet K1500",
+        "1990 Chevrolet K2500"
+      ],
+      "vehicle_count_raw": 60,
+      "ebay_type": "Wheel Lug Nut",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Wheels, Tires & Parts:Wheel Nuts, Bolts & Studs",
+      "fitment_source": "ebay_listing+title",
+      "fitment_confidence": "high",
+      "fitment": {
+        "part_numbers": [
+          "15551470"
+        ],
+        "interchange": [],
+        "vehicles": [
+          {
+            "year_from": 1990,
+            "year_to": 1990,
+            "make": "Chevrolet",
+            "model": "C1500",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1990,
+            "year_to": 1990,
+            "make": "Chevrolet",
+            "model": "C2500",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1990,
+            "year_to": 1990,
+            "make": "Chevrolet",
+            "model": "K1500",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 1990,
+            "year_to": 1990,
+            "make": "Chevrolet",
+            "model": "K2500",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "1990 Chevrolet C1500",
+          "1990 Chevrolet C2500",
+          "1990 Chevrolet K1500",
+          "1990 Chevrolet K2500"
+        ],
+        "raw_compat_rows": 60,
+        "source": "ebay_listing+title",
+        "confidence": "high",
+        "ebay_item_id": "920248499666",
+        "type": "Wheel Lug Nut",
+        "brand": "General Motors",
+        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Wheels, Tires & Parts:Wheel Nuts, Bolts & Studs",
+        "ebay_category_id": "33749",
+        "fetched": true,
+        "fetch_title": "GM 15551470 Wheel Lug Nut NOS Genuine OEM 1990 Chevrolet C1500 K1500 C2500 K2500"
+      },
+      "images": [
+        "../assets/pdp-gallery/3JY6OCSF5ULF3K334X4TZTFJ/02.webp",
+        "../assets/pdp-gallery/3JY6OCSF5ULF3K334X4TZTFJ/03.webp",
+        "../assets/pdp-gallery/3JY6OCSF5ULF3K334X4TZTFJ/04.webp",
+        "../assets/pdp-gallery/3JY6OCSF5ULF3K334X4TZTFJ/05.webp"
+      ]
     },
     {
       "id": "YYBJTRXR7SGFO75GIYJJ3QHF",
@@ -207044,5 +207218,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-12T21:03:10Z"
+  "fitment_built": "2026-12-12T22:03:06Z"
 }
