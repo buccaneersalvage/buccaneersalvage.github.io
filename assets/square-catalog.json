@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T03:00:49Z",
+  "updated": "2026-12-12T04:00:45Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1237,
+  "count": 1238,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -160107,6 +160107,68 @@
       "interchange": []
     },
     {
+      "id": "US7GIXPBWBWFTXGCKJLFLT4V",
+      "name": "GM 3989348 Valve Cover Grommet NOS Genuine General Motors OEM Sold Each",
+      "price": 15.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/267c7c14ab12eca469027270133e22c0bd544681/original.jpeg",
+      "url": "https://square.link/u/Du3mFHNy",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "4I2Y4KOJOHYKJEFB7XXKSLKK",
+      "ebay_item_id": "920245923039",
+      "condition_id": "1500",
+      "stock": 7,
+      "part_numbers": [
+        "3989348"
+      ],
+      "interchange": [],
+      "vehicles": [
+        "GM"
+      ],
+      "vehicle_count_raw": 1,
+      "ebay_type": "Valve Cover Grommet",
+      "ebay_brand": "GM",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Valvetrain Components:Rocker & Valve Covers",
+      "fitment_source": "ebay_listing+title",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [
+          "3989348"
+        ],
+        "interchange": [],
+        "vehicles": [
+          {
+            "year_from": null,
+            "year_to": null,
+            "make": "GM",
+            "model": "",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "GM"
+        ],
+        "raw_compat_rows": 1,
+        "source": "ebay_listing+title",
+        "confidence": "medium",
+        "ebay_item_id": "920245923039",
+        "type": "Valve Cover Grommet",
+        "brand": "GM",
+        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Valvetrain Components:Rocker & Valve Covers",
+        "ebay_category_id": "33627",
+        "fetched": true,
+        "fetch_title": "GM 3989348 Valve Cover Grommet NOS Genuine General Motors OEM Sold Each"
+      },
+      "images": [
+        "../assets/pdp-gallery/US7GIXPBWBWFTXGCKJLFLT4V/02.webp",
+        "../assets/pdp-gallery/US7GIXPBWBWFTXGCKJLFLT4V/03.webp",
+        "../assets/pdp-gallery/US7GIXPBWBWFTXGCKJLFLT4V/04.webp"
+      ]
+    },
+    {
       "id": "62Y6XUVP2RHYQ5L4RPXRIWFX",
       "name": "GM 4L60E 4L65E Transmission Oil Pan Stamped Steel 16 Bolt 93-07 Silverado Tahoe",
       "price": 22.99,
@@ -161112,17 +161174,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "WR7CATWUU5L7WUACPQZGFHBX",
-      "ebay_item_id": "920245746287",
-      "condition_id": "3000",
-      "stock": 1,
-      "pickup_only": true,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Emblem",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Collectibles:Transportation:Automobilia:Hood Ornaments & Emblems",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -161141,12 +161192,22 @@
         "fetched": true,
         "fetch_title": "GT Emblem Pair Chrome Badge Used Vintage Stud Mount GT Letters Nameplate 2 Piece"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920245746287",
+      "ebay_type": "Emblem",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Collectibles:Transportation:Automobilia:Hood Ornaments & Emblems",
       "images": [
         "../assets/pdp-gallery/IWOURUNERVT6L3REFGHTTY5S/02.webp",
         "../assets/pdp-gallery/IWOURUNERVT6L3REFGHTTY5S/03.webp",
         "../assets/pdp-gallery/IWOURUNERVT6L3REFGHTTY5S/04.webp",
         "../assets/pdp-gallery/IWOURUNERVT6L3REFGHTTY5S/05.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "QDIFDITJJPYFABNL67CWRHTU",
@@ -170782,17 +170843,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "EPDVAAWTO5H7C2FALSFNOBFS",
-      "ebay_item_id": "920245747766",
-      "condition_id": "3000",
-      "stock": 1,
-      "pickup_only": true,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Emblem",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Collectibles:Transportation:Automobilia:Hood Ornaments & Emblems",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -170811,6 +170861,11 @@
         "fetched": true,
         "fetch_title": "Limited Script Emblem Pair Vintage Chrome Cursive Nameplate Badge Set Used"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920245747766",
+      "ebay_type": "Emblem",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Collectibles:Transportation:Automobilia:Hood Ornaments & Emblems",
       "images": [
         "../assets/pdp-gallery/D76FHEPKEJOWVR74DC7WM6EE/02.webp",
         "../assets/pdp-gallery/D76FHEPKEJOWVR74DC7WM6EE/03.webp",
@@ -170818,7 +170873,12 @@
         "../assets/pdp-gallery/D76FHEPKEJOWVR74DC7WM6EE/05.webp",
         "../assets/pdp-gallery/D76FHEPKEJOWVR74DC7WM6EE/06.webp",
         "../assets/pdp-gallery/D76FHEPKEJOWVR74DC7WM6EE/07.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "NQLHK4JLMNADV5YMD27ISSK4",
@@ -200738,16 +200798,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "Z76PE2OIREISJOPIR7VZ7NNA",
-      "ebay_item_id": "920245744933",
-      "condition_id": "3000",
-      "stock": 1,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Emblem",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Collectibles:Transportation:Automobilia:Hood Ornaments & Emblems",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -200766,10 +200816,20 @@
         "fetched": true,
         "fetch_title": "V6 3.2 Litre Emblem Pair Used Vintage Chrome Badge Nameplate 3.2L V6 Stud Mount"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920245744933",
+      "ebay_type": "Emblem",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Collectibles:Transportation:Automobilia:Hood Ornaments & Emblems",
       "images": [
         "../assets/pdp-gallery/Q5J4K6S323BAKNSYLGKYRDDY/02.webp",
         "../assets/pdp-gallery/Q5J4K6S323BAKNSYLGKYRDDY/03.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "4RWXJXZFRLRGR4Q3L5AML436",
@@ -200827,19 +200887,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "4PPMQVG3KOHGBEAYGVGPUVPX",
-      "ebay_item_id": "920245755170",
-      "condition_id": "3000",
-      "stock": 1,
-      "pickup_only": true,
-      "part_numbers": [],
-      "interchange": [],
       "vehicles": [
         "Chevrolet Vega"
       ],
-      "vehicle_count_raw": 1,
-      "ebay_type": "Emblem",
-      "ebay_brand": "Chevrolet",
-      "ebay_category": "Collectibles:Transportation:Automobilia:Hood Ornaments & Emblems",
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
       "fitment": {
@@ -200871,10 +200921,19 @@
         "fetched": true,
         "fetch_title": "Vega By Chevrolet Emblem Chrome Badge Used Vintage Chevy Vega Nameplate Logo"
       },
+      "vehicle_count_raw": 1,
+      "ebay_item_id": "920245755170",
+      "ebay_type": "Emblem",
+      "ebay_brand": "Chevrolet",
+      "ebay_category": "Collectibles:Transportation:Automobilia:Hood Ornaments & Emblems",
       "images": [
         "../assets/pdp-gallery/LVRFMGWF3TANPUWMCUNO3NLT/02.webp",
         "../assets/pdp-gallery/LVRFMGWF3TANPUWMCUNO3NLT/03.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": []
     },
     {
       "id": "4IWVMECZEMO5R5Z57FJ4ZNDQ",
@@ -204328,5 +204387,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-12T03:00:49Z"
+  "fitment_built": "2026-12-12T04:00:45Z"
 }
