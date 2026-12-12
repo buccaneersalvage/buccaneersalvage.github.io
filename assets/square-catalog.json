@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T04:00:45Z",
+  "updated": "2026-12-12T05:05:59Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1238,
+  "count": 1239,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -160115,20 +160115,12 @@
       "category": "other",
       "checkout": true,
       "variation_id": "4I2Y4KOJOHYKJEFB7XXKSLKK",
-      "ebay_item_id": "920245923039",
-      "condition_id": "1500",
-      "stock": 7,
       "part_numbers": [
         "3989348"
       ],
-      "interchange": [],
       "vehicles": [
         "GM"
       ],
-      "vehicle_count_raw": 1,
-      "ebay_type": "Valve Cover Grommet",
-      "ebay_brand": "GM",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Valvetrain Components:Rocker & Valve Covers",
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
       "fitment": {
@@ -160162,11 +160154,19 @@
         "fetched": true,
         "fetch_title": "GM 3989348 Valve Cover Grommet NOS Genuine General Motors OEM Sold Each"
       },
+      "vehicle_count_raw": 1,
+      "ebay_item_id": "920245923039",
+      "ebay_type": "Valve Cover Grommet",
+      "ebay_brand": "GM",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Valvetrain Components:Rocker & Valve Covers",
       "images": [
         "../assets/pdp-gallery/US7GIXPBWBWFTXGCKJLFLT4V/02.webp",
         "../assets/pdp-gallery/US7GIXPBWBWFTXGCKJLFLT4V/03.webp",
         "../assets/pdp-gallery/US7GIXPBWBWFTXGCKJLFLT4V/04.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 7,
+      "interchange": []
     },
     {
       "id": "62Y6XUVP2RHYQ5L4RPXRIWFX",
@@ -200405,6 +200405,53 @@
       "vehicles": []
     },
     {
+      "id": "UGOOWETPOWTPYFAZJETMH3FI",
+      "name": "Unbranded HVAC Climate Control Panel A/C Heater Control Unit Used Dash Pull",
+      "price": 34.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9b0edace4dda230b8e63229fad5a72a1b16e0225/original.jpeg",
+      "url": "https://square.link/u/k25kuP1y",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "U7YWMRTLXODBEIVDAN3GT453",
+      "ebay_item_id": "920246039459",
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "HVAC Climate Control Panel",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Business & Industrial:HVAC & Refrigeration:HVAC & Refrigeration: Parts & Accessories:HVAC & Refrigeration: Controls & Circuit Boards",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [],
+        "interchange": [],
+        "vehicles": [],
+        "vehicle_labels": [],
+        "raw_compat_rows": 0,
+        "source": "ebay_listing",
+        "confidence": "medium",
+        "ebay_item_id": "920246039459",
+        "type": "HVAC Climate Control Panel",
+        "brand": "Unbranded",
+        "ebay_category": "Business & Industrial:HVAC & Refrigeration:HVAC & Refrigeration: Parts & Accessories:HVAC & Refrigeration: Controls & Circuit Boards",
+        "ebay_category_id": "53296",
+        "fetched": true,
+        "fetch_title": "Unbranded HVAC Climate Control Panel A/C Heater Control Unit Used Dash Pull"
+      },
+      "images": [
+        "../assets/pdp-gallery/UGOOWETPOWTPYFAZJETMH3FI/02.webp",
+        "../assets/pdp-gallery/UGOOWETPOWTPYFAZJETMH3FI/03.webp",
+        "../assets/pdp-gallery/UGOOWETPOWTPYFAZJETMH3FI/04.webp",
+        "../assets/pdp-gallery/UGOOWETPOWTPYFAZJETMH3FI/05.webp",
+        "../assets/pdp-gallery/UGOOWETPOWTPYFAZJETMH3FI/06.webp",
+        "../assets/pdp-gallery/UGOOWETPOWTPYFAZJETMH3FI/07.webp"
+      ]
+    },
+    {
       "id": "MC7XTIXE26KANICPHYDA763W",
       "name": "Unbranded Parallel Serial Printer Cable 25-pin D-Sub DB25 Connector 6-10 ft",
       "price": 12.99,
@@ -204387,5 +204434,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-12T04:00:45Z"
+  "fitment_built": "2026-12-12T05:05:59Z"
 }
