@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T07:05:38Z",
+  "updated": "2026-12-12T08:06:12Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1246,
+  "count": 1247,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -158167,6 +158167,69 @@
       "vehicles": []
     },
     {
+      "id": "YYBJTRXR7SGFO75GIYJJ3QHF",
+      "name": "General Motors 15592274 Spacer NOS Lot of 7 GM Genuine Unused Old Stock",
+      "price": 12.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a729e425e63ca612d5785e0abd570802475ea6aa/original.jpeg",
+      "url": "https://square.link/u/GM4gztGA",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "GF34WI2OAOKMK2SASHAWBRJN",
+      "ebay_item_id": "920246462944",
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "15592274"
+      ],
+      "interchange": [],
+      "vehicles": [
+        "GM"
+      ],
+      "vehicle_count_raw": 1,
+      "ebay_type": "Clutch Pedal Pivot Spacer",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Other Car & Truck Parts & Accessories",
+      "fitment_source": "ebay_listing+title",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [
+          "15592274"
+        ],
+        "interchange": [],
+        "vehicles": [
+          {
+            "year_from": null,
+            "year_to": null,
+            "make": "GM",
+            "model": "",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "GM"
+        ],
+        "raw_compat_rows": 1,
+        "source": "ebay_listing+title",
+        "confidence": "medium",
+        "ebay_item_id": "920246462944",
+        "type": "Clutch Pedal Pivot Spacer",
+        "brand": "General Motors",
+        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Other Car & Truck Parts & Accessories",
+        "ebay_category_id": "9886",
+        "fetched": true,
+        "fetch_title": "General Motors 15592274 Spacer NOS Lot of 7 GM Genuine Unused Old Stock"
+      },
+      "images": [
+        "../assets/pdp-gallery/YYBJTRXR7SGFO75GIYJJ3QHF/02.webp",
+        "../assets/pdp-gallery/YYBJTRXR7SGFO75GIYJJ3QHF/03.webp",
+        "../assets/pdp-gallery/YYBJTRXR7SGFO75GIYJJ3QHF/04.webp"
+      ]
+    },
+    {
       "id": "OLBHPBPDZQJ56VREPWWYQ6VX",
       "name": "Genuine GM 337559 Black Ring Flat Washer NOS 1982-1996 Chevrolet Caprice OEM",
       "price": 19.99,
@@ -159724,14 +159787,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "7M2MNFVXEZST6MDJE3SEKPKC",
-      "ebay_item_id": "920246400566",
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "24575513"
       ],
-      "interchange": [],
       "vehicles": [
         "1997\u20131998 Buick Skylark",
         "1997\u20132002 Chevrolet Cavalier",
@@ -159740,10 +159798,6 @@
         "1997\u20132001 Pontiac Grand Am",
         "1997\u20132002 Pontiac Sunfire"
       ],
-      "vehicle_count_raw": 98,
-      "ebay_type": "Timing Chain Guide Shoe",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Timing Components & Kits",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
@@ -159832,10 +159886,19 @@
         "fetched": true,
         "fetch_title": "GM 24575513 Timing Chain Guide Shoe NOS 2.4L 1997-2002 Cavalier Sunfire Grand Am"
       },
+      "vehicle_count_raw": 98,
+      "ebay_item_id": "920246400566",
+      "ebay_type": "Timing Chain Guide Shoe",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Timing Components & Kits",
       "images": [
         "../assets/pdp-gallery/QERX7COBZMCJ7XC4U5N3AUWD/02.webp",
         "../assets/pdp-gallery/QERX7COBZMCJ7XC4U5N3AUWD/03.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": []
     },
     {
       "id": "PQQ6G2SI6IEUVGSLRGD3JFYZ",
@@ -185858,23 +185921,14 @@
       "category": "other",
       "checkout": true,
       "variation_id": "XCAY3SG3F3B7PFPMOCFXKW6B",
-      "ebay_item_id": "920246402416",
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "GM01"
       ],
-      "interchange": [],
       "vehicles": [
         "1973\u20131991 Chevrolet",
         "1973\u20131991 GM",
         "1973\u20131991 GMC"
       ],
-      "vehicle_count_raw": 3,
-      "ebay_type": "Stereo Connector",
-      "ebay_brand": "Scosche",
-      "ebay_category": "Consumer Electronics:Vehicle Electronics & GPS:Car Audio & Video Installation:Wire Harnesses",
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
       "fitment": {
@@ -185930,11 +185984,20 @@
         "fetched": true,
         "fetch_title": "Scosche GM01 Stereo Connector Radio Wire Harness 1973-1991 GM Chevy GMC Open Box"
       },
+      "vehicle_count_raw": 3,
+      "ebay_item_id": "920246402416",
+      "ebay_type": "Stereo Connector",
+      "ebay_brand": "Scosche",
+      "ebay_category": "Consumer Electronics:Vehicle Electronics & GPS:Car Audio & Video Installation:Wire Harnesses",
       "images": [
         "../assets/pdp-gallery/KRNEZHAE3PPL2E3YWKD6VJY3/02.webp",
         "../assets/pdp-gallery/KRNEZHAE3PPL2E3YWKD6VJY3/03.webp",
         "../assets/pdp-gallery/KRNEZHAE3PPL2E3YWKD6VJY3/04.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": []
     },
     {
       "id": "3JM3IA4EX2DEZ7SHOKD4D36N",
@@ -205099,5 +205162,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-12T07:05:38Z"
+  "fitment_built": "2026-12-12T08:06:12Z"
 }
