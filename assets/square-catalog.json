@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T06:06:21Z",
+  "updated": "2026-12-12T07:05:38Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1244,
+  "count": 1246,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -11234,7 +11234,6 @@
         "119.68008"
       ],
       "vehicles": [
-        "1996\u20131998 Dodge B2500",
         "2000\u20132001 Dodge Ram 4000",
         "1969\u20131974 Ford E-300 Econoline",
         "1967\u20131995 Ford F-250",
@@ -11243,7 +11242,7 @@
         "1967\u20131976 Ford P-350",
         "1975\u20131976 Ford P-400"
       ],
-      "fitment_source": "ebay_listing+carlson_specs+title",
+      "fitment_source": "ebay_listing+carlson_specs",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -11253,16 +11252,6 @@
           "119.68008"
         ],
         "vehicles": [
-          {
-            "year_from": 1996,
-            "year_to": 1998,
-            "make": "Dodge",
-            "model": "B2500",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
           {
             "year_from": 2000,
             "year_to": 2001,
@@ -11335,7 +11324,6 @@
           }
         ],
         "vehicle_labels": [
-          "1996\u20131998 Dodge B2500",
           "2000\u20132001 Dodge Ram 4000",
           "1969\u20131974 Ford E-300 Econoline",
           "1967\u20131995 Ford F-250",
@@ -11345,7 +11333,7 @@
           "1975\u20131976 Ford P-400"
         ],
         "raw_compat_rows": 3000,
-        "source": "ebay_listing+carlson_specs+title",
+        "source": "ebay_listing+carlson_specs",
         "confidence": "high",
         "ebay_item_id": "398087548160",
         "type": "Drum Brake Self-Adjuster",
@@ -23923,16 +23911,16 @@
         "HW5669"
       ],
       "vehicles": [
-        "2002\u20132009 Chevrolet Trailblazer",
-        "2002\u20132009 GMC Envoy",
         "2008\u20132017 Buick Enclave",
         "2004\u20132007 Buick Rainier",
         "2013\u20132019 Cadillac XTS",
         "2003\u20132006 Chevrolet SSR",
+        "2002\u20132009 Chevrolet Trailblazer",
         "2002\u20132006 Chevrolet Trailblazer EXT",
         "2009\u20132017 Chevrolet Traverse",
         "2007\u20132016 GMC Acadia",
         "2017 GMC Acadia Limited",
+        "2002\u20132009 GMC Envoy",
         "2002\u20132006 GMC Envoy XL",
         "2004\u20132005 GMC Envoy XUV",
         "2003\u20132008 Isuzu Ascender",
@@ -24112,16 +24100,16 @@
           }
         ],
         "vehicle_labels": [
-          "2002\u20132009 Chevrolet Trailblazer",
-          "2002\u20132009 GMC Envoy",
           "2008\u20132017 Buick Enclave",
           "2004\u20132007 Buick Rainier",
           "2013\u20132019 Cadillac XTS",
           "2003\u20132006 Chevrolet SSR",
+          "2002\u20132009 Chevrolet Trailblazer",
           "2002\u20132006 Chevrolet Trailblazer EXT",
           "2009\u20132017 Chevrolet Traverse",
           "2007\u20132016 GMC Acadia",
           "2017 GMC Acadia Limited",
+          "2002\u20132009 GMC Envoy",
           "2002\u20132006 GMC Envoy XL",
           "2004\u20132005 GMC Envoy XUV",
           "2003\u20132008 Isuzu Ascender",
@@ -24568,11 +24556,9 @@
       ],
       "vehicles": [
         "2003\u20132004 Chevrolet Silverado 1500",
-        "2003\u20132004 Chevrolet Silverado 2500",
         "2003\u20132004 Chevrolet Silverado 2500 HD",
         "2003\u20132004 Chevrolet Silverado 3500",
         "2003\u20132004 GMC Sierra 1500",
-        "2003\u20132004 GMC Sierra 2500",
         "2003\u20132004 GMC Sierra 2500 HD",
         "2003\u20132004 GMC Sierra 3500",
         "2006\u20132011 Cadillac DTS",
@@ -24623,16 +24609,6 @@
             "year_from": 2003,
             "year_to": 2004,
             "make": "Chevrolet",
-            "model": "Silverado 2500",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 2003,
-            "year_to": 2004,
-            "make": "Chevrolet",
             "model": "Silverado 2500 HD",
             "notes": "",
             "source": "title",
@@ -24673,16 +24649,6 @@
             "year_from": 2003,
             "year_to": 2004,
             "make": "GMC",
-            "model": "Sierra 2500",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 2003,
-            "year_to": 2004,
-            "make": "GMC",
             "model": "Sierra 2500 HD",
             "notes": "",
             "source": "title",
@@ -24702,11 +24668,9 @@
         ],
         "vehicle_labels": [
           "2003\u20132004 Chevrolet Silverado 1500",
-          "2003\u20132004 Chevrolet Silverado 2500",
           "2003\u20132004 Chevrolet Silverado 2500 HD",
           "2003\u20132004 Chevrolet Silverado 3500",
           "2003\u20132004 GMC Sierra 1500",
-          "2003\u20132004 GMC Sierra 2500",
           "2003\u20132004 GMC Sierra 2500 HD",
           "2003\u20132004 GMC Sierra 3500",
           "2006\u20132011 Cadillac DTS",
@@ -27003,8 +26967,8 @@
         "118.61038"
       ],
       "vehicles": [
-        "2004\u20132008 Chrysler Pacifica",
         "2005\u20132023 Chrysler 300",
+        "2004\u20132008 Chrysler Pacifica",
         "2008\u20132023 Dodge Challenger",
         "2006\u20132023 Dodge Charger",
         "2005\u20132008 Dodge Magnum",
@@ -27203,8 +27167,8 @@
           }
         ],
         "vehicle_labels": [
-          "2004\u20132008 Chrysler Pacifica",
           "2005\u20132023 Chrysler 300",
+          "2004\u20132008 Chrysler Pacifica",
           "2008\u20132023 Dodge Challenger",
           "2006\u20132023 Dodge Charger",
           "2005\u20132008 Dodge Magnum",
@@ -27466,9 +27430,9 @@
       ],
       "vehicles": [
         "2001\u20132005 Pontiac Aztek",
-        "2002\u20132007 Saturn Vue",
         "2005\u20132006 Chevrolet Equinox",
-        "2006 Pontiac Torrent"
+        "2006 Pontiac Torrent",
+        "2002\u20132007 Saturn Vue"
       ],
       "fitment_source": "ebay_listing+carlson_specs",
       "fitment_confidence": "high",
@@ -27523,9 +27487,9 @@
         ],
         "vehicle_labels": [
           "2001\u20132005 Pontiac Aztek",
-          "2002\u20132007 Saturn Vue",
           "2005\u20132006 Chevrolet Equinox",
-          "2006 Pontiac Torrent"
+          "2006 Pontiac Torrent",
+          "2002\u20132007 Saturn Vue"
         ],
         "raw_compat_rows": 36,
         "source": "ebay_listing+carlson_specs",
@@ -54853,7 +54817,6 @@
         "B329"
       ],
       "vehicles": [
-        "1996\u20132001 Ford F-100 Ranger",
         "1996\u20132012 Ford F-150",
         "1997\u20132012 Ford Lobo",
         "1996\u20132012 Ford Mustang",
@@ -54886,16 +54849,6 @@
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1996,
-            "year_to": 2001,
-            "make": "Ford",
-            "model": "F-100 Ranger",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
             "trim_count": null
           },
           {
@@ -54960,7 +54913,6 @@
           }
         ],
         "vehicle_labels": [
-          "1996\u20132001 Ford F-100 Ranger",
           "1996\u20132012 Ford F-150",
           "1997\u20132012 Ford Lobo",
           "1996\u20132012 Ford Mustang",
@@ -55114,13 +55066,13 @@
       ],
       "vehicles": [
         "2000\u20132005 Cadillac DeVille",
-        "2004\u20132012 Chevrolet Colorado",
-        "2002\u20132009 Chevrolet Trailblazer",
         "2006\u20132011 Buick Lucerne",
         "2004\u20132007 Buick Rainier",
         "2006\u20132011 Cadillac DTS",
         "Cadillac Seville",
+        "2004\u20132012 Chevrolet Colorado",
         "2006\u20132011 Chevrolet Impala",
+        "2002\u20132009 Chevrolet Trailblazer",
         "2004\u20132012 GMC Canyon",
         "2002\u20132009 GMC Envoy",
         "2006\u20132010 Hummer H3",
@@ -55298,13 +55250,13 @@
         ],
         "vehicle_labels": [
           "2000\u20132005 Cadillac DeVille",
-          "2004\u20132012 Chevrolet Colorado",
-          "2002\u20132009 Chevrolet Trailblazer",
           "2006\u20132011 Buick Lucerne",
           "2004\u20132007 Buick Rainier",
           "2006\u20132011 Cadillac DTS",
           "Cadillac Seville",
+          "2004\u20132012 Chevrolet Colorado",
           "2006\u20132011 Chevrolet Impala",
+          "2002\u20132009 Chevrolet Trailblazer",
           "2004\u20132012 GMC Canyon",
           "2002\u20132009 GMC Envoy",
           "2006\u20132010 Hummer H3",
@@ -60240,8 +60192,8 @@
       ],
       "vehicles": [
         "1984\u20131986 Nissan 200SX",
-        "1983\u20131985 Nissan 720",
-        "1982\u20131986 Nissan Stanza"
+        "1982\u20131986 Nissan Stanza",
+        "1983\u20131985 Nissan 720"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -60285,8 +60237,8 @@
         ],
         "vehicle_labels": [
           "1984\u20131986 Nissan 200SX",
-          "1983\u20131985 Nissan 720",
-          "1982\u20131986 Nissan Stanza"
+          "1982\u20131986 Nissan Stanza",
+          "1983\u20131985 Nissan 720"
         ],
         "raw_compat_rows": 27,
         "source": "ebay_listing",
@@ -60329,7 +60281,6 @@
       ],
       "vehicles": [
         "1984\u20131988 Nissan 200SX",
-        "1983\u20131986 Nissan 720",
         "1986\u20131989 Nissan D21",
         "1984\u20131989 Nissan Pickup",
         "1987 Nissan Pathfinder",
@@ -60352,16 +60303,6 @@
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1983,
-            "year_to": 1986,
-            "make": "Nissan",
-            "model": "720",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
             "trim_count": null
           },
           {
@@ -60407,7 +60348,6 @@
         ],
         "vehicle_labels": [
           "1984\u20131988 Nissan 200SX",
-          "1983\u20131986 Nissan 720",
           "1986\u20131989 Nissan D21",
           "1984\u20131989 Nissan Pickup",
           "1987 Nissan Pathfinder",
@@ -78569,14 +78509,13 @@
         "NAPA 4651"
       ],
       "vehicles": [
-        "1983\u20131986 Nissan 720",
         "1980\u20131981 Datsun 510",
         "1981\u20131982 Datsun 720",
         "1984\u20131988 Nissan 200SX",
         "2002\u20132003 Nissan Frontier",
         "2002 Nissan Xterra"
       ],
-      "fitment_source": "ebay_listing+title",
+      "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -78618,16 +78557,6 @@
             "trim_count": null
           },
           {
-            "year_from": 1983,
-            "year_to": 1986,
-            "make": "Nissan",
-            "model": "720",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
             "year_from": 2002,
             "year_to": 2003,
             "make": "Nissan",
@@ -78649,7 +78578,6 @@
           }
         ],
         "vehicle_labels": [
-          "1983\u20131986 Nissan 720",
           "1980\u20131981 Datsun 510",
           "1981\u20131982 Datsun 720",
           "1984\u20131988 Nissan 200SX",
@@ -78657,7 +78585,7 @@
           "2002 Nissan Xterra"
         ],
         "raw_compat_rows": 47,
-        "source": "ebay_listing+title",
+        "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398310421583",
         "type": "Spark Plug Wire Set",
@@ -84213,7 +84141,7 @@
         "1978533"
       ],
       "vehicles": [
-        "1981\u20131987 Jeep Cj7",
+        "1981\u20131987 Jeep CJ7",
         "1982\u20131986 Buick Century",
         "1982\u20131984 Chevrolet Camaro",
         "1982\u20131986 Chevrolet Celebrity",
@@ -84303,6 +84231,16 @@
             "trim_count": null
           },
           {
+            "year_from": 1981,
+            "year_to": 1987,
+            "make": "Jeep",
+            "model": "CJ7",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
             "year_from": 1984,
             "year_to": 1986,
             "make": "Jeep",
@@ -84310,16 +84248,6 @@
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1981,
-            "year_to": 1987,
-            "make": "Jeep",
-            "model": "Cj7",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
             "trim_count": null
           },
           {
@@ -84334,7 +84262,7 @@
           }
         ],
         "vehicle_labels": [
-          "1981\u20131987 Jeep Cj7",
+          "1981\u20131987 Jeep CJ7",
           "1982\u20131986 Buick Century",
           "1982\u20131984 Chevrolet Camaro",
           "1982\u20131986 Chevrolet Celebrity",
@@ -87225,8 +87153,8 @@
       ],
       "vehicles": [
         "1977\u20131983 Jeep CJ5",
+        "1977\u20131983 Jeep CJ7",
         "1977\u20131984 Jeep Cherokee",
-        "1977\u20131983 Jeep Cj7",
         "1977\u20131983 Jeep J10",
         "1976 Ford F-150",
         "1975\u20131980 Ford Granada",
@@ -87306,22 +87234,22 @@
           },
           {
             "year_from": 1977,
+            "year_to": 1983,
+            "make": "Jeep",
+            "model": "CJ7",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
             "year_to": 1984,
             "make": "Jeep",
             "model": "Cherokee",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1977,
-            "year_to": 1983,
-            "make": "Jeep",
-            "model": "Cj7",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
             "trim_count": null
           },
           {
@@ -87337,8 +87265,8 @@
         ],
         "vehicle_labels": [
           "1977\u20131983 Jeep CJ5",
+          "1977\u20131983 Jeep CJ7",
           "1977\u20131984 Jeep Cherokee",
-          "1977\u20131983 Jeep Cj7",
           "1977\u20131983 Jeep J10",
           "1976 Ford F-150",
           "1975\u20131980 Ford Granada",
@@ -97811,10 +97739,10 @@
         "1032263"
       ],
       "vehicles": [
-        "1979\u20131982 Datsun 310",
         "1976\u20131983 Honda Accord",
         "1973\u20131983 Honda Civic",
-        "1979\u20131983 Honda Prelude"
+        "1979\u20131983 Honda Prelude",
+        "1973\u20131983 Datsun"
       ],
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
@@ -97826,10 +97754,10 @@
         "interchange": [],
         "vehicles": [
           {
-            "year_from": 1979,
-            "year_to": 1982,
+            "year_from": 1973,
+            "year_to": 1983,
             "make": "Datsun",
-            "model": "310",
+            "model": "",
             "notes": "",
             "source": "title",
             "confidence": "low",
@@ -97867,10 +97795,10 @@
           }
         ],
         "vehicle_labels": [
-          "1979\u20131982 Datsun 310",
           "1976\u20131983 Honda Accord",
           "1973\u20131983 Honda Civic",
-          "1979\u20131983 Honda Prelude"
+          "1979\u20131983 Honda Prelude",
+          "1973\u20131983 Datsun"
         ],
         "raw_compat_rows": 4,
         "source": "ebay_listing+title",
@@ -107596,7 +107524,6 @@
       "variation_id": "JFYMPJKQLH7C6JFTMWZARQT5",
       "vehicles": [
         "1999\u20132002 Chevrolet Silverado 1500",
-        "2000\u20132002 Chevrolet Silverado 2500",
         "2001\u20132002 Chevrolet Silverado 2500 HD",
         "2001\u20132002 Chevrolet Silverado 3500",
         "2000\u20132002 Chevrolet Tahoe",
@@ -107618,16 +107545,6 @@
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2000,
-            "year_to": 2002,
-            "make": "Chevrolet",
-            "model": "Silverado 2500",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
             "trim_count": null
           },
           {
@@ -107693,7 +107610,6 @@
         ],
         "vehicle_labels": [
           "1999\u20132002 Chevrolet Silverado 1500",
-          "2000\u20132002 Chevrolet Silverado 2500",
           "2001\u20132002 Chevrolet Silverado 2500 HD",
           "2001\u20132002 Chevrolet Silverado 3500",
           "2000\u20132002 Chevrolet Tahoe",
@@ -124644,12 +124560,18 @@
       "vehicles": [
         "2003\u20132007 Chevrolet Silverado 1500",
         "2007 Chevrolet Silverado 1500 Classic",
-        "2003\u20132007 Chevrolet Silverado 2500",
         "2003\u20132007 Chevrolet Silverado 2500 HD",
         "2007 Chevrolet Silverado 2500 HD Classic",
         "2003\u20132007 Chevrolet Silverado 3500",
         "2007 Chevrolet Silverado 3500 Classic",
         "2007 Chevrolet Silverado 3500 HD",
+        "2003\u20132007 GMC Sierra 1500",
+        "2007 GMC Sierra 1500 Classic",
+        "2003\u20132007 GMC Sierra 2500 HD",
+        "2007 GMC Sierra 2500 HD Classic",
+        "2003\u20132006 GMC Sierra 3500",
+        "2007 GMC Sierra 3500 Classic",
+        "2007 GMC Sierra 3500 HD",
         "2007 GMC Sierra"
       ],
       "fitment_source": "ebay_listing+title",
@@ -124675,16 +124597,6 @@
             "year_to": 2007,
             "make": "Chevrolet",
             "model": "Silverado 1500 Classic",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 2003,
-            "year_to": 2007,
-            "make": "Chevrolet",
-            "model": "Silverado 2500",
             "notes": "",
             "source": "title",
             "confidence": "low",
@@ -124749,17 +124661,93 @@
             "source": "ebay_compat",
             "confidence": "high",
             "trim_count": null
+          },
+          {
+            "year_from": 2003,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 1500",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 1500 Classic",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2003,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 2500 HD",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 2500 HD Classic",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2003,
+            "year_to": 2006,
+            "make": "GMC",
+            "model": "Sierra 3500",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 3500 Classic",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 3500 HD",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
           }
         ],
         "vehicle_labels": [
           "2003\u20132007 Chevrolet Silverado 1500",
           "2007 Chevrolet Silverado 1500 Classic",
-          "2003\u20132007 Chevrolet Silverado 2500",
           "2003\u20132007 Chevrolet Silverado 2500 HD",
           "2007 Chevrolet Silverado 2500 HD Classic",
           "2003\u20132007 Chevrolet Silverado 3500",
           "2007 Chevrolet Silverado 3500 Classic",
           "2007 Chevrolet Silverado 3500 HD",
+          "2003\u20132007 GMC Sierra 1500",
+          "2007 GMC Sierra 1500 Classic",
+          "2003\u20132007 GMC Sierra 2500 HD",
+          "2007 GMC Sierra 2500 HD Classic",
+          "2003\u20132006 GMC Sierra 3500",
+          "2007 GMC Sierra 3500 Classic",
+          "2007 GMC Sierra 3500 HD",
           "2007 GMC Sierra"
         ],
         "raw_compat_rows": 207,
@@ -124799,19 +124787,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "2RYHBNUYL7IEATRVKSA6MWIB",
-      "ebay_item_id": "920246173720",
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "25M16V"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Dryer Gas Solenoid Valve",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Other Air & Fuel Delivery",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -124832,13 +124810,23 @@
         "fetched": true,
         "fetch_title": "25M16V Type 780 Dryer Gas Solenoid Valve Used 12VDC 0.480A 1/2 PSI Mexico"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920246173720",
+      "ebay_type": "Dryer Gas Solenoid Valve",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Other Air & Fuel Delivery",
       "images": [
         "../assets/pdp-gallery/YYHKALTHGYWMM4QNZAIENFYY/02.webp",
         "../assets/pdp-gallery/YYHKALTHGYWMM4QNZAIENFYY/03.webp",
         "../assets/pdp-gallery/YYHKALTHGYWMM4QNZAIENFYY/04.webp",
         "../assets/pdp-gallery/YYHKALTHGYWMM4QNZAIENFYY/05.webp",
         "../assets/pdp-gallery/YYHKALTHGYWMM4QNZAIENFYY/06.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "XOJYWN4OQQO2R2ZRQXZBBVAP",
@@ -131675,7 +131663,6 @@
       "vehicles": [
         "1999 Chevrolet Silverado",
         "1999\u20132002 GMC Sierra 1500",
-        "1999\u20132002 GMC Sierra 2500",
         "2001\u20132002 GMC Sierra 2500 HD",
         "2001\u20132002 GMC Sierra 3500"
       ],
@@ -131706,16 +131693,6 @@
             "trim_count": null
           },
           {
-            "year_from": 1999,
-            "year_to": 2002,
-            "make": "GMC",
-            "model": "Sierra 2500",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
             "year_from": 2001,
             "year_to": 2002,
             "make": "GMC",
@@ -131739,7 +131716,6 @@
         "vehicle_labels": [
           "1999 Chevrolet Silverado",
           "1999\u20132002 GMC Sierra 1500",
-          "1999\u20132002 GMC Sierra 2500",
           "2001\u20132002 GMC Sierra 2500 HD",
           "2001\u20132002 GMC Sierra 3500"
         ],
@@ -131931,12 +131907,19 @@
       ],
       "vehicles": [
         "2003\u20132006 Chevrolet Tahoe",
-        "2007 GMC Sierra",
+        "2003\u20132007 GMC Sierra 1500",
+        "2007 GMC Sierra 1500 Classic",
+        "2003\u20132007 GMC Sierra 2500 HD",
+        "2007 GMC Sierra 2500 HD Classic",
+        "2003\u20132006 GMC Sierra 3500",
+        "2007 GMC Sierra 3500 Classic",
+        "2007 GMC Sierra 3500 HD",
         "2003\u20132006 Cadillac Escalade",
+        "2007 GMC Sierra",
         "2003\u20132006 GMC Yukon",
         "2003\u20132007 Hummer H2"
       ],
-      "fitment_source": "ebay_listing",
+      "fitment_source": "ebay_listing+title",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -131978,6 +131961,76 @@
           },
           {
             "year_from": 2003,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 1500",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 1500 Classic",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2003,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 2500 HD",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 2500 HD Classic",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2003,
+            "year_to": 2006,
+            "make": "GMC",
+            "model": "Sierra 3500",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 3500 Classic",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 3500 HD",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2003,
             "year_to": 2006,
             "make": "GMC",
             "model": "Yukon",
@@ -131999,13 +132052,20 @@
         ],
         "vehicle_labels": [
           "2003\u20132006 Chevrolet Tahoe",
-          "2007 GMC Sierra",
+          "2003\u20132007 GMC Sierra 1500",
+          "2007 GMC Sierra 1500 Classic",
+          "2003\u20132007 GMC Sierra 2500 HD",
+          "2007 GMC Sierra 2500 HD Classic",
+          "2003\u20132006 GMC Sierra 3500",
+          "2007 GMC Sierra 3500 Classic",
+          "2007 GMC Sierra 3500 HD",
           "2003\u20132006 Cadillac Escalade",
+          "2007 GMC Sierra",
           "2003\u20132006 GMC Yukon",
           "2003\u20132007 Hummer H2"
         ],
         "raw_compat_rows": 89,
-        "source": "ebay_listing",
+        "source": "ebay_listing+title",
         "confidence": "high",
         "ebay_item_id": "920039398666",
         "type": "Headlamp Switch",
@@ -135009,7 +135069,6 @@
       "variation_id": "GUYSIWMPAXWBU3DFSASNXRMR",
       "vehicles": [
         "2000\u20132006 Chevrolet Suburban 1500",
-        "2000\u20132006 Chevrolet Suburban 2500",
         "2000\u20132006 Chevrolet Tahoe"
       ],
       "fitment_source": "ebay_listing+title",
@@ -135032,16 +135091,6 @@
             "year_from": 2000,
             "year_to": 2006,
             "make": "Chevrolet",
-            "model": "Suburban 2500",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 2000,
-            "year_to": 2006,
-            "make": "Chevrolet",
             "model": "Tahoe",
             "notes": "",
             "source": "title",
@@ -135051,7 +135100,6 @@
         ],
         "vehicle_labels": [
           "2000\u20132006 Chevrolet Suburban 1500",
-          "2000\u20132006 Chevrolet Suburban 2500",
           "2000\u20132006 Chevrolet Tahoe"
         ],
         "raw_compat_rows": 12,
@@ -152563,7 +152611,6 @@
         "33258"
       ],
       "vehicles": [
-        "2007\u20132008 Pontiac G3",
         "1993 Asuna GT",
         "1993 Asuna SE",
         "1982\u20131987 Buick Skyhawk",
@@ -152601,6 +152648,7 @@
         "1968\u20131969 Opel Rallye",
         "1985\u20131986 Pontiac 6000",
         "1982\u20131988 Pontiac Firebird",
+        "2007\u20132008 Pontiac G3",
         "1982\u20131983 Pontiac J2000"
       ],
       "fitment_source": "ebay_listing",
@@ -153003,7 +153051,6 @@
           }
         ],
         "vehicle_labels": [
-          "2007\u20132008 Pontiac G3",
           "1993 Asuna GT",
           "1993 Asuna SE",
           "1982\u20131987 Buick Skyhawk",
@@ -153041,6 +153088,7 @@
           "1968\u20131969 Opel Rallye",
           "1985\u20131986 Pontiac 6000",
           "1982\u20131988 Pontiac Firebird",
+          "2007\u20132008 Pontiac G3",
           "1982\u20131983 Pontiac J2000"
         ],
         "raw_compat_rows": 1572,
@@ -158900,21 +158948,12 @@
       "category": "other",
       "checkout": true,
       "variation_id": "U3AA35X7ETQLKDIVYSUYMXKE",
-      "ebay_item_id": "920246177980",
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "15683165"
       ],
-      "interchange": [],
       "vehicles": [
         "GM"
       ],
-      "vehicle_count_raw": 1,
-      "ebay_type": "Bumper Stripe",
-      "ebay_brand": "GM",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Bumpers & Components:Bumpers & Reinforcements",
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
       "fitment": {
@@ -158948,11 +158987,20 @@
         "fetched": true,
         "fetch_title": "GM 15683165 Genuine General Motors Front Bumper Light Blue Stripe NOS Unused"
       },
+      "vehicle_count_raw": 1,
+      "ebay_item_id": "920246177980",
+      "ebay_type": "Bumper Stripe",
+      "ebay_brand": "GM",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Bumpers & Components:Bumpers & Reinforcements",
       "images": [
         "../assets/pdp-gallery/6KUN6UYY55KWZHG4PQHZKVXZ/02.webp",
         "../assets/pdp-gallery/6KUN6UYY55KWZHG4PQHZKVXZ/03.webp",
         "../assets/pdp-gallery/6KUN6UYY55KWZHG4PQHZKVXZ/04.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": []
     },
     {
       "id": "MGNOS5D3RUULUBTLK2VE6NFL",
@@ -158968,7 +159016,6 @@
       ],
       "vehicles": [
         "2003 Chevrolet Silverado 1500",
-        "2003 Chevrolet Silverado 2500",
         "2003 Chevrolet Silverado 2500 HD",
         "2003 Chevrolet Silverado 3500",
         "2003 GM"
@@ -158986,16 +159033,6 @@
             "year_to": 2003,
             "make": "Chevrolet",
             "model": "Silverado 1500",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 2003,
-            "year_to": 2003,
-            "make": "Chevrolet",
-            "model": "Silverado 2500",
             "notes": "",
             "source": "title",
             "confidence": "low",
@@ -159034,7 +159071,6 @@
         ],
         "vehicle_labels": [
           "2003 Chevrolet Silverado 1500",
-          "2003 Chevrolet Silverado 2500",
           "2003 Chevrolet Silverado 2500 HD",
           "2003 Chevrolet Silverado 3500",
           "2003 GM"
@@ -159678,6 +159714,128 @@
       "condition_id": "1500",
       "stock": 1,
       "interchange": []
+    },
+    {
+      "id": "QERX7COBZMCJ7XC4U5N3AUWD",
+      "name": "GM 24575513 Timing Chain Guide Shoe NOS 2.4L 1997-2002 Cavalier Sunfire Grand Am",
+      "price": 19.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9e6e17fa60bbdff6f7e34299a25ce0e0d23cdfeb/original.jpeg",
+      "url": "https://square.link/u/4WjQmMfr",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "7M2MNFVXEZST6MDJE3SEKPKC",
+      "ebay_item_id": "920246400566",
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "24575513"
+      ],
+      "interchange": [],
+      "vehicles": [
+        "1997\u20131998 Buick Skylark",
+        "1997\u20132002 Chevrolet Cavalier",
+        "1997\u20131998 Oldsmobile Achieva",
+        "1999\u20132001 Oldsmobile Alero",
+        "1997\u20132001 Pontiac Grand Am",
+        "1997\u20132002 Pontiac Sunfire"
+      ],
+      "vehicle_count_raw": 98,
+      "ebay_type": "Timing Chain Guide Shoe",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Timing Components & Kits",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "high",
+      "fitment": {
+        "part_numbers": [
+          "24575513"
+        ],
+        "interchange": [],
+        "vehicles": [
+          {
+            "year_from": 1997,
+            "year_to": 1998,
+            "make": "Buick",
+            "model": "Skylark",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1997,
+            "year_to": 2002,
+            "make": "Chevrolet",
+            "model": "Cavalier",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1997,
+            "year_to": 1998,
+            "make": "Oldsmobile",
+            "model": "Achieva",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1999,
+            "year_to": 2001,
+            "make": "Oldsmobile",
+            "model": "Alero",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1997,
+            "year_to": 2001,
+            "make": "Pontiac",
+            "model": "Grand Am",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1997,
+            "year_to": 2002,
+            "make": "Pontiac",
+            "model": "Sunfire",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "1997\u20131998 Buick Skylark",
+          "1997\u20132002 Chevrolet Cavalier",
+          "1997\u20131998 Oldsmobile Achieva",
+          "1999\u20132001 Oldsmobile Alero",
+          "1997\u20132001 Pontiac Grand Am",
+          "1997\u20132002 Pontiac Sunfire"
+        ],
+        "raw_compat_rows": 98,
+        "source": "ebay_listing",
+        "confidence": "high",
+        "ebay_item_id": "920246400566",
+        "type": "Timing Chain Guide Shoe",
+        "brand": "General Motors",
+        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Timing Components & Kits",
+        "ebay_category_id": "33666",
+        "fetched": true,
+        "fetch_title": "GM 24575513 Timing Chain Guide Shoe NOS 2.4L 1997-2002 Cavalier Sunfire Grand Am"
+      },
+      "images": [
+        "../assets/pdp-gallery/QERX7COBZMCJ7XC4U5N3AUWD/02.webp",
+        "../assets/pdp-gallery/QERX7COBZMCJ7XC4U5N3AUWD/03.webp"
+      ]
     },
     {
       "id": "PQQ6G2SI6IEUVGSLRGD3JFYZ",
@@ -165339,15 +165497,19 @@
       "variation_id": "CPDHVAMY4Z2OPZ5HGNVCC3PS",
       "vehicles": [
         "1999 Chevrolet Silverado",
-        "2007 GMC Sierra",
+        "1999\u20132007 GMC Sierra 1500",
+        "2007 GMC Sierra 1500 Classic",
+        "2001\u20132007 GMC Sierra 2500 HD",
+        "2007 GMC Sierra 2500 HD Classic",
+        "2001\u20132006 GMC Sierra 3500",
+        "2007 GMC Sierra 3500 Classic",
+        "2007 GMC Sierra 3500 HD",
         "2002\u20132006 Chevrolet Avalanche 1500",
         "1999\u20132007 Chevrolet Silverado 1500",
         "2001\u20132007 Chevrolet Silverado 2500 HD",
         "2001\u20132007 Chevrolet Silverado 3500",
         "2000\u20132006 Chevrolet Suburban 1500",
         "2000\u20132006 Chevrolet Tahoe",
-        "1999\u20132007 GMC Sierra 1500",
-        "2001\u20132007 GMC Sierra 2500 HD",
         "2000\u20132006 GMC Yukon",
         "2000\u20132006 GMC Yukon XL 1500"
       ],
@@ -165428,16 +165590,6 @@
             "trim_count": null
           },
           {
-            "year_from": 2007,
-            "year_to": 2007,
-            "make": "GMC",
-            "model": "Sierra",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
             "year_from": 1999,
             "year_to": 2007,
             "make": "GMC",
@@ -165448,6 +165600,16 @@
             "trim_count": null
           },
           {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 1500 Classic",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
             "year_from": 2001,
             "year_to": 2007,
             "make": "GMC",
@@ -165455,6 +165617,46 @@
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 2500 HD Classic",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2001,
+            "year_to": 2006,
+            "make": "GMC",
+            "model": "Sierra 3500",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 3500 Classic",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 3500 HD",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
             "trim_count": null
           },
           {
@@ -165480,15 +165682,19 @@
         ],
         "vehicle_labels": [
           "1999 Chevrolet Silverado",
-          "2007 GMC Sierra",
+          "1999\u20132007 GMC Sierra 1500",
+          "2007 GMC Sierra 1500 Classic",
+          "2001\u20132007 GMC Sierra 2500 HD",
+          "2007 GMC Sierra 2500 HD Classic",
+          "2001\u20132006 GMC Sierra 3500",
+          "2007 GMC Sierra 3500 Classic",
+          "2007 GMC Sierra 3500 HD",
           "2002\u20132006 Chevrolet Avalanche 1500",
           "1999\u20132007 Chevrolet Silverado 1500",
           "2001\u20132007 Chevrolet Silverado 2500 HD",
           "2001\u20132007 Chevrolet Silverado 3500",
           "2000\u20132006 Chevrolet Suburban 1500",
           "2000\u20132006 Chevrolet Tahoe",
-          "1999\u20132007 GMC Sierra 1500",
-          "2001\u20132007 GMC Sierra 2500 HD",
           "2000\u20132006 GMC Yukon",
           "2000\u20132006 GMC Yukon XL 1500"
         ],
@@ -165534,7 +165740,7 @@
         "F-200"
       ],
       "vehicles": [
-        "1959\u20131960 Ford Custom 300"
+        "1959\u20131960 Ford"
       ],
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
@@ -165548,7 +165754,7 @@
             "year_from": 1959,
             "year_to": 1960,
             "make": "Ford",
-            "model": "Custom 300",
+            "model": "",
             "notes": "",
             "source": "title",
             "confidence": "low",
@@ -165556,7 +165762,7 @@
           }
         ],
         "vehicle_labels": [
-          "1959\u20131960 Ford Custom 300"
+          "1959\u20131960 Ford"
         ],
         "raw_compat_rows": 8,
         "source": "ebay_listing+title",
@@ -173268,13 +173474,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "GDRCO3WAMJ23TMFWEQR7DRFR",
-      "ebay_item_id": "920246176906",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "PF33SX8"
       ],
-      "interchange": [],
       "vehicles": [
         "2000 Chrysler Grand Voyager",
         "1996\u20132000 Chrysler Town & Country",
@@ -173282,10 +173484,6 @@
         "1996\u20132000 Dodge Caravan",
         "1996\u20132000 Dodge Grand Caravan"
       ],
-      "vehicle_count_raw": 220,
-      "ebay_type": "Power Window and Door Lock Switch",
-      "ebay_brand": "Mopar",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Interior Parts & Accessories:Switches & Controls",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
@@ -173363,12 +173561,20 @@
         "fetched": true,
         "fetch_title": "Mopar PF33SX8 Left Driver Power Window Lock Switch 1996-2000 Caravan Voyager"
       },
+      "vehicle_count_raw": 220,
+      "ebay_item_id": "920246176906",
+      "ebay_type": "Power Window and Door Lock Switch",
+      "ebay_brand": "Mopar",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Interior Parts & Accessories:Switches & Controls",
       "images": [
         "../assets/pdp-gallery/XIPSUHHHUCBN6DFABNN4DJ5D/02.webp",
         "../assets/pdp-gallery/XIPSUHHHUCBN6DFABNN4DJ5D/03.webp",
         "../assets/pdp-gallery/XIPSUHHHUCBN6DFABNN4DJ5D/04.webp",
         "../assets/pdp-gallery/XIPSUHHHUCBN6DFABNN4DJ5D/05.webp"
-      ]
+      ],
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": []
     },
     {
       "id": "FZRX7QAPWXCDVASS7T7KIZ2K",
@@ -177790,7 +177996,13 @@
         "26037309"
       ],
       "vehicles": [
-        "2007\u20132018 GMC Sierra",
+        "1999\u20132018 GMC Sierra 1500",
+        "2007 GMC Sierra 1500 Classic",
+        "2001\u20132018 GMC Sierra 2500 HD",
+        "2007 GMC Sierra 2500 HD Classic",
+        "2001\u20132006 GMC Sierra 3500",
+        "2007 GMC Sierra 3500 Classic",
+        "2007\u20132018 GMC Sierra 3500 HD",
         "2007\u20132009 GMC Yukon",
         "2004\u20132007 Buick Rainier",
         "1999\u20132018 Cadillac Escalade",
@@ -177810,7 +178022,6 @@
         "2002\u20132006 Chevrolet Trailblazer EXT",
         "2005\u20132009 GMC Envoy",
         "2003\u20132009 GMC Savana 1500",
-        "1999\u20132018 GMC Sierra 1500",
         "2001\u20132009 GMC Yukon XL 1500",
         "2006\u20132009 Hummer H3",
         "2003\u20132008 Isuzu Ascender",
@@ -178014,16 +178225,6 @@
             "trim_count": null
           },
           {
-            "year_from": 2007,
-            "year_to": 2018,
-            "make": "GMC",
-            "model": "Sierra",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
             "year_from": 1999,
             "year_to": 2018,
             "make": "GMC",
@@ -178031,6 +178232,66 @@
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 1500 Classic",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2001,
+            "year_to": 2018,
+            "make": "GMC",
+            "model": "Sierra 2500 HD",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 2500 HD Classic",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2001,
+            "year_to": 2006,
+            "make": "GMC",
+            "model": "Sierra 3500",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2007,
+            "make": "GMC",
+            "model": "Sierra 3500 Classic",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 2007,
+            "year_to": 2018,
+            "make": "GMC",
+            "model": "Sierra 3500 HD",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
             "trim_count": null
           },
           {
@@ -178135,7 +178396,13 @@
           }
         ],
         "vehicle_labels": [
-          "2007\u20132018 GMC Sierra",
+          "1999\u20132018 GMC Sierra 1500",
+          "2007 GMC Sierra 1500 Classic",
+          "2001\u20132018 GMC Sierra 2500 HD",
+          "2007 GMC Sierra 2500 HD Classic",
+          "2001\u20132006 GMC Sierra 3500",
+          "2007 GMC Sierra 3500 Classic",
+          "2007\u20132018 GMC Sierra 3500 HD",
           "2007\u20132009 GMC Yukon",
           "2004\u20132007 Buick Rainier",
           "1999\u20132018 Cadillac Escalade",
@@ -178155,7 +178422,6 @@
           "2002\u20132006 Chevrolet Trailblazer EXT",
           "2005\u20132009 GMC Envoy",
           "2003\u20132009 GMC Savana 1500",
-          "1999\u20132018 GMC Sierra 1500",
           "2001\u20132009 GMC Yukon XL 1500",
           "2006\u20132009 Hummer H3",
           "2003\u20132008 Isuzu Ascender",
@@ -184963,17 +185229,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "PAD3632WWCYM2E5MND34AP75",
-      "ebay_item_id": "920246215352",
-      "condition_id": "3000",
-      "stock": 1,
-      "pickup_only": true,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Universal Remote Control",
-      "ebay_brand": "RCA",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Ignition Modules",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -184992,10 +185247,21 @@
         "fetched": true,
         "fetch_title": "RCA Universal Remote Control 4-Device LED Backlit TV DVD VCR SAT CBL DVR"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920246215352",
+      "ebay_type": "Universal Remote Control",
+      "ebay_brand": "RCA",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Ignition Modules",
       "images": [
         "../assets/pdp-gallery/W27RMVL66GHCYLVY2VAFVA22/02.webp",
         "../assets/pdp-gallery/W27RMVL66GHCYLVY2VAFVA22/03.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "FTAXUD3T22EIVRD5T44PB5O6",
@@ -185582,6 +185848,93 @@
       ],
       "condition_id": "1500",
       "stock": 1
+    },
+    {
+      "id": "KRNEZHAE3PPL2E3YWKD6VJY3",
+      "name": "Scosche GM01 Stereo Connector Radio Wire Harness 1973-1991 GM Chevy GMC Open Box",
+      "price": 37.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0a1d47b4deca9b86c5eb781da64006ede5cb209c/original.jpeg",
+      "url": "https://square.link/u/sWdKAiR8",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "XCAY3SG3F3B7PFPMOCFXKW6B",
+      "ebay_item_id": "920246402416",
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "GM01"
+      ],
+      "interchange": [],
+      "vehicles": [
+        "1973\u20131991 Chevrolet",
+        "1973\u20131991 GM",
+        "1973\u20131991 GMC"
+      ],
+      "vehicle_count_raw": 3,
+      "ebay_type": "Stereo Connector",
+      "ebay_brand": "Scosche",
+      "ebay_category": "Consumer Electronics:Vehicle Electronics & GPS:Car Audio & Video Installation:Wire Harnesses",
+      "fitment_source": "ebay_listing+title",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [
+          "GM01"
+        ],
+        "interchange": [],
+        "vehicles": [
+          {
+            "year_from": 1973,
+            "year_to": 1991,
+            "make": "Chevrolet",
+            "model": "",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 1973,
+            "year_to": 1991,
+            "make": "GM",
+            "model": "",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
+            "year_from": 1973,
+            "year_to": 1991,
+            "make": "GMC",
+            "model": "",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "1973\u20131991 Chevrolet",
+          "1973\u20131991 GM",
+          "1973\u20131991 GMC"
+        ],
+        "raw_compat_rows": 3,
+        "source": "ebay_listing+title",
+        "confidence": "medium",
+        "ebay_item_id": "920246402416",
+        "type": "Stereo Connector",
+        "brand": "Scosche",
+        "ebay_category": "Consumer Electronics:Vehicle Electronics & GPS:Car Audio & Video Installation:Wire Harnesses",
+        "ebay_category_id": "64578",
+        "fetched": true,
+        "fetch_title": "Scosche GM01 Stereo Connector Radio Wire Harness 1973-1991 GM Chevy GMC Open Box"
+      },
+      "images": [
+        "../assets/pdp-gallery/KRNEZHAE3PPL2E3YWKD6VJY3/02.webp",
+        "../assets/pdp-gallery/KRNEZHAE3PPL2E3YWKD6VJY3/03.webp",
+        "../assets/pdp-gallery/KRNEZHAE3PPL2E3YWKD6VJY3/04.webp"
+      ]
     },
     {
       "id": "3JM3IA4EX2DEZ7SHOKD4D36N",
@@ -200770,17 +201123,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "UC2DLXPVEKRCZJOCLXDEUFQ5",
-      "ebay_item_id": "920246149669",
-      "condition_id": "3000",
-      "stock": 1,
-      "pickup_only": true,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Wiper Motor Linkage Assembly",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Wipers & Washers:Wiper Linkages, Transmissions & Motors",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -200799,12 +201141,23 @@
         "fetched": true,
         "fetch_title": "Unbranded Wiper Motor Linkage Assembly Used Windshield Wiper Replacement Part"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920246149669",
+      "ebay_type": "Wiper Motor Linkage Assembly",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Wipers & Washers:Wiper Linkages, Transmissions & Motors",
       "images": [
         "../assets/pdp-gallery/ABGOI7EH3RWC5LKKF663MPQQ/02.webp",
         "../assets/pdp-gallery/ABGOI7EH3RWC5LKKF663MPQQ/03.webp",
         "../assets/pdp-gallery/ABGOI7EH3RWC5LKKF663MPQQ/04.webp",
         "../assets/pdp-gallery/ABGOI7EH3RWC5LKKF663MPQQ/05.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "Y4JOOESSSXWL3UXRRWM324UN",
@@ -204746,5 +205099,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-12T06:06:21Z"
+  "fitment_built": "2026-12-12T07:05:38Z"
 }
