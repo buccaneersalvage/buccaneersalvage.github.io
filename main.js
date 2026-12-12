@@ -98,7 +98,7 @@
   const MAX_QTY = 20;
   const MAX_LINES = 30;
   const CHECKOUT_API = "https://buc-square-checkout.jollyroger1480.workers.dev/checkout";
-  const SLUGS_URL = "/assets/pdp-slugs.json?v=056982f3cf"; // keep in sync with store.js (test_pdp_slugs)
+  const SLUGS_URL = "/assets/pdp-slugs.json?v=283a90e58e"; // keep in sync with store.js (test_pdp_slugs)
   let pdpSlugs = Object.create(null);
 
   // The cart renders on pages at any depth (/, /p/, /v/, /c/, /b/, /shame/)
@@ -623,7 +623,7 @@
     if (!wanted.length) return;
     let cat;
     try {
-      const res = await fetch("/assets/store-catalog.json?v=5c0972048d", { credentials: "same-origin" });
+      const res = await fetch("/assets/store-catalog.json?v=8939843702", { credentials: "same-origin" });
       cat = await res.json();
     } catch (_) {
       return;
