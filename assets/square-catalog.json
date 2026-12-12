@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T15:03:57Z",
+  "updated": "2026-12-12T16:04:08Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1259,
+  "count": 1258,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -159335,68 +159335,6 @@
       "images": []
     },
     {
-      "id": "B4OSEGBJEJHL6IKONKEX4LIX",
-      "name": "General Motors 9655646 Front Door Upper Hinge Pin NOS Genuine GM OEM Obsolete",
-      "price": 24.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/428ed938a6d5b9486b9ac4e472bead316eb00e2f/original.jpeg",
-      "url": "https://square.link/u/wu7ZqTzH",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "4734D5YNQIGIF55H43CDKKZW",
-      "part_numbers": [
-        "9655646"
-      ],
-      "vehicles": [
-        "GM"
-      ],
-      "fitment_source": "ebay_listing+title",
-      "fitment_confidence": "medium",
-      "fitment": {
-        "part_numbers": [
-          "9655646"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": null,
-            "year_to": null,
-            "make": "GM",
-            "model": "",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "GM"
-        ],
-        "raw_compat_rows": 1,
-        "source": "ebay_listing+title",
-        "confidence": "medium",
-        "ebay_item_id": "920247482759",
-        "type": "Door Hinge Pin",
-        "brand": "General Motors",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Doors, Trunk Lids & Hatches:Lift Supports, Latches, Hinges & Additional Parts",
-        "ebay_category_id": "262150",
-        "fetched": true,
-        "fetch_title": "General Motors 9655646 Front Door Upper Hinge Pin NOS Genuine GM OEM Obsolete"
-      },
-      "vehicle_count_raw": 1,
-      "ebay_item_id": "920247482759",
-      "ebay_type": "Door Hinge Pin",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Doors, Trunk Lids & Hatches:Lift Supports, Latches, Hinges & Additional Parts",
-      "images": [
-        "../assets/pdp-gallery/B4OSEGBJEJHL6IKONKEX4LIX/02.webp",
-        "../assets/pdp-gallery/B4OSEGBJEJHL6IKONKEX4LIX/03.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
-      "interchange": []
-    },
-    {
       "id": "OLBHPBPDZQJ56VREPWWYQ6VX",
       "name": "Genuine GM 337559 Black Ring Flat Washer NOS 1982-1996 Chevrolet Caprice OEM",
       "price": 19.99,
@@ -166977,19 +166915,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "2S4VMFHNZTMRDE76RW4E654K",
-      "ebay_item_id": "920247519643",
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "3300A"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Digital Multimeter",
-      "ebay_brand": "Innova",
-      "ebay_category": "Business & Industrial:Test, Measurement & Inspection:Test Meters & Detectors:Multimeters",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -167010,11 +166938,21 @@
         "fetched": true,
         "fetch_title": "Innova 3300A Digital Multimeter Hands-Free DMM Tester Volt Ohm Meter NOS"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920247519643",
+      "ebay_type": "Digital Multimeter",
+      "ebay_brand": "Innova",
+      "ebay_category": "Business & Industrial:Test, Measurement & Inspection:Test Meters & Detectors:Multimeters",
       "images": [
         "../assets/pdp-gallery/F2PADI5236SVJHONV4A5BJT5/02.webp",
         "../assets/pdp-gallery/F2PADI5236SVJHONV4A5BJT5/03.webp",
         "../assets/pdp-gallery/F2PADI5236SVJHONV4A5BJT5/04.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "ZXALW2LYZ4CTQHO7J7INXLHW",
@@ -184695,19 +184633,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "7QZZ3T524VLNANZU46N6M7OP",
-      "ebay_item_id": "920247543745",
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "CF491"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Clutch Friction Disc",
-      "ebay_brand": "Perfection",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -184728,6 +184656,11 @@
         "fetched": true,
         "fetch_title": "Perfection CF491 Clutch Disc 10-3/8\" NOS 10 Spline 1-3/8\" Shaft Made in USA"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920247543745",
+      "ebay_type": "Clutch Friction Disc",
+      "ebay_brand": "Perfection",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
       "images": [
         "../assets/pdp-gallery/RLCR46BKBAP7MBCI7B2QI53W/02.webp",
         "../assets/pdp-gallery/RLCR46BKBAP7MBCI7B2QI53W/03.webp",
@@ -184735,7 +184668,12 @@
         "../assets/pdp-gallery/RLCR46BKBAP7MBCI7B2QI53W/05.webp",
         "../assets/pdp-gallery/RLCR46BKBAP7MBCI7B2QI53W/06.webp",
         "../assets/pdp-gallery/RLCR46BKBAP7MBCI7B2QI53W/07.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "M62NMO67GI7R7RKWLOZDP5RP",
@@ -207106,5 +207044,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-12T15:03:57Z"
+  "fitment_built": "2026-12-12T16:04:08Z"
 }
