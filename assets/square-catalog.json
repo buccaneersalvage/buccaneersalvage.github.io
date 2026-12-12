@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T08:06:12Z",
+  "updated": "2026-12-12T09:05:48Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1247,
+  "count": 1252,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -33535,6 +33535,82 @@
       "condition_id": "1500",
       "stock": 1,
       "interchange": []
+    },
+    {
+      "id": "CILAMEW6K3D3XPMOZXLUGXVD",
+      "name": "Wagner F120872 Brake Hydraulic Hose Line NOS Flexible Replacement Part Hoses",
+      "price": 14.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/641dd35715956d023d875e4f55658ea13444596f/original.jpeg",
+      "url": "https://square.link/u/nLSbc2cA",
+      "category": "brake",
+      "checkout": true,
+      "variation_id": "QTHASG6Q6NAVLPDO3JAEQJTB",
+      "ebay_item_id": "920246617469",
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "F120872"
+      ],
+      "interchange": [],
+      "vehicles": [
+        "1985\u20131988 Ford E-250 Econoline",
+        "1985\u20131989 Ford E-350 Econoline"
+      ],
+      "vehicle_count_raw": 276,
+      "ebay_type": "Brake Hose",
+      "ebay_brand": "Wagner",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Hoses, Lines & Fittings",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "high",
+      "fitment": {
+        "part_numbers": [
+          "F120872"
+        ],
+        "interchange": [],
+        "vehicles": [
+          {
+            "year_from": 1985,
+            "year_to": 1988,
+            "make": "Ford",
+            "model": "E-250 Econoline",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1985,
+            "year_to": 1989,
+            "make": "Ford",
+            "model": "E-350 Econoline",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "1985\u20131988 Ford E-250 Econoline",
+          "1985\u20131989 Ford E-350 Econoline"
+        ],
+        "raw_compat_rows": 276,
+        "source": "ebay_listing",
+        "confidence": "high",
+        "ebay_item_id": "920246617469",
+        "type": "Brake Hose",
+        "brand": "Wagner",
+        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Hoses, Lines & Fittings",
+        "ebay_category_id": "33561",
+        "fetched": true,
+        "fetch_title": "Wagner F120872 Brake Hydraulic Hose Line NOS Flexible Replacement Part Hoses"
+      },
+      "images": [
+        "../assets/pdp-gallery/CILAMEW6K3D3XPMOZXLUGXVD/02.webp",
+        "../assets/pdp-gallery/CILAMEW6K3D3XPMOZXLUGXVD/03.webp",
+        "../assets/pdp-gallery/CILAMEW6K3D3XPMOZXLUGXVD/04.webp",
+        "../assets/pdp-gallery/CILAMEW6K3D3XPMOZXLUGXVD/05.webp"
+      ]
     },
     {
       "id": "7TUI4ZKQI3TI3PQ63GO5GNIW",
@@ -124783,7 +124859,7 @@
       "name": "25M16V Type 780 Dryer Gas Solenoid Valve Used 12VDC 0.480A 1/2 PSI Mexico",
       "price": 65.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2c7f351228cdb0b2ef33b318a2b2114808e3dd2a/original.jpeg",
-      "url": "https://square.link/u/EYProGMW",
+      "url": "https://square.link/u/b85xfCCP",
       "category": "other",
       "checkout": true,
       "variation_id": "2RYHBNUYL7IEATRVKSA6MWIB",
@@ -124802,7 +124878,7 @@
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "medium",
-        "ebay_item_id": "920246173720",
+        "ebay_item_id": "920246718887",
         "type": "Dryer Gas Solenoid Valve",
         "brand": "Unbranded",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Other Air & Fuel Delivery",
@@ -124811,7 +124887,7 @@
         "fetch_title": "25M16V Type 780 Dryer Gas Solenoid Valve Used 12VDC 0.480A 1/2 PSI Mexico"
       },
       "vehicle_count_raw": 0,
-      "ebay_item_id": "920246173720",
+      "ebay_item_id": "920246718887",
       "ebay_type": "Dryer Gas Solenoid Valve",
       "ebay_brand": "Unbranded",
       "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Other Air & Fuel Delivery",
@@ -132160,6 +132236,65 @@
       ],
       "condition_id": "3000",
       "stock": 1
+    },
+    {
+      "id": "APBOMPWHFOHNAN3A4QJ5SV2E",
+      "name": "Adjustable Vacuum Modulator for GM TH350 TH400 Turbo 350 400 Push-In Open Box",
+      "price": 29.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/14796f07b8594f2406bf68db301fb0c8693fe41a/original.jpeg",
+      "url": "https://square.link/u/dAH5KbcP",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "HBHZN63HUUQ422IBPSYIYFNZ",
+      "ebay_item_id": "920246590813",
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": [
+        "GM"
+      ],
+      "vehicle_count_raw": 1,
+      "ebay_type": "Transmission Vacuum Modulator",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Transmission & Drivetrain:Automatic Transmission Parts",
+      "fitment_source": "ebay_listing+title",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [],
+        "interchange": [],
+        "vehicles": [
+          {
+            "year_from": null,
+            "year_to": null,
+            "make": "GM",
+            "model": "",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "GM"
+        ],
+        "raw_compat_rows": 1,
+        "source": "ebay_listing+title",
+        "confidence": "medium",
+        "ebay_item_id": "920246590813",
+        "type": "Transmission Vacuum Modulator",
+        "brand": "Unbranded",
+        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Transmission & Drivetrain:Automatic Transmission Parts",
+        "ebay_category_id": "33727",
+        "fetched": true,
+        "fetch_title": "Adjustable Vacuum Modulator for GM TH350 TH400 Turbo 350 400 Push-In Open Box"
+      },
+      "images": [
+        "../assets/pdp-gallery/APBOMPWHFOHNAN3A4QJ5SV2E/02.webp",
+        "../assets/pdp-gallery/APBOMPWHFOHNAN3A4QJ5SV2E/03.webp",
+        "../assets/pdp-gallery/APBOMPWHFOHNAN3A4QJ5SV2E/04.webp"
+      ]
     },
     {
       "id": "CIHIYVMJAKMSDPJQCDRT4BBO",
@@ -158175,21 +158310,12 @@
       "category": "other",
       "checkout": true,
       "variation_id": "GF34WI2OAOKMK2SASHAWBRJN",
-      "ebay_item_id": "920246462944",
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "15592274"
       ],
-      "interchange": [],
       "vehicles": [
         "GM"
       ],
-      "vehicle_count_raw": 1,
-      "ebay_type": "Clutch Pedal Pivot Spacer",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Other Car & Truck Parts & Accessories",
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
       "fitment": {
@@ -158223,11 +158349,20 @@
         "fetched": true,
         "fetch_title": "General Motors 15592274 Spacer NOS Lot of 7 GM Genuine Unused Old Stock"
       },
+      "vehicle_count_raw": 1,
+      "ebay_item_id": "920246462944",
+      "ebay_type": "Clutch Pedal Pivot Spacer",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Other Car & Truck Parts & Accessories",
       "images": [
         "../assets/pdp-gallery/YYBJTRXR7SGFO75GIYJJ3QHF/02.webp",
         "../assets/pdp-gallery/YYBJTRXR7SGFO75GIYJJ3QHF/03.webp",
         "../assets/pdp-gallery/YYBJTRXR7SGFO75GIYJJ3QHF/04.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": []
     },
     {
       "id": "OLBHPBPDZQJ56VREPWWYQ6VX",
@@ -160441,6 +160576,69 @@
       "interchange": []
     },
     {
+      "id": "5NX42K5FNATE2IGIH52VNKCM",
+      "name": "GM 3874250 Outside Rear View Mirror Gasket NOS General Motors Genuine OEM Part",
+      "price": 21.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/93928488aad2d5dab20504340d9a6d46eec8380a/original.jpeg",
+      "url": "https://square.link/u/PPbuAQos",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "B7LU67BHGZVE3MSDKDIFB2J6",
+      "ebay_item_id": "920246637791",
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "3874250"
+      ],
+      "interchange": [],
+      "vehicles": [
+        "GM"
+      ],
+      "vehicle_count_raw": 1,
+      "ebay_type": "Mirror Gasket",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Body Moldings & Trims",
+      "fitment_source": "ebay_listing+title",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [
+          "3874250"
+        ],
+        "interchange": [],
+        "vehicles": [
+          {
+            "year_from": null,
+            "year_to": null,
+            "make": "GM",
+            "model": "",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "GM"
+        ],
+        "raw_compat_rows": 1,
+        "source": "ebay_listing+title",
+        "confidence": "medium",
+        "ebay_item_id": "920246637791",
+        "type": "Mirror Gasket",
+        "brand": "General Motors",
+        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Body Moldings & Trims",
+        "ebay_category_id": "33654",
+        "fetched": true,
+        "fetch_title": "GM 3874250 Outside Rear View Mirror Gasket NOS General Motors Genuine OEM Part"
+      },
+      "images": [
+        "../assets/pdp-gallery/5NX42K5FNATE2IGIH52VNKCM/02.webp",
+        "../assets/pdp-gallery/5NX42K5FNATE2IGIH52VNKCM/03.webp",
+        "../assets/pdp-gallery/5NX42K5FNATE2IGIH52VNKCM/04.webp"
+      ]
+    },
+    {
       "id": "US7GIXPBWBWFTXGCKJLFLT4V",
       "name": "GM 3989348 Valve Cover Grommet NOS Genuine General Motors OEM Sold Each",
       "price": 15.99,
@@ -160876,6 +161074,68 @@
       "condition_id": "3000",
       "stock": 1,
       "interchange": []
+    },
+    {
+      "id": "Z4K7VWM5F2UVK4LAD4TCIMHI",
+      "name": "GM 555970 Glove Box Latch Catch Assembly Silver No Lock NOS General Motors",
+      "price": 32.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/088253cc4df821b8b4e538423594457c695466bf/original.jpeg",
+      "url": "https://square.link/u/er4GBRAM",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "FJQBZYGZXH6UYOXTR23KQ6D6",
+      "ebay_item_id": "920246625588",
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "20194374"
+      ],
+      "interchange": [],
+      "vehicles": [
+        "GM"
+      ],
+      "vehicle_count_raw": 1,
+      "ebay_type": "Lock Case and Rotor",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Interior Parts & Accessories:Dash Panels & Glove Boxes:Glove Boxes, Doors & Latches",
+      "fitment_source": "ebay_listing+title",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [
+          "20194374"
+        ],
+        "interchange": [],
+        "vehicles": [
+          {
+            "year_from": null,
+            "year_to": null,
+            "make": "GM",
+            "model": "",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "GM"
+        ],
+        "raw_compat_rows": 1,
+        "source": "ebay_listing+title",
+        "confidence": "medium",
+        "ebay_item_id": "920246625588",
+        "type": "Lock Case and Rotor",
+        "brand": "General Motors",
+        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Interior Parts & Accessories:Dash Panels & Glove Boxes:Glove Boxes, Doors & Latches",
+        "ebay_category_id": "33698",
+        "fetched": true,
+        "fetch_title": "GM 555970 Glove Box Latch Catch Assembly Silver No Lock NOS General Motors"
+      },
+      "images": [
+        "../assets/pdp-gallery/Z4K7VWM5F2UVK4LAD4TCIMHI/02.webp",
+        "../assets/pdp-gallery/Z4K7VWM5F2UVK4LAD4TCIMHI/03.webp"
+      ]
     },
     {
       "id": "D4ADTAA2AU2OQAGUQ2CNE54H",
@@ -185317,7 +185577,8 @@
       "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Ignition Modules",
       "images": [
         "../assets/pdp-gallery/W27RMVL66GHCYLVY2VAFVA22/02.webp",
-        "../assets/pdp-gallery/W27RMVL66GHCYLVY2VAFVA22/03.webp"
+        "../assets/pdp-gallery/W27RMVL66GHCYLVY2VAFVA22/03.webp",
+        "../assets/pdp-gallery/W27RMVL66GHCYLVY2VAFVA22/04.webp"
       ],
       "condition_id": "3000",
       "stock": 1,
@@ -201088,6 +201349,54 @@
       "vehicles": []
     },
     {
+      "id": "GASFIUKZTEXZY6VB5ZU6NA7P",
+      "name": "Unbranded 905C937-002 Cycle Switch 120V 50-60Hz 5W Dryer Washer Part Appliance",
+      "price": 12.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/db451e01aba91375f5ea04937e42786d07344b50/original.jpeg",
+      "url": "https://square.link/u/oIuRIrcS",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "2ONKQ52ADRHUDQLERYFBBIEK",
+      "ebay_item_id": "920246650165",
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "905C937-002"
+      ],
+      "interchange": [],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Buzzer Switch",
+      "ebay_brand": "GE",
+      "ebay_category": "Home & Garden:Major Appliances:Major Appliances Parts & Accessories:Washer & Dryer Parts",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [
+          "905C937-002"
+        ],
+        "interchange": [],
+        "vehicles": [],
+        "vehicle_labels": [],
+        "raw_compat_rows": 0,
+        "source": "ebay_listing",
+        "confidence": "medium",
+        "ebay_item_id": "920246650165",
+        "type": "Buzzer Switch",
+        "brand": "GE",
+        "ebay_category": "Home & Garden:Major Appliances:Major Appliances Parts & Accessories:Washer & Dryer Parts",
+        "ebay_category_id": "99697",
+        "fetched": true,
+        "fetch_title": "Unbranded 905C937-002 Cycle Switch 120V 50-60Hz 5W Dryer Washer Part Appliance"
+      },
+      "images": [
+        "../assets/pdp-gallery/GASFIUKZTEXZY6VB5ZU6NA7P/02.webp",
+        "../assets/pdp-gallery/GASFIUKZTEXZY6VB5ZU6NA7P/03.webp",
+        "../assets/pdp-gallery/GASFIUKZTEXZY6VB5ZU6NA7P/04.webp"
+      ]
+    },
+    {
       "id": "UGOOWETPOWTPYFAZJETMH3FI",
       "name": "Unbranded HVAC Climate Control Panel A/C Heater Control Unit Used Dash Pull",
       "price": 34.99,
@@ -205162,5 +205471,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-12T08:06:12Z"
+  "fitment_built": "2026-12-12T09:05:48Z"
 }
