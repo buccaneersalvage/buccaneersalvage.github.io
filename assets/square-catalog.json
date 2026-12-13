@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:02:30Z",
+  "updated": "2026-12-13T03:02:17Z",
   "store": "https://buccaneersalvage.square.site/",
   "count": 1272,
   "items": [
@@ -30029,6 +30029,9 @@
         "D031",
         "FDB2"
       ],
+      "interchange": [
+        "Ferodo FDB2"
+      ],
       "vehicles": [
         "1964\u20131968 Alfa Romeo Giulia",
         "1973\u20131974 Audi 100 Series",
@@ -30142,10 +30145,7 @@
         "../assets/pdp-gallery/KDA7INW5WTYHGIE3TIYZF6JA/05.webp"
       ],
       "condition_id": "1500",
-      "stock": 1,
-      "interchange": [
-        "Ferodo FDB2"
-      ]
+      "stock": 1
     },
     {
       "id": "MV4FACZJQKOQZGNFCYJA6MDF",
@@ -39321,6 +39321,9 @@
         "1J0129620",
         "1J0129620A"
       ],
+      "interchange": [
+        "WIX 42472"
+      ],
       "vehicles": [
         "1999\u20132011 Audi TT",
         "1998\u20132010 Volkswagen Beetle",
@@ -39446,10 +39449,7 @@
         "../assets/pdp-gallery/67HCXJ5DAGZTVU4JHC4LV543/05.webp"
       ],
       "condition_id": "1500",
-      "stock": 1,
-      "interchange": [
-        "WIX 42472"
-      ]
+      "stock": 1
     },
     {
       "id": "TMVAM6WSQIMVZSAZLGAPPJSD",
@@ -47419,7 +47419,6 @@
       "part_numbers": [
         "33323"
       ],
-      "interchange": [],
       "vehicles": [
         "1988\u20131990 Dodge Daytona",
         "1988\u20131990 Dodge Dynasty",
@@ -47647,7 +47646,8 @@
         "../assets/pdp-gallery/W2X6KTM65AVJCG5H63ESWO2K/04.webp"
       ],
       "condition_id": "1500",
-      "stock": 1
+      "stock": 1,
+      "interchange": []
     },
     {
       "id": "LA6LZZYHMJ3F2RKMYAJDDYES",
@@ -73454,7 +73454,7 @@
     },
     {
       "id": "P3S42QL26HEJARCXKE3OLO6Z",
-      "name": "IAD D433HP Distributor Rotor NOS HEI Style Replaces DR318X D157P DR51CS 1280M",
+      "name": "IAD D433HP HEI Distributor Rotor NOS 1975-1977 Chevy C10 K10 Nova Camaro DR318X",
       "price": 24.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dd7d6631c811d9b1a5ce5157bc7e5ea1102d8bf5/original.jpeg",
       "url": "https://square.link/u/0MOCdRTl",
@@ -73468,12 +73468,8 @@
         "Standard DR318X",
         "BWD D157P",
         "Niehoff DR51CS",
-        "KEM 1280M",
-        "DR318X",
-        "D157P",
-        "DR51CS"
+        "KEM 1280M"
       ],
-      "vehicles": [],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
@@ -73484,14 +73480,629 @@
           "Standard DR318X",
           "BWD D157P",
           "Niehoff DR51CS",
-          "KEM 1280M",
-          "DR318X",
-          "D157P",
-          "DR51CS"
+          "KEM 1280M"
         ],
-        "vehicles": [],
-        "vehicle_labels": [],
-        "raw_compat_rows": 8,
+        "vehicles": [
+          {
+            "year_from": 1975,
+            "year_to": 1975,
+            "make": "Buick",
+            "model": "Apollo",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Checker",
+            "model": "Marathon",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "C10",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "C10 Suburban",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "C20",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "C20 Suburban",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "C30",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "Camaro",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "Caprice",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "El Camino",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "G10",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "G20",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "G30",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1978,
+            "make": "Chevrolet",
+            "model": "Impala",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "K10",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "K10 Suburban",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "K20",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "K20 Suburban",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "K30",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "K5 Blazer",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1975,
+            "make": "Chevrolet",
+            "model": "Malibu",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "Monza",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "Nova",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "P10",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "P20",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Chevrolet",
+            "model": "P30",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "C15",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "C15 Suburban",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "C25",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "C25 Suburban",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1982,
+            "year_to": 1984,
+            "make": "GMC",
+            "model": "C2500 Suburban",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "C35",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "G15",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "G25",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "G35",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "Jimmy",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "K15",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "K15 Suburban",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "K25",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "K25 Suburban",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "K35",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "P25",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "P35",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1976,
+            "year_to": 1977,
+            "make": "GMC",
+            "model": "Sprint",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1976,
+            "make": "Oldsmobile",
+            "model": "Cutlass",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1976,
+            "make": "Oldsmobile",
+            "model": "Cutlass Supreme",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1976,
+            "make": "Oldsmobile",
+            "model": "Omega",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1976,
+            "year_to": 1977,
+            "make": "Oldsmobile",
+            "model": "Starfire",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1977,
+            "make": "Pontiac",
+            "model": "Astre",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1976,
+            "make": "Pontiac",
+            "model": "Firebird",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Pontiac",
+            "model": "Grand LeMans",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1977,
+            "make": "Pontiac",
+            "model": "Laurentian",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Pontiac",
+            "model": "LeMans",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1977,
+            "make": "Pontiac",
+            "model": "Parisienne",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1976,
+            "year_to": 1977,
+            "make": "Pontiac",
+            "model": "Sunbird",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1976,
+            "make": "Pontiac",
+            "model": "Ventura",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "1975\u20131977 Chevrolet C10",
+          "1975\u20131977 Chevrolet Camaro",
+          "1975\u20131977 Chevrolet K10",
+          "1975\u20131977 Chevrolet Nova",
+          "1975 Buick Apollo",
+          "1975\u20131977 Checker Marathon",
+          "1975\u20131977 Chevrolet C10 Suburban",
+          "1975\u20131977 Chevrolet C20",
+          "1975\u20131977 Chevrolet C20 Suburban",
+          "1975\u20131977 Chevrolet C30",
+          "1977 Chevrolet Caprice",
+          "1975\u20131977 Chevrolet El Camino",
+          "1975\u20131977 Chevrolet G10",
+          "1975\u20131977 Chevrolet G20",
+          "1975\u20131977 Chevrolet G30",
+          "1977\u20131978 Chevrolet Impala",
+          "1975\u20131977 Chevrolet K10 Suburban",
+          "1975\u20131977 Chevrolet K20",
+          "1975\u20131977 Chevrolet K20 Suburban",
+          "1977 Chevrolet K30",
+          "1975\u20131977 Chevrolet K5 Blazer",
+          "1975 Chevrolet Malibu",
+          "1975\u20131977 Chevrolet Monza",
+          "1975\u20131977 Chevrolet P10",
+          "1975\u20131977 Chevrolet P20",
+          "1975\u20131977 Chevrolet P30",
+          "1975\u20131977 GMC C15",
+          "1975\u20131977 GMC C15 Suburban",
+          "1975\u20131977 GMC C25",
+          "1975\u20131977 GMC C25 Suburban",
+          "1982\u20131984 GMC C2500 Suburban",
+          "1975\u20131977 GMC C35",
+          "1975\u20131977 GMC G15",
+          "1975\u20131977 GMC G25",
+          "1975\u20131977 GMC G35",
+          "1975\u20131977 GMC Jimmy",
+          "1975\u20131977 GMC K15",
+          "1975\u20131977 GMC K15 Suburban",
+          "1975\u20131977 GMC K25",
+          "1975\u20131977 GMC K25 Suburban",
+          "1977 GMC K35",
+          "1977 GMC P25",
+          "1977 GMC P35",
+          "1976\u20131977 GMC Sprint",
+          "1975\u20131976 Oldsmobile Cutlass",
+          "1975\u20131976 Oldsmobile Cutlass Supreme",
+          "1975\u20131976 Oldsmobile Omega",
+          "1976\u20131977 Oldsmobile Starfire",
+          "1977 Pontiac Astre",
+          "1975\u20131976 Pontiac Firebird",
+          "1975\u20131977 Pontiac Grand LeMans",
+          "1977 Pontiac Laurentian",
+          "1975\u20131977 Pontiac LeMans",
+          "1977 Pontiac Parisienne",
+          "1976\u20131977 Pontiac Sunbird",
+          "1975\u20131976 Pontiac Ventura"
+        ],
+        "raw_compat_rows": 2015,
         "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398310435889",
@@ -73500,9 +74111,9 @@
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Distributor Rotors",
         "ebay_category_id": "262181",
         "fetched": true,
-        "fetch_title": "IAD D433HP Distributor Rotor NOS HEI Style Replaces DR318X D157P DR51CS 1280M"
+        "fetch_title": "IAD D433HP HEI Distributor Rotor NOS 1975-1977 Chevy C10 K10 Nova Camaro DR318X"
       },
-      "vehicle_count_raw": 8,
+      "vehicle_count_raw": 2015,
       "ebay_item_id": "398310435889",
       "ebay_type": "Distributor Rotor",
       "ebay_brand": "IAD",
@@ -73514,7 +74125,65 @@
         "../assets/pdp-gallery/P3S42QL26HEJARCXKE3OLO6Z/05.webp"
       ],
       "condition_id": "1500",
-      "stock": 1
+      "stock": 1,
+      "vehicles": [
+        "1975\u20131977 Chevrolet C10",
+        "1975\u20131977 Chevrolet Camaro",
+        "1975\u20131977 Chevrolet K10",
+        "1975\u20131977 Chevrolet Nova",
+        "1975 Buick Apollo",
+        "1975\u20131977 Checker Marathon",
+        "1975\u20131977 Chevrolet C10 Suburban",
+        "1975\u20131977 Chevrolet C20",
+        "1975\u20131977 Chevrolet C20 Suburban",
+        "1975\u20131977 Chevrolet C30",
+        "1977 Chevrolet Caprice",
+        "1975\u20131977 Chevrolet El Camino",
+        "1975\u20131977 Chevrolet G10",
+        "1975\u20131977 Chevrolet G20",
+        "1975\u20131977 Chevrolet G30",
+        "1977\u20131978 Chevrolet Impala",
+        "1975\u20131977 Chevrolet K10 Suburban",
+        "1975\u20131977 Chevrolet K20",
+        "1975\u20131977 Chevrolet K20 Suburban",
+        "1977 Chevrolet K30",
+        "1975\u20131977 Chevrolet K5 Blazer",
+        "1975 Chevrolet Malibu",
+        "1975\u20131977 Chevrolet Monza",
+        "1975\u20131977 Chevrolet P10",
+        "1975\u20131977 Chevrolet P20",
+        "1975\u20131977 Chevrolet P30",
+        "1975\u20131977 GMC C15",
+        "1975\u20131977 GMC C15 Suburban",
+        "1975\u20131977 GMC C25",
+        "1975\u20131977 GMC C25 Suburban",
+        "1982\u20131984 GMC C2500 Suburban",
+        "1975\u20131977 GMC C35",
+        "1975\u20131977 GMC G15",
+        "1975\u20131977 GMC G25",
+        "1975\u20131977 GMC G35",
+        "1975\u20131977 GMC Jimmy",
+        "1975\u20131977 GMC K15",
+        "1975\u20131977 GMC K15 Suburban",
+        "1975\u20131977 GMC K25",
+        "1975\u20131977 GMC K25 Suburban",
+        "1977 GMC K35",
+        "1977 GMC P25",
+        "1977 GMC P35",
+        "1976\u20131977 GMC Sprint",
+        "1975\u20131976 Oldsmobile Cutlass",
+        "1975\u20131976 Oldsmobile Cutlass Supreme",
+        "1975\u20131976 Oldsmobile Omega",
+        "1976\u20131977 Oldsmobile Starfire",
+        "1977 Pontiac Astre",
+        "1975\u20131976 Pontiac Firebird",
+        "1975\u20131977 Pontiac Grand LeMans",
+        "1977 Pontiac Laurentian",
+        "1975\u20131977 Pontiac LeMans",
+        "1977 Pontiac Parisienne",
+        "1976\u20131977 Pontiac Sunbird",
+        "1975\u20131976 Pontiac Ventura"
+      ]
     },
     {
       "id": "4KCC2BYBB5UEG2PK6YUUH4ML",
@@ -80472,7 +81141,7 @@
     },
     {
       "id": "Y2ULLYQB45OWGOE55DJBMEH3",
-      "name": "LaSalle 780077 Spark Plug Wire Set NOS 7mm 4 Cyl Original Equipment Replacement",
+      "name": "LaSalle 780077 Spark Plug Wire Set NOS 7mm 4 Cyl 1979-1993 Saab 900 Mazda 626",
       "price": 50.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/90400d485746ecfcb41c70d2e35cc1fc8030eaa2/original.jpeg",
       "url": "https://square.link/u/8FOTH56F",
@@ -80482,28 +81151,403 @@
       "part_numbers": [
         "780077"
       ],
-      "vehicles": [],
       "fitment_source": "ebay_listing",
-      "fitment_confidence": "medium",
+      "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
           "780077"
         ],
         "interchange": [],
-        "vehicles": [],
-        "vehicle_labels": [],
-        "raw_compat_rows": 120,
+        "vehicles": [
+          {
+            "year_from": 1992,
+            "year_to": 1992,
+            "make": "Chevrolet",
+            "model": "Metro",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1985,
+            "year_to": 1988,
+            "make": "Chevrolet",
+            "model": "Spectrum",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1989,
+            "year_to": 1990,
+            "make": "Chevrolet",
+            "model": "Tracker",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1979,
+            "year_to": 1981,
+            "make": "Datsun",
+            "model": "200SX",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1982,
+            "year_to": 1982,
+            "make": "Datsun",
+            "model": "310",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1973,
+            "make": "Fiat",
+            "model": "124",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1971,
+            "make": "Fiat",
+            "model": "850",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1994,
+            "year_to": 1997,
+            "make": "Ford",
+            "model": "Aspire",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1970,
+            "make": "Ford",
+            "model": "Cortina",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1992,
+            "year_to": 1997,
+            "make": "Geo",
+            "model": "Metro",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1989,
+            "year_to": 1989,
+            "make": "Geo",
+            "model": "Spectrum",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1989,
+            "year_to": 1990,
+            "make": "Geo",
+            "model": "Tracker",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1985,
+            "year_to": 1989,
+            "make": "Isuzu",
+            "model": "I-Mark",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1995,
+            "make": "Mazda",
+            "model": "323",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1972,
+            "year_to": 1972,
+            "make": "Mazda",
+            "model": "618",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1983,
+            "year_to": 1992,
+            "make": "Mazda",
+            "model": "626",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1987,
+            "make": "Mazda",
+            "model": "B2000",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1987,
+            "year_to": 1993,
+            "make": "Mazda",
+            "model": "B2200",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1982,
+            "make": "Mazda",
+            "model": "GLC",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1988,
+            "year_to": 1992,
+            "make": "Mazda",
+            "model": "MX-6",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1990,
+            "year_to": 1994,
+            "make": "Mazda",
+            "model": "Protege",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1971,
+            "year_to": 1974,
+            "make": "Mercury",
+            "model": "Capri",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1988,
+            "year_to": 1990,
+            "make": "Mercury",
+            "model": "Tracer",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1984,
+            "year_to": 1991,
+            "make": "Nissan",
+            "model": "Micra",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1983,
+            "year_to": 1983,
+            "make": "Nissan",
+            "model": "Pulsar",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1983,
+            "year_to": 1988,
+            "make": "Nissan",
+            "model": "Pulsar NX",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1983,
+            "year_to": 1993,
+            "make": "Nissan",
+            "model": "Sentra",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1994,
+            "year_to": 1997,
+            "make": "Pontiac",
+            "model": "Firefly",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1985,
+            "year_to": 1988,
+            "make": "Pontiac",
+            "model": "Sunburst",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1979,
+            "year_to": 1993,
+            "make": "Saab",
+            "model": "900",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1987,
+            "year_to": 1992,
+            "make": "Saab",
+            "model": "9000",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Saab",
+            "model": "99",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1989,
+            "year_to": 1997,
+            "make": "Suzuki",
+            "model": "Swift",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1979,
+            "make": "Triumph",
+            "model": "TR7",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "1983\u20131992 Mazda 626",
+          "1992 Chevrolet Metro",
+          "1985\u20131988 Chevrolet Spectrum",
+          "1989\u20131990 Chevrolet Tracker",
+          "1979\u20131981 Datsun 200SX",
+          "1982 Datsun 310",
+          "1968\u20131973 Fiat 124",
+          "1967\u20131971 Fiat 850",
+          "1994\u20131997 Ford Aspire",
+          "1968\u20131970 Ford Cortina",
+          "1992\u20131997 Geo Metro",
+          "1989 Geo Spectrum",
+          "1989\u20131990 Geo Tracker",
+          "1985\u20131989 Isuzu I-Mark",
+          "1986\u20131995 Mazda 323",
+          "1972 Mazda 618",
+          "1986\u20131987 Mazda B2000",
+          "1987\u20131993 Mazda B2200",
+          "1981\u20131982 Mazda GLC",
+          "1988\u20131992 Mazda MX-6",
+          "1990\u20131994 Mazda Protege",
+          "1971\u20131974 Mercury Capri",
+          "1988\u20131990 Mercury Tracer",
+          "1984\u20131991 Nissan Micra",
+          "1983 Nissan Pulsar",
+          "1983\u20131988 Nissan Pulsar NX",
+          "1983\u20131993 Nissan Sentra",
+          "1994\u20131997 Pontiac Firefly",
+          "1985\u20131988 Pontiac Sunburst",
+          "1979\u20131993 Saab 900",
+          "1987\u20131992 Saab 9000",
+          "1975\u20131980 Saab 99",
+          "1989\u20131997 Suzuki Swift",
+          "1975\u20131979 Triumph TR7"
+        ],
+        "raw_compat_rows": 838,
         "source": "ebay_listing",
-        "confidence": "medium",
+        "confidence": "high",
         "ebay_item_id": "398357215196",
         "type": "Spark Plug Wire Set",
         "brand": "LaSalle",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Ignition Wires & Coil Boots",
         "ebay_category_id": "33692",
         "fetched": true,
-        "fetch_title": "LaSalle 780077 Spark Plug Wire Set NOS 7mm 4 Cyl Original Equipment Replacement"
+        "fetch_title": "LaSalle 780077 Spark Plug Wire Set NOS 7mm 4 Cyl 1979-1993 Saab 900 Mazda 626"
       },
-      "vehicle_count_raw": 120,
+      "vehicle_count_raw": 838,
       "ebay_item_id": "398357215196",
       "ebay_type": "Spark Plug Wire Set",
       "ebay_brand": "LaSalle",
@@ -80517,7 +81561,43 @@
       ],
       "condition_id": "1500",
       "stock": 1,
-      "interchange": []
+      "interchange": [],
+      "vehicles": [
+        "1983\u20131992 Mazda 626",
+        "1992 Chevrolet Metro",
+        "1985\u20131988 Chevrolet Spectrum",
+        "1989\u20131990 Chevrolet Tracker",
+        "1979\u20131981 Datsun 200SX",
+        "1982 Datsun 310",
+        "1968\u20131973 Fiat 124",
+        "1967\u20131971 Fiat 850",
+        "1994\u20131997 Ford Aspire",
+        "1968\u20131970 Ford Cortina",
+        "1992\u20131997 Geo Metro",
+        "1989 Geo Spectrum",
+        "1989\u20131990 Geo Tracker",
+        "1985\u20131989 Isuzu I-Mark",
+        "1986\u20131995 Mazda 323",
+        "1972 Mazda 618",
+        "1986\u20131987 Mazda B2000",
+        "1987\u20131993 Mazda B2200",
+        "1981\u20131982 Mazda GLC",
+        "1988\u20131992 Mazda MX-6",
+        "1990\u20131994 Mazda Protege",
+        "1971\u20131974 Mercury Capri",
+        "1988\u20131990 Mercury Tracer",
+        "1984\u20131991 Nissan Micra",
+        "1983 Nissan Pulsar",
+        "1983\u20131988 Nissan Pulsar NX",
+        "1983\u20131993 Nissan Sentra",
+        "1994\u20131997 Pontiac Firefly",
+        "1985\u20131988 Pontiac Sunburst",
+        "1979\u20131993 Saab 900",
+        "1987\u20131992 Saab 9000",
+        "1975\u20131980 Saab 99",
+        "1989\u20131997 Suzuki Swift",
+        "1975\u20131979 Triumph TR7"
+      ]
     },
     {
       "id": "O4IPWQNNMJTSTBGLEOHORTD4",
@@ -100012,9 +101092,9 @@
         "Honda 44333-634-013"
       ],
       "vehicles": [
+        "1979\u20131982 Datsun 310",
         "1976\u20131980 Honda Accord",
         "1973\u20131983 Honda Civic",
-        "1979\u20131982 Datsun 310",
         "1976\u20131978 Datsun F10",
         "1979\u20131982 Honda Prelude"
       ],
@@ -100085,9 +101165,9 @@
           }
         ],
         "vehicle_labels": [
+          "1979\u20131982 Datsun 310",
           "1976\u20131980 Honda Accord",
           "1973\u20131983 Honda Civic",
-          "1979\u20131982 Datsun 310",
           "1976\u20131978 Datsun F10",
           "1979\u20131982 Honda Prelude"
         ],
@@ -171161,7 +172241,7 @@
     },
     {
       "id": "NR5MW6ZPP376JBGHQ5HQUACE",
-      "name": "KEM AR218 Accessory Relay NOS 86-92 Chrysler Town & Country Dodge Diplomat",
+      "name": "KEM AR218 Accessory Relay NOS 86-92 Chrysler Town & Country Plymouth Colt Expo",
       "price": 19.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a836e8b4f76e9e4d5a0642b932c961a0d0343f05/original.jpeg",
       "url": "https://square.link/u/PQ0vXBRp",
@@ -171176,15 +172256,16 @@
       "interchange": [
         "Standard RY-98",
         "Echlin AR152",
-        "BWD R3092"
+        "BWD R3092",
+        "Chrysler 4379203"
       ],
       "vehicles": [
         "1986\u20131991 Chrysler Town & Country",
-        "1987 Dodge Diplomat",
-        "1987 Dodge Charger",
-        "1987\u20131989 Plymouth Caravelle",
         "1987\u20131992 Plymouth Colt",
         "1987\u20131989 Plymouth Expo",
+        "1987 Dodge Charger",
+        "1987 Dodge Diplomat",
+        "1987\u20131989 Plymouth Caravelle",
         "1987\u20131989 Plymouth Gran Fury"
       ],
       "fitment_source": "ebay_listing",
@@ -171198,7 +172279,8 @@
         "interchange": [
           "Standard RY-98",
           "Echlin AR152",
-          "BWD R3092"
+          "BWD R3092",
+          "Chrysler 4379203"
         ],
         "vehicles": [
           {
@@ -171274,11 +172356,11 @@
         ],
         "vehicle_labels": [
           "1986\u20131991 Chrysler Town & Country",
-          "1987 Dodge Diplomat",
-          "1987 Dodge Charger",
-          "1987\u20131989 Plymouth Caravelle",
           "1987\u20131992 Plymouth Colt",
           "1987\u20131989 Plymouth Expo",
+          "1987 Dodge Charger",
+          "1987 Dodge Diplomat",
+          "1987\u20131989 Plymouth Caravelle",
           "1987\u20131989 Plymouth Gran Fury"
         ],
         "raw_compat_rows": 124,
@@ -171288,9 +172370,9 @@
         "type": "Accessory Relay",
         "brand": "KEM",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Starters, Alternators, ECUs & Wiring:Relays",
-        "ebay_category_id": "",
+        "ebay_category_id": "262222",
         "fetched": true,
-        "fetch_title": "KEM AR218 Accessory Relay NOS 86-92 Chrysler Town & Country Dodge Diplomat"
+        "fetch_title": "KEM AR218 Accessory Relay NOS 86-92 Chrysler Town & Country Plymouth Colt Expo"
       },
       "vehicle_count_raw": 124,
       "ebay_item_id": "920129156913",
@@ -175447,19 +176529,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "DQRAFJCXXW2U3UTVB6TYAHYH",
-      "ebay_item_id": "920248978279",
-      "condition_id": "7000",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "B60"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Coffee Maker",
-      "ebay_brand": "Keurig",
-      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Coffee, Tea & Espresso Makers:Pod & Capsule Coffee Machines",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -175480,6 +176552,11 @@
         "fetched": true,
         "fetch_title": "Keurig B60 Single Cup K-Cup Pod Coffee Maker Brewing System 1500W For Parts"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920248978279",
+      "ebay_type": "Coffee Maker",
+      "ebay_brand": "Keurig",
+      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Coffee, Tea & Espresso Makers:Pod & Capsule Coffee Machines",
       "images": [
         "../assets/pdp-gallery/LJPFMBUDEDDSQWW3CN5LX2KP/02.webp",
         "../assets/pdp-gallery/LJPFMBUDEDDSQWW3CN5LX2KP/03.webp",
@@ -175487,7 +176564,12 @@
         "../assets/pdp-gallery/LJPFMBUDEDDSQWW3CN5LX2KP/05.webp",
         "../assets/pdp-gallery/LJPFMBUDEDDSQWW3CN5LX2KP/06.webp",
         "../assets/pdp-gallery/LJPFMBUDEDDSQWW3CN5LX2KP/07.webp"
-      ]
+      ],
+      "condition_id": "7000",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "SG6D3VIVGBD6OKKKXM677IGS",
@@ -209953,5 +211035,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-13T02:02:30Z"
+  "fitment_built": "2026-12-13T03:02:17Z"
 }
