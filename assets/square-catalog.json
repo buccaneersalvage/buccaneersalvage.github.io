@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-13T00:02:50Z",
+  "updated": "2026-12-13T01:02:38Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1270,
+  "count": 1271,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -6815,12 +6815,12 @@
         "118.42024"
       ],
       "vehicles": [
+        "2005\u20132015 Nissan Armada",
+        "2004\u20132015 Nissan TITAN",
         "2004\u20132010 INFINITI QX56",
         "2006\u20132010 Jeep Commander",
         "2005\u20132010 Jeep Grand Cherokee",
-        "2005\u20132015 Nissan Armada",
-        "2004 Nissan Pathfinder Armada",
-        "2004\u20132015 Nissan TITAN"
+        "2004 Nissan Pathfinder Armada"
       ],
       "fitment_source": "ebay_listing+carlson_specs",
       "fitment_confidence": "high",
@@ -6894,12 +6894,12 @@
           }
         ],
         "vehicle_labels": [
+          "2005\u20132015 Nissan Armada",
+          "2004\u20132015 Nissan TITAN",
           "2004\u20132010 INFINITI QX56",
           "2006\u20132010 Jeep Commander",
           "2005\u20132010 Jeep Grand Cherokee",
-          "2005\u20132015 Nissan Armada",
-          "2004 Nissan Pathfinder Armada",
-          "2004\u20132015 Nissan TITAN"
+          "2004 Nissan Pathfinder Armada"
         ],
         "raw_compat_rows": 346,
         "source": "ebay_listing+carlson_specs",
@@ -7178,7 +7178,7 @@
     },
     {
       "id": "UPHKK42GJ43FH2VEH3HRBZDU",
-      "name": "Carlson H1414-2 Wheel Cyl Link NOS 70-78 Challenger Charger Dakota Fury Diplomat",
+      "name": "Carlson H1414-2 Wheel Cylinder Link NOS 70-78 Dodge Charger Challenger",
       "price": 12.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/21d9d8202c97b9ae09ac6912034ed9a7a6d4fde9/original.jpeg",
       "url": "https://square.link/u/J1GLin7E",
@@ -7191,12 +7191,12 @@
         "FHH1414-2"
       ],
       "vehicles": [
+        "1970\u20131974 Dodge Challenger",
+        "1970\u20131978 Dodge Charger",
         "1963\u20131966 Chrysler 300",
         "1983\u20131989 Chrysler Fifth Avenue",
         "1981\u20131994 Dodge B150",
         "1981\u20131994 Dodge B250",
-        "1970\u20131974 Dodge Challenger",
-        "1970\u20131978 Dodge Charger",
         "1977\u20131993 Dodge D150",
         "1987\u20132002 Dodge Dakota",
         "1977\u20131989 Dodge Diplomat",
@@ -7214,7 +7214,11 @@
           "H1414",
           "FHH1414-2"
         ],
-        "interchange": [],
+        "interchange": [
+          "Raybestos H1414",
+          "BrakeBest H1414-2",
+          "FVP FHH1414-2"
+        ],
         "vehicles": [
           {
             "year_from": 1963,
@@ -7358,12 +7362,12 @@
           }
         ],
         "vehicle_labels": [
+          "1970\u20131974 Dodge Challenger",
+          "1970\u20131978 Dodge Charger",
           "1963\u20131966 Chrysler 300",
           "1983\u20131989 Chrysler Fifth Avenue",
           "1981\u20131994 Dodge B150",
           "1981\u20131994 Dodge B250",
-          "1970\u20131974 Dodge Challenger",
-          "1970\u20131978 Dodge Charger",
           "1977\u20131993 Dodge D150",
           "1987\u20132002 Dodge Dakota",
           "1977\u20131989 Dodge Diplomat",
@@ -7380,9 +7384,9 @@
         "type": "Drum Brake Wheel Cylinder Link",
         "brand": "Carlson",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
-        "ebay_category_id": "",
+        "ebay_category_id": "262087",
         "fetched": true,
-        "fetch_title": "Carlson H1414-2 Wheel Cyl Link NOS 70-78 Challenger Charger Dakota Fury Diplomat"
+        "fetch_title": "Carlson H1414-2 Wheel Cylinder Link NOS 70-78 Dodge Charger Challenger"
       },
       "vehicle_count_raw": 2119,
       "ebay_item_id": "398387965410",
@@ -7396,7 +7400,11 @@
       ],
       "condition_id": "1500",
       "stock": 1,
-      "interchange": []
+      "interchange": [
+        "Raybestos H1414",
+        "BrakeBest H1414-2",
+        "FVP FHH1414-2"
+      ]
     },
     {
       "id": "X5XKB3GVXSFSHCBS6UPXLPOG",
@@ -22973,7 +22981,7 @@
     },
     {
       "id": "7ATHA5O4QELP76WRFD5TKKU7",
-      "name": "Carlson H5635 Disc Brake Hardware Kit 88-97 Ford F-Super Duty F-53 F-59 F-450",
+      "name": "Carlson H5635 Disc Brake Hardware Kit 88-98 Ford F-Super Duty F-53 F-59 F-450",
       "price": 23.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/655461344e4e84bef45d207662c24cc4e463a5b3/original.jpeg",
       "url": "https://square.link/u/l6qaIzkA",
@@ -23092,9 +23100,9 @@
         "type": "Disc Brake Hardware Kit",
         "brand": "Carlson",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
-        "ebay_category_id": "",
+        "ebay_category_id": "262087",
         "fetched": true,
-        "fetch_title": "Carlson H5635 Disc Brake Hardware Kit 88-97 Ford F-Super Duty F-53 F-59 F-450"
+        "fetch_title": "Carlson H5635 Disc Brake Hardware Kit 88-98 Ford F-Super Duty F-53 F-59 F-450"
       },
       "vehicle_count_raw": 325,
       "ebay_item_id": "398085067698",
@@ -31092,7 +31100,7 @@
     },
     {
       "id": "VYBQUPEFPHBAKZSDPG6YPBC4",
-      "name": "UBP 8898 Rear Brake Drum NOS Cavalier Beretta Corsica Sunfire 84-02 Grand Am",
+      "name": "UBP 8898 Brake Drum NOS 84-02 Chevrolet Cavalier Beretta Corsica Pontiac Sunfire",
       "price": 39.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e1e9d34e0a00bc8e697c050d4023d4d8fc42c93b/original.jpeg",
       "url": "https://square.link/u/H1exJakg",
@@ -31106,13 +31114,13 @@
         "140385"
       ],
       "vehicles": [
-        "1986\u20131998 Buick Skylark",
         "1987\u20131996 Chevrolet Beretta",
         "1984\u20132002 Chevrolet Cavalier",
         "1987\u20131996 Chevrolet Corsica",
+        "1995\u20132002 Pontiac Sunfire",
+        "1986\u20131998 Buick Skylark",
         "1992\u20131998 Oldsmobile Achieva",
-        "1985\u20131998 Pontiac Grand Am",
-        "1995\u20132002 Pontiac Sunfire"
+        "1985\u20131998 Pontiac Grand Am"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -31123,7 +31131,12 @@
           "2093",
           "140385"
         ],
-        "interchange": [],
+        "interchange": [
+          "Wagner BD125386",
+          "AIMCO 8898",
+          "Raybestos 2093",
+          "Bendix 140385"
+        ],
         "vehicles": [
           {
             "year_from": 1986,
@@ -31197,13 +31210,13 @@
           }
         ],
         "vehicle_labels": [
-          "1986\u20131998 Buick Skylark",
           "1987\u20131996 Chevrolet Beretta",
           "1984\u20132002 Chevrolet Cavalier",
           "1987\u20131996 Chevrolet Corsica",
+          "1995\u20132002 Pontiac Sunfire",
+          "1986\u20131998 Buick Skylark",
           "1992\u20131998 Oldsmobile Achieva",
-          "1985\u20131998 Pontiac Grand Am",
-          "1995\u20132002 Pontiac Sunfire"
+          "1985\u20131998 Pontiac Grand Am"
         ],
         "raw_compat_rows": 738,
         "source": "ebay_listing",
@@ -31212,9 +31225,9 @@
         "type": "Brake Drum",
         "brand": "UBP",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Drums",
-        "ebay_category_id": "",
+        "ebay_category_id": "33565",
         "fetched": true,
-        "fetch_title": "UBP 8898 Rear Brake Drum NOS Cavalier Beretta Corsica Sunfire 84-02 Grand Am"
+        "fetch_title": "UBP 8898 Brake Drum NOS 84-02 Chevrolet Cavalier Beretta Corsica Pontiac Sunfire"
       },
       "vehicle_count_raw": 738,
       "ebay_item_id": "398391725221",
@@ -31228,7 +31241,12 @@
       ],
       "condition_id": "1500",
       "stock": 1,
-      "interchange": []
+      "interchange": [
+        "Wagner BD125386",
+        "AIMCO 8898",
+        "Raybestos 2093",
+        "Bendix 140385"
+      ]
     },
     {
       "id": "E5W6LM2IYFLBQ26MLWESLEQK",
@@ -31693,6 +31711,124 @@
       "interchange": []
     },
     {
+      "id": "24RTAKCNUCZTQDRQQ3YCSIXH",
+      "name": "Wagner EC752A Ceramic Brake Pad NOS 97-05 Chevrolet Malibu Pontiac Grand Am",
+      "price": 39.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/aa9841900382b8b93a2fc335b23f8634eef36527/original.jpeg",
+      "url": "https://square.link/u/0RJnkmV1",
+      "category": "brake",
+      "checkout": true,
+      "variation_id": "QED4PDRIVQRIPAT6B5BFQ4KR",
+      "part_numbers": [
+        "EC752A",
+        "EC7735",
+        "SG727Q",
+        "D727"
+      ],
+      "vehicles": [
+        "1997\u20132003 Chevrolet Malibu",
+        "1999\u20132005 Pontiac Grand Am",
+        "2004\u20132005 Chevrolet Classic",
+        "1999\u20132004 Oldsmobile Alero",
+        "1997\u20131999 Oldsmobile Cutlass"
+      ],
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "high",
+      "fitment": {
+        "part_numbers": [
+          "EC752A",
+          "EC7735",
+          "SG727Q",
+          "D727"
+        ],
+        "interchange": [],
+        "vehicles": [
+          {
+            "year_from": 2004,
+            "year_to": 2005,
+            "make": "Chevrolet",
+            "model": "Classic",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1997,
+            "year_to": 2003,
+            "make": "Chevrolet",
+            "model": "Malibu",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1999,
+            "year_to": 2004,
+            "make": "Oldsmobile",
+            "model": "Alero",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1997,
+            "year_to": 1999,
+            "make": "Oldsmobile",
+            "model": "Cutlass",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1999,
+            "year_to": 2005,
+            "make": "Pontiac",
+            "model": "Grand Am",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "1997\u20132003 Chevrolet Malibu",
+          "1999\u20132005 Pontiac Grand Am",
+          "2004\u20132005 Chevrolet Classic",
+          "1999\u20132004 Oldsmobile Alero",
+          "1997\u20131999 Oldsmobile Cutlass"
+        ],
+        "raw_compat_rows": 171,
+        "source": "ebay_listing",
+        "confidence": "high",
+        "ebay_item_id": "398391765080",
+        "type": "Ceramic Brake Pad",
+        "brand": "Wagner",
+        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pads",
+        "ebay_category_id": "57357",
+        "fetched": true,
+        "fetch_title": "Wagner EC752A Ceramic Brake Pad NOS 97-05 Chevrolet Malibu Pontiac Grand Am"
+      },
+      "vehicle_count_raw": 171,
+      "ebay_item_id": "398391765080",
+      "ebay_type": "Ceramic Brake Pad",
+      "ebay_brand": "Wagner",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pads",
+      "images": [
+        "../assets/pdp-gallery/24RTAKCNUCZTQDRQQ3YCSIXH/02.webp",
+        "../assets/pdp-gallery/24RTAKCNUCZTQDRQQ3YCSIXH/03.webp",
+        "../assets/pdp-gallery/24RTAKCNUCZTQDRQQ3YCSIXH/04.webp",
+        "../assets/pdp-gallery/24RTAKCNUCZTQDRQQ3YCSIXH/05.webp",
+        "../assets/pdp-gallery/24RTAKCNUCZTQDRQQ3YCSIXH/06.webp"
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "interchange": []
+    },
+    {
       "id": "JRJF2VVMS2FFFULQWB3L5FAO",
       "name": "Wagner Edge EC707 Ceramic Pad Kit NOS Camry Solara Avalon Replacement Shims",
       "price": 39.99,
@@ -31803,124 +31939,6 @@
         "../assets/pdp-gallery/JRJF2VVMS2FFFULQWB3L5FAO/04.webp",
         "../assets/pdp-gallery/JRJF2VVMS2FFFULQWB3L5FAO/05.webp",
         "../assets/pdp-gallery/JRJF2VVMS2FFFULQWB3L5FAO/06.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
-    },
-    {
-      "id": "24RTAKCNUCZTQDRQQ3YCSIXH",
-      "name": "Wagner Edge EC752A Ceramic Pad Kit NOS Malibu Grand Am Alero Replacement Shims",
-      "price": 39.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/aa9841900382b8b93a2fc335b23f8634eef36527/original.jpeg",
-      "url": "https://square.link/u/0RJnkmV1",
-      "category": "brake",
-      "checkout": true,
-      "variation_id": "QED4PDRIVQRIPAT6B5BFQ4KR",
-      "part_numbers": [
-        "EC752A",
-        "EC7735",
-        "SG727Q",
-        "D727"
-      ],
-      "vehicles": [
-        "2004\u20132005 Chevrolet Classic",
-        "1997\u20132003 Chevrolet Malibu",
-        "1999\u20132004 Oldsmobile Alero",
-        "1997\u20131999 Oldsmobile Cutlass",
-        "1999\u20132005 Pontiac Grand Am"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "EC752A",
-          "EC7735",
-          "SG727Q",
-          "D727"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 2004,
-            "year_to": 2005,
-            "make": "Chevrolet",
-            "model": "Classic",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1997,
-            "year_to": 2003,
-            "make": "Chevrolet",
-            "model": "Malibu",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1999,
-            "year_to": 2004,
-            "make": "Oldsmobile",
-            "model": "Alero",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1997,
-            "year_to": 1999,
-            "make": "Oldsmobile",
-            "model": "Cutlass",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1999,
-            "year_to": 2005,
-            "make": "Pontiac",
-            "model": "Grand Am",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "2004\u20132005 Chevrolet Classic",
-          "1997\u20132003 Chevrolet Malibu",
-          "1999\u20132004 Oldsmobile Alero",
-          "1997\u20131999 Oldsmobile Cutlass",
-          "1999\u20132005 Pontiac Grand Am"
-        ],
-        "raw_compat_rows": 171,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "398391765080",
-        "type": "Ceramic Brake Pad",
-        "brand": "Wagner",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pads",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Wagner Edge EC752A Ceramic Pad Kit NOS Malibu Grand Am Alero Replacement Shims"
-      },
-      "vehicle_count_raw": 171,
-      "ebay_item_id": "398391765080",
-      "ebay_type": "Ceramic Brake Pad",
-      "ebay_brand": "Wagner",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pads",
-      "images": [
-        "../assets/pdp-gallery/24RTAKCNUCZTQDRQQ3YCSIXH/02.webp",
-        "../assets/pdp-gallery/24RTAKCNUCZTQDRQQ3YCSIXH/03.webp",
-        "../assets/pdp-gallery/24RTAKCNUCZTQDRQQ3YCSIXH/04.webp",
-        "../assets/pdp-gallery/24RTAKCNUCZTQDRQQ3YCSIXH/05.webp",
-        "../assets/pdp-gallery/24RTAKCNUCZTQDRQQ3YCSIXH/06.webp"
       ],
       "condition_id": "1500",
       "stock": 1,
@@ -40068,9 +40086,9 @@
       ],
       "vehicles": [
         "1993\u20132004 Jeep Grand Cherokee",
+        "2004\u20132015 Nissan TITAN",
         "2005\u20132015 Nissan Armada",
-        "2005\u20132020 Nissan Frontier",
-        "2004\u20132015 Nissan TITAN"
+        "2005\u20132020 Nissan Frontier"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -40127,9 +40145,9 @@
         ],
         "vehicle_labels": [
           "1993\u20132004 Jeep Grand Cherokee",
+          "2004\u20132015 Nissan TITAN",
           "2005\u20132015 Nissan Armada",
-          "2005\u20132020 Nissan Frontier",
-          "2004\u20132015 Nissan TITAN"
+          "2005\u20132020 Nissan Frontier"
         ],
         "raw_compat_rows": 416,
         "source": "ebay_listing",
@@ -41638,7 +41656,7 @@
     },
     {
       "id": "IZ6SVAXZSAIE2764BOUGJRP7",
-      "name": "Parts Master 67090 Oil Filter NOS Cadillac CTS SRX STS Camaro 2.8 3.0 3.6 04-15",
+      "name": "Parts Master 67090 Oil Filter NOS 3.6 3.0 2.8 04-15 Cadillac CTS SRX STS ATS",
       "price": 12.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/94b67a9e625084432f02f86a7f5a796f599bed07/original.jpeg",
       "url": "https://square.link/u/F2HCq9Ny",
@@ -41651,13 +41669,14 @@
         "CH8765"
       ],
       "interchange": [
-        "WIX57090 CH8765 L25274 PF2129"
+        "WIX57090 CH8765 L25274 PF2129",
+        "57090 CH8765"
       ],
       "vehicles": [
+        "2013\u20132015 Cadillac ATS",
         "2004\u20132015 Cadillac CTS",
         "2004\u20132011 Cadillac SRX",
         "2005\u20132011 Cadillac STS",
-        "2013\u20132015 Cadillac ATS",
         "2011\u20132015 Chevrolet Camaro"
       ],
       "fitment_source": "ebay_listing",
@@ -41669,7 +41688,8 @@
           "CH8765"
         ],
         "interchange": [
-          "WIX57090 CH8765 L25274 PF2129"
+          "WIX57090 CH8765 L25274 PF2129",
+          "57090 CH8765"
         ],
         "vehicles": [
           {
@@ -41724,10 +41744,10 @@
           }
         ],
         "vehicle_labels": [
+          "2013\u20132015 Cadillac ATS",
           "2004\u20132015 Cadillac CTS",
           "2004\u20132011 Cadillac SRX",
           "2005\u20132011 Cadillac STS",
-          "2013\u20132015 Cadillac ATS",
           "2011\u20132015 Chevrolet Camaro"
         ],
         "raw_compat_rows": 174,
@@ -41737,9 +41757,9 @@
         "type": "Oil Filter",
         "brand": "Parts Master",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Oil Filters",
-        "ebay_category_id": "",
+        "ebay_category_id": "33661",
         "fetched": true,
-        "fetch_title": "Parts Master 67090 Oil Filter NOS Cadillac CTS SRX STS Camaro 2.8 3.0 3.6 04-15"
+        "fetch_title": "Parts Master 67090 Oil Filter NOS 3.6 3.0 2.8 04-15 Cadillac CTS SRX STS ATS"
       },
       "vehicle_count_raw": 174,
       "ebay_item_id": "398411879108",
@@ -57118,7 +57138,7 @@
     },
     {
       "id": "F4HOKV6LNMGAFCKA4JMMPIUH",
-      "name": "1959-1994 KEM 1825 Distributor Rotor NOS Chrysler Dodge Plymouth Mopar Avenue",
+      "name": "1959-1989 KEM 1825 Distributor Rotor NOS Plymouth Fury Dodge Dart D150 Diplomat",
       "price": 19.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/232e28475c82b0b6e0e47212fcd85afc7db567c5/original.jpeg",
       "url": "https://square.link/u/wHfogzvU",
@@ -57130,12 +57150,112 @@
         "Standard CH-303"
       ],
       "vehicles": [
-        "1959\u20131994 Chrysler",
-        "1959\u20131994 Dodge",
-        "1959\u20131994 Plymouth"
+        "1977\u20131989 Dodge D150",
+        "1960\u20131982 Dodge Dart",
+        "1977\u20131989 Dodge Diplomat",
+        "1959\u20131978 Plymouth Fury",
+        "1961\u20131971 Chrysler 300",
+        "1975\u20131983 Chrysler Cordoba",
+        "1983\u20131989 Chrysler Fifth Avenue",
+        "1961\u20131983 Chrysler Imperial",
+        "1977\u20131981 Chrysler LeBaron",
+        "1961\u20131982 Chrysler New Yorker",
+        "1961\u20131981 Chrysler Newport",
+        "1961\u20131981 Chrysler Town & Country",
+        "1961 Chrysler Windsor",
+        "1963\u20131964 Dodge 330",
+        "1963\u20131964 Dodge 440",
+        "1963\u20131964 Dodge 880",
+        "1964\u20131970 Dodge A100",
+        "1967\u20131970 Dodge A108 Van",
+        "1976\u20131980 Dodge Aspen",
+        "1975\u20131980 Dodge B100",
+        "1971\u20131974 Dodge B100 Van",
+        "1981\u20131989 Dodge B150",
+        "1975\u20131980 Dodge B200",
+        "1971\u20131974 Dodge B200 Van",
+        "1981\u20131989 Dodge B250",
+        "1975\u20131980 Dodge B300",
+        "1971\u20131974 Dodge B300 Van",
+        "1981\u20131989 Dodge B350",
+        "1970\u20131974 Dodge Challenger",
+        "1966\u20131978 Dodge Charger",
+        "1965\u20131976 Dodge Coronet",
+        "1960\u20131961 Dodge Custom",
+        "1975\u20131989 Dodge D100",
+        "1968\u20131974 Dodge D100 Pickup",
+        "1961\u20131967 Dodge D100 Series",
+        "1975\u20131980 Dodge D200",
+        "1968\u20131974 Dodge D200 Pickup",
+        "1961\u20131967 Dodge D200 Series",
+        "1981\u20131989 Dodge D250",
+        "1975\u20131980 Dodge D300",
+        "1968\u20131974 Dodge D300 Pickup",
+        "1961\u20131967 Dodge D300 Series",
+        "1981\u20131989 Dodge D350",
+        "1987\u20131989 Dodge Dakota",
+        "1961\u20131962 Dodge Lancer",
+        "1978\u20131982 Dodge Magnum",
+        "1960 Dodge Matador",
+        "1980\u20131983 Dodge Mirada",
+        "1965\u20131978 Dodge Monaco",
+        "1960\u20131961 Dodge Phoenix",
+        "1960\u20131961 Dodge Pioneer",
+        "1960\u20131973 Dodge Polara",
+        "1974\u20131994 Dodge Ramcharger",
+        "1975\u20131977 Dodge Royal Monaco",
+        "1960\u20131961 Dodge Seneca",
+        "1979\u20131981 Dodge St. Regis",
+        "1975\u20131989 Dodge W100",
+        "1968\u20131974 Dodge W100 Pickup",
+        "1961\u20131967 Dodge W100 Series",
+        "1977\u20131989 Dodge W150",
+        "1975\u20131980 Dodge W200",
+        "1968\u20131974 Dodge W200 Pickup",
+        "1961\u20131967 Dodge W200 Series",
+        "1981\u20131989 Dodge W250",
+        "1975\u20131980 Dodge W300",
+        "1968\u20131974 Dodge W300 Pickup",
+        "1961\u20131967 Dodge W300 Series",
+        "1981\u20131989 Dodge W350",
+        "1968 Dodge Wm300 Pickup",
+        "1961\u20131966 Dodge Wm300 Power Wagon",
+        "1964\u20131974 Plymouth Barracuda",
+        "1959\u20131970 Plymouth Belvedere",
+        "1965\u20131967 Plymouth Belvedere II",
+        "1978\u20131989 Plymouth Caravelle",
+        "1970\u20131974 Plymouth Cuda",
+        "1959\u20131961 Plymouth Custom",
+        "1970\u20131976 Plymouth Duster",
+        "1960\u20131963 Plymouth Fleet Special",
+        "1968\u20131974 Plymouth Fury I",
+        "1965\u20131974 Plymouth Fury II",
+        "1965\u20131974 Plymouth Fury III",
+        "1967\u20131971 Plymouth GTX",
+        "1972\u20131989 Plymouth Gran Fury",
+        "1975\u20131980 Plymouth PB100",
+        "1974 Plymouth PB100 Van",
+        "1981\u20131983 Plymouth PB150",
+        "1975\u20131980 Plymouth PB200",
+        "1974 Plymouth PB200 Van",
+        "1981\u20131983 Plymouth PB250",
+        "1975\u20131980 Plymouth PB300",
+        "1974 Plymouth PB300 Van",
+        "1981\u20131983 Plymouth PB350",
+        "1968\u20131975 Plymouth Road Runner",
+        "1965\u20131974 Plymouth Satellite",
+        "1959\u20131964 Plymouth Savoy",
+        "1971\u20131976 Plymouth Scamp",
+        "1960\u20131961 Plymouth Sport Wagon",
+        "1960\u20131961 Plymouth Suburban",
+        "1970 Plymouth Superbird",
+        "1974\u20131981 Plymouth Trailduster",
+        "1967 Plymouth VIP",
+        "1960\u20131976 Plymouth Valiant",
+        "1976\u20131980 Plymouth Volare"
       ],
-      "fitment_source": "ebay_listing+title",
-      "fitment_confidence": "medium",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
           "1825",
@@ -57144,53 +57264,1153 @@
         "interchange": [],
         "vehicles": [
           {
-            "year_from": 1959,
-            "year_to": 1994,
+            "year_from": 1961,
+            "year_to": 1971,
             "make": "Chrysler",
-            "model": "",
+            "model": "300",
             "notes": "",
-            "source": "title",
-            "confidence": "low",
+            "source": "ebay_compat",
+            "confidence": "high",
             "trim_count": null
           },
           {
-            "year_from": 1959,
+            "year_from": 1975,
+            "year_to": 1983,
+            "make": "Chrysler",
+            "model": "Cordoba",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1983,
+            "year_to": 1989,
+            "make": "Chrysler",
+            "model": "Fifth Avenue",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1983,
+            "make": "Chrysler",
+            "model": "Imperial",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1981,
+            "make": "Chrysler",
+            "model": "LeBaron",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1982,
+            "make": "Chrysler",
+            "model": "New Yorker",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1981,
+            "make": "Chrysler",
+            "model": "Newport",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1981,
+            "make": "Chrysler",
+            "model": "Town & Country",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1961,
+            "make": "Chrysler",
+            "model": "Windsor",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1963,
+            "year_to": 1964,
+            "make": "Dodge",
+            "model": "330",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1963,
+            "year_to": 1964,
+            "make": "Dodge",
+            "model": "440",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1963,
+            "year_to": 1964,
+            "make": "Dodge",
+            "model": "880",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1964,
+            "year_to": 1970,
+            "make": "Dodge",
+            "model": "A100",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1970,
+            "make": "Dodge",
+            "model": "A108 Van",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1976,
+            "year_to": 1980,
+            "make": "Dodge",
+            "model": "Aspen",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Dodge",
+            "model": "B100",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1971,
+            "year_to": 1974,
+            "make": "Dodge",
+            "model": "B100 Van",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "B150",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Dodge",
+            "model": "B200",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1971,
+            "year_to": 1974,
+            "make": "Dodge",
+            "model": "B200 Van",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "B250",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Dodge",
+            "model": "B300",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1971,
+            "year_to": 1974,
+            "make": "Dodge",
+            "model": "B300 Van",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "B350",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1970,
+            "year_to": 1974,
+            "make": "Dodge",
+            "model": "Challenger",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1966,
+            "year_to": 1978,
+            "make": "Dodge",
+            "model": "Charger",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1965,
+            "year_to": 1976,
+            "make": "Dodge",
+            "model": "Coronet",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1960,
+            "year_to": 1961,
+            "make": "Dodge",
+            "model": "Custom",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "D100",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1974,
+            "make": "Dodge",
+            "model": "D100 Pickup",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1967,
+            "make": "Dodge",
+            "model": "D100 Series",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "D150",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Dodge",
+            "model": "D200",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1974,
+            "make": "Dodge",
+            "model": "D200 Pickup",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1967,
+            "make": "Dodge",
+            "model": "D200 Series",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "D250",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Dodge",
+            "model": "D300",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1974,
+            "make": "Dodge",
+            "model": "D300 Pickup",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1967,
+            "make": "Dodge",
+            "model": "D300 Series",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "D350",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1987,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "Dakota",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1960,
+            "year_to": 1982,
+            "make": "Dodge",
+            "model": "Dart",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "Diplomat",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1962,
+            "make": "Dodge",
+            "model": "Lancer",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1978,
+            "year_to": 1982,
+            "make": "Dodge",
+            "model": "Magnum",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1960,
+            "year_to": 1960,
+            "make": "Dodge",
+            "model": "Matador",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1980,
+            "year_to": 1983,
+            "make": "Dodge",
+            "model": "Mirada",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1965,
+            "year_to": 1978,
+            "make": "Dodge",
+            "model": "Monaco",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1960,
+            "year_to": 1961,
+            "make": "Dodge",
+            "model": "Phoenix",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1960,
+            "year_to": 1961,
+            "make": "Dodge",
+            "model": "Pioneer",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1960,
+            "year_to": 1973,
+            "make": "Dodge",
+            "model": "Polara",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1974,
             "year_to": 1994,
             "make": "Dodge",
-            "model": "",
+            "model": "Ramcharger",
             "notes": "",
-            "source": "title",
-            "confidence": "low",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1977,
+            "make": "Dodge",
+            "model": "Royal Monaco",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1960,
+            "year_to": 1961,
+            "make": "Dodge",
+            "model": "Seneca",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1979,
+            "year_to": 1981,
+            "make": "Dodge",
+            "model": "St. Regis",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "W100",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1974,
+            "make": "Dodge",
+            "model": "W100 Pickup",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1967,
+            "make": "Dodge",
+            "model": "W100 Series",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "W150",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Dodge",
+            "model": "W200",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1974,
+            "make": "Dodge",
+            "model": "W200 Pickup",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1967,
+            "make": "Dodge",
+            "model": "W200 Series",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "W250",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Dodge",
+            "model": "W300",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1974,
+            "make": "Dodge",
+            "model": "W300 Pickup",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1967,
+            "make": "Dodge",
+            "model": "W300 Series",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1989,
+            "make": "Dodge",
+            "model": "W350",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1968,
+            "make": "Dodge",
+            "model": "Wm300 Pickup",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1961,
+            "year_to": 1966,
+            "make": "Dodge",
+            "model": "Wm300 Power Wagon",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1964,
+            "year_to": 1974,
+            "make": "Plymouth",
+            "model": "Barracuda",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
             "trim_count": null
           },
           {
             "year_from": 1959,
-            "year_to": 1994,
+            "year_to": 1970,
             "make": "Plymouth",
-            "model": "",
+            "model": "Belvedere",
             "notes": "",
-            "source": "title",
-            "confidence": "low",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1965,
+            "year_to": 1967,
+            "make": "Plymouth",
+            "model": "Belvedere II",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1978,
+            "year_to": 1989,
+            "make": "Plymouth",
+            "model": "Caravelle",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1970,
+            "year_to": 1974,
+            "make": "Plymouth",
+            "model": "Cuda",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1959,
+            "year_to": 1961,
+            "make": "Plymouth",
+            "model": "Custom",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1970,
+            "year_to": 1976,
+            "make": "Plymouth",
+            "model": "Duster",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1960,
+            "year_to": 1963,
+            "make": "Plymouth",
+            "model": "Fleet Special",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1959,
+            "year_to": 1978,
+            "make": "Plymouth",
+            "model": "Fury",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1974,
+            "make": "Plymouth",
+            "model": "Fury I",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1965,
+            "year_to": 1974,
+            "make": "Plymouth",
+            "model": "Fury II",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1965,
+            "year_to": 1974,
+            "make": "Plymouth",
+            "model": "Fury III",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1971,
+            "make": "Plymouth",
+            "model": "GTX",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1972,
+            "year_to": 1989,
+            "make": "Plymouth",
+            "model": "Gran Fury",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Plymouth",
+            "model": "PB100",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1974,
+            "year_to": 1974,
+            "make": "Plymouth",
+            "model": "PB100 Van",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1983,
+            "make": "Plymouth",
+            "model": "PB150",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Plymouth",
+            "model": "PB200",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1974,
+            "year_to": 1974,
+            "make": "Plymouth",
+            "model": "PB200 Van",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1983,
+            "make": "Plymouth",
+            "model": "PB250",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Plymouth",
+            "model": "PB300",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1974,
+            "year_to": 1974,
+            "make": "Plymouth",
+            "model": "PB300 Van",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1983,
+            "make": "Plymouth",
+            "model": "PB350",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1975,
+            "make": "Plymouth",
+            "model": "Road Runner",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1965,
+            "year_to": 1974,
+            "make": "Plymouth",
+            "model": "Satellite",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1959,
+            "year_to": 1964,
+            "make": "Plymouth",
+            "model": "Savoy",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1971,
+            "year_to": 1976,
+            "make": "Plymouth",
+            "model": "Scamp",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1960,
+            "year_to": 1961,
+            "make": "Plymouth",
+            "model": "Sport Wagon",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1960,
+            "year_to": 1961,
+            "make": "Plymouth",
+            "model": "Suburban",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1970,
+            "year_to": 1970,
+            "make": "Plymouth",
+            "model": "Superbird",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1974,
+            "year_to": 1981,
+            "make": "Plymouth",
+            "model": "Trailduster",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1967,
+            "make": "Plymouth",
+            "model": "VIP",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1960,
+            "year_to": 1976,
+            "make": "Plymouth",
+            "model": "Valiant",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1976,
+            "year_to": 1980,
+            "make": "Plymouth",
+            "model": "Volare",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
             "trim_count": null
           }
         ],
         "vehicle_labels": [
-          "1959\u20131994 Chrysler",
-          "1959\u20131994 Dodge",
-          "1959\u20131994 Plymouth"
+          "1977\u20131989 Dodge D150",
+          "1960\u20131982 Dodge Dart",
+          "1977\u20131989 Dodge Diplomat",
+          "1959\u20131978 Plymouth Fury",
+          "1961\u20131971 Chrysler 300",
+          "1975\u20131983 Chrysler Cordoba",
+          "1983\u20131989 Chrysler Fifth Avenue",
+          "1961\u20131983 Chrysler Imperial",
+          "1977\u20131981 Chrysler LeBaron",
+          "1961\u20131982 Chrysler New Yorker",
+          "1961\u20131981 Chrysler Newport",
+          "1961\u20131981 Chrysler Town & Country",
+          "1961 Chrysler Windsor",
+          "1963\u20131964 Dodge 330",
+          "1963\u20131964 Dodge 440",
+          "1963\u20131964 Dodge 880",
+          "1964\u20131970 Dodge A100",
+          "1967\u20131970 Dodge A108 Van",
+          "1976\u20131980 Dodge Aspen",
+          "1975\u20131980 Dodge B100",
+          "1971\u20131974 Dodge B100 Van",
+          "1981\u20131989 Dodge B150",
+          "1975\u20131980 Dodge B200",
+          "1971\u20131974 Dodge B200 Van",
+          "1981\u20131989 Dodge B250",
+          "1975\u20131980 Dodge B300",
+          "1971\u20131974 Dodge B300 Van",
+          "1981\u20131989 Dodge B350",
+          "1970\u20131974 Dodge Challenger",
+          "1966\u20131978 Dodge Charger",
+          "1965\u20131976 Dodge Coronet",
+          "1960\u20131961 Dodge Custom",
+          "1975\u20131989 Dodge D100",
+          "1968\u20131974 Dodge D100 Pickup",
+          "1961\u20131967 Dodge D100 Series",
+          "1975\u20131980 Dodge D200",
+          "1968\u20131974 Dodge D200 Pickup",
+          "1961\u20131967 Dodge D200 Series",
+          "1981\u20131989 Dodge D250",
+          "1975\u20131980 Dodge D300",
+          "1968\u20131974 Dodge D300 Pickup",
+          "1961\u20131967 Dodge D300 Series",
+          "1981\u20131989 Dodge D350",
+          "1987\u20131989 Dodge Dakota",
+          "1961\u20131962 Dodge Lancer",
+          "1978\u20131982 Dodge Magnum",
+          "1960 Dodge Matador",
+          "1980\u20131983 Dodge Mirada",
+          "1965\u20131978 Dodge Monaco",
+          "1960\u20131961 Dodge Phoenix",
+          "1960\u20131961 Dodge Pioneer",
+          "1960\u20131973 Dodge Polara",
+          "1974\u20131994 Dodge Ramcharger",
+          "1975\u20131977 Dodge Royal Monaco",
+          "1960\u20131961 Dodge Seneca",
+          "1979\u20131981 Dodge St. Regis",
+          "1975\u20131989 Dodge W100",
+          "1968\u20131974 Dodge W100 Pickup",
+          "1961\u20131967 Dodge W100 Series",
+          "1977\u20131989 Dodge W150",
+          "1975\u20131980 Dodge W200",
+          "1968\u20131974 Dodge W200 Pickup",
+          "1961\u20131967 Dodge W200 Series",
+          "1981\u20131989 Dodge W250",
+          "1975\u20131980 Dodge W300",
+          "1968\u20131974 Dodge W300 Pickup",
+          "1961\u20131967 Dodge W300 Series",
+          "1981\u20131989 Dodge W350",
+          "1968 Dodge Wm300 Pickup",
+          "1961\u20131966 Dodge Wm300 Power Wagon",
+          "1964\u20131974 Plymouth Barracuda",
+          "1959\u20131970 Plymouth Belvedere",
+          "1965\u20131967 Plymouth Belvedere II",
+          "1978\u20131989 Plymouth Caravelle",
+          "1970\u20131974 Plymouth Cuda",
+          "1959\u20131961 Plymouth Custom",
+          "1970\u20131976 Plymouth Duster",
+          "1960\u20131963 Plymouth Fleet Special",
+          "1968\u20131974 Plymouth Fury I",
+          "1965\u20131974 Plymouth Fury II",
+          "1965\u20131974 Plymouth Fury III",
+          "1967\u20131971 Plymouth GTX",
+          "1972\u20131989 Plymouth Gran Fury",
+          "1975\u20131980 Plymouth PB100",
+          "1974 Plymouth PB100 Van",
+          "1981\u20131983 Plymouth PB150",
+          "1975\u20131980 Plymouth PB200",
+          "1974 Plymouth PB200 Van",
+          "1981\u20131983 Plymouth PB250",
+          "1975\u20131980 Plymouth PB300",
+          "1974 Plymouth PB300 Van",
+          "1981\u20131983 Plymouth PB350",
+          "1968\u20131975 Plymouth Road Runner",
+          "1965\u20131974 Plymouth Satellite",
+          "1959\u20131964 Plymouth Savoy",
+          "1971\u20131976 Plymouth Scamp",
+          "1960\u20131961 Plymouth Sport Wagon",
+          "1960\u20131961 Plymouth Suburban",
+          "1970 Plymouth Superbird",
+          "1974\u20131981 Plymouth Trailduster",
+          "1967 Plymouth VIP",
+          "1960\u20131976 Plymouth Valiant",
+          "1976\u20131980 Plymouth Volare"
         ],
-        "raw_compat_rows": 3,
-        "source": "ebay_listing+title",
-        "confidence": "medium",
+        "raw_compat_rows": 2900,
+        "source": "ebay_listing",
+        "confidence": "high",
         "ebay_item_id": "920138797482",
         "type": "Distributor Rotor",
         "brand": "KEM",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Distributor Rotors",
-        "ebay_category_id": "",
+        "ebay_category_id": "262181",
         "fetched": true,
-        "fetch_title": "1959-1994 KEM 1825 Distributor Rotor NOS Chrysler Dodge Plymouth Mopar Avenue"
+        "fetch_title": "1959-1989 KEM 1825 Distributor Rotor NOS Plymouth Fury Dodge Dart D150 Diplomat"
       },
-      "vehicle_count_raw": 3,
+      "vehicle_count_raw": 2900,
       "ebay_item_id": "920138797482",
       "ebay_type": "Distributor Rotor",
       "ebay_brand": "KEM",
@@ -100466,7 +101686,7 @@
     },
     {
       "id": "ASTQS3KP45B5IISA64AUCIL5",
-      "name": "Cloyes S-621 Timing Crankshaft Sprocket Oldsmobile Cutlass Ciera 3.8 85-88 NOS",
+      "name": "Cloyes S-621 Crankshaft Sprocket NOS 86-93 Buick Century Skylark 3.0 3.3 3.8",
       "price": 18.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/1c06d40bb4f744d17d18c4509bcc84f234b5ab3a/original.jpeg",
       "url": "https://square.link/u/I7qTWxKM",
@@ -100477,10 +101697,25 @@
         "S-621"
       ],
       "vehicles": [
-        "1985\u20131988 Oldsmobile Cutlass Ciera",
-        "1985\u20131988 Buick Century",
-        "1985\u20131993 Buick Riviera",
-        "1986\u20131992 Oldsmobile Toronado"
+        "1986\u20131993 Buick Century",
+        "1986\u20131993 Buick Skylark",
+        "1986\u20131987 Buick Electra",
+        "1986\u20131988 Buick LeSabre",
+        "1986\u20131987 Buick Riviera",
+        "1986\u20131987 Buick Somerset",
+        "1985 Buick Somerset Regal",
+        "1986\u20131987 Oldsmobile 98",
+        "1992\u20131993 Oldsmobile Achieva",
+        "1985\u20131987 Oldsmobile Calais",
+        "1988\u20131991 Oldsmobile Cutlass Calais",
+        "1986\u20131993 Oldsmobile Cutlass Ciera",
+        "1987\u20131993 Oldsmobile Cutlass Cruiser",
+        "1986\u20131987 Oldsmobile Cutlass Salon",
+        "1986\u20131987 Oldsmobile Cutlass Supreme",
+        "1986\u20131987 Oldsmobile Delta 88",
+        "1986\u20131987 Oldsmobile Toronado",
+        "1987\u20131988 Pontiac Bonneville",
+        "1985\u20131993 Pontiac Grand Am"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -100491,8 +101726,8 @@
         "interchange": [],
         "vehicles": [
           {
-            "year_from": 1985,
-            "year_to": 1988,
+            "year_from": 1986,
+            "year_to": 1993,
             "make": "Buick",
             "model": "Century",
             "notes": "",
@@ -100501,8 +101736,28 @@
             "trim_count": null
           },
           {
-            "year_from": 1985,
-            "year_to": 1993,
+            "year_from": 1986,
+            "year_to": 1987,
+            "make": "Buick",
+            "model": "Electra",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1988,
+            "make": "Buick",
+            "model": "LeSabre",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1987,
             "make": "Buick",
             "model": "Riviera",
             "notes": "",
@@ -100511,8 +101766,78 @@
             "trim_count": null
           },
           {
+            "year_from": 1986,
+            "year_to": 1993,
+            "make": "Buick",
+            "model": "Skylark",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1987,
+            "make": "Buick",
+            "model": "Somerset",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
             "year_from": 1985,
-            "year_to": 1988,
+            "year_to": 1985,
+            "make": "Buick",
+            "model": "Somerset Regal",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1987,
+            "make": "Oldsmobile",
+            "model": "98",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1992,
+            "year_to": 1993,
+            "make": "Oldsmobile",
+            "model": "Achieva",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1985,
+            "year_to": 1987,
+            "make": "Oldsmobile",
+            "model": "Calais",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1988,
+            "year_to": 1991,
+            "make": "Oldsmobile",
+            "model": "Cutlass Calais",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1993,
             "make": "Oldsmobile",
             "model": "Cutlass Ciera",
             "notes": "",
@@ -100521,10 +101846,70 @@
             "trim_count": null
           },
           {
+            "year_from": 1987,
+            "year_to": 1993,
+            "make": "Oldsmobile",
+            "model": "Cutlass Cruiser",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
             "year_from": 1986,
-            "year_to": 1992,
+            "year_to": 1987,
+            "make": "Oldsmobile",
+            "model": "Cutlass Salon",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1987,
+            "make": "Oldsmobile",
+            "model": "Cutlass Supreme",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1987,
+            "make": "Oldsmobile",
+            "model": "Delta 88",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1987,
             "make": "Oldsmobile",
             "model": "Toronado",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1987,
+            "year_to": 1988,
+            "make": "Pontiac",
+            "model": "Bonneville",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1985,
+            "year_to": 1993,
+            "make": "Pontiac",
+            "model": "Grand Am",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
@@ -100532,23 +101917,38 @@
           }
         ],
         "vehicle_labels": [
-          "1985\u20131988 Oldsmobile Cutlass Ciera",
-          "1985\u20131988 Buick Century",
-          "1985\u20131993 Buick Riviera",
-          "1986\u20131992 Oldsmobile Toronado"
+          "1986\u20131993 Buick Century",
+          "1986\u20131993 Buick Skylark",
+          "1986\u20131987 Buick Electra",
+          "1986\u20131988 Buick LeSabre",
+          "1986\u20131987 Buick Riviera",
+          "1986\u20131987 Buick Somerset",
+          "1985 Buick Somerset Regal",
+          "1986\u20131987 Oldsmobile 98",
+          "1992\u20131993 Oldsmobile Achieva",
+          "1985\u20131987 Oldsmobile Calais",
+          "1988\u20131991 Oldsmobile Cutlass Calais",
+          "1986\u20131993 Oldsmobile Cutlass Ciera",
+          "1987\u20131993 Oldsmobile Cutlass Cruiser",
+          "1986\u20131987 Oldsmobile Cutlass Salon",
+          "1986\u20131987 Oldsmobile Cutlass Supreme",
+          "1986\u20131987 Oldsmobile Delta 88",
+          "1986\u20131987 Oldsmobile Toronado",
+          "1987\u20131988 Pontiac Bonneville",
+          "1985\u20131993 Pontiac Grand Am"
         ],
-        "raw_compat_rows": 87,
+        "raw_compat_rows": 294,
         "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398274974116",
         "type": "Engine Timing Crankshaft Sprocket",
         "brand": "Cloyes",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Timing Components & Kits:Sprockets",
-        "ebay_category_id": "",
+        "ebay_category_id": "262132",
         "fetched": true,
-        "fetch_title": "Cloyes S-621 Timing Crankshaft Sprocket Oldsmobile Cutlass Ciera 3.8 85-88 NOS"
+        "fetch_title": "Cloyes S-621 Crankshaft Sprocket NOS 86-93 Buick Century Skylark 3.0 3.3 3.8"
       },
-      "vehicle_count_raw": 87,
+      "vehicle_count_raw": 294,
       "ebay_item_id": "398274974116",
       "ebay_type": "Engine Timing Crankshaft Sprocket",
       "ebay_brand": "Cloyes",
@@ -134314,7 +135714,7 @@
     },
     {
       "id": "JFEDTZDFSENVBGSDFUJEWB2S",
-      "name": "Blue Streak IH4281XP Ignition Points NOS International Scout II Pickup 67-80",
+      "name": "Blue Streak IH4281XP Ignition Points NOS 67-80 International Scout 3.2 5.0 5.6",
       "price": 22.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5dde6a692887b5c437d4a301ad914d89e001506a/original.jpeg",
       "url": "https://square.link/u/d5fj5kXw",
@@ -134322,8 +135722,7 @@
       "checkout": true,
       "variation_id": "QF3BHDHGQ4K6BF4X7EF5PRP6",
       "part_numbers": [
-        "IH4281XP",
-        "IH4281"
+        "IH4281XP"
       ],
       "interchange": [
         "CS757P",
@@ -134332,17 +135731,14 @@
         "362881C92"
       ],
       "vehicles": [
-        "1971\u20131973 International Harvester 1210",
-        "1974\u20131975 International Harvester 150",
-        "1971\u20131980 International Harvester Scout II",
-        "1975 International Harvester Travelall"
+        "1969 International Harvester M1400",
+        "1971\u20131980 International Harvester Scout II"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
-          "IH4281XP",
-          "IH4281"
+          "IH4281XP"
         ],
         "interchange": [
           "CS757P",
@@ -134352,20 +135748,10 @@
         ],
         "vehicles": [
           {
-            "year_from": 1971,
-            "year_to": 1973,
+            "year_from": 1969,
+            "year_to": 1969,
             "make": "International Harvester",
-            "model": "1210",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1974,
-            "year_to": 1975,
-            "make": "International Harvester",
-            "model": "150",
+            "model": "M1400",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
@@ -134380,23 +135766,11 @@
             "source": "ebay_compat",
             "confidence": "high",
             "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1975,
-            "make": "International Harvester",
-            "model": "Travelall",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
           }
         ],
         "vehicle_labels": [
-          "1971\u20131973 International Harvester 1210",
-          "1974\u20131975 International Harvester 150",
-          "1971\u20131980 International Harvester Scout II",
-          "1975 International Harvester Travelall"
+          "1969 International Harvester M1400",
+          "1971\u20131980 International Harvester Scout II"
         ],
         "raw_compat_rows": 182,
         "source": "ebay_listing",
@@ -134405,9 +135779,9 @@
         "type": "Ignition Points",
         "brand": "Blue Streak",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Ignition Points",
-        "ebay_category_id": "",
+        "ebay_category_id": "262186",
         "fetched": true,
-        "fetch_title": "Blue Streak IH4281XP Ignition Points NOS International Scout II Pickup 67-80"
+        "fetch_title": "Blue Streak IH4281XP Ignition Points NOS 67-80 International Scout 3.2 5.0 5.6"
       },
       "vehicle_count_raw": 182,
       "ebay_item_id": "398314863711",
@@ -136746,19 +138120,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "3H77I46RBTVC3DSCQD7RHJAZ",
-      "ebay_item_id": "920248646782",
-      "condition_id": "3000",
-      "stock": 2,
-      "pickup_only": true,
       "part_numbers": [
         "GF449"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "CPU Heatsink",
-      "ebay_brand": "Dell",
-      "ebay_category": "Business & Industrial:Electrical Equipment & Supplies:Electronic Components & Semiconductors:Thermal Management:Heat Sinks",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -136779,12 +138143,22 @@
         "fetched": true,
         "fetch_title": "Copper Heat Pipe Aluminum Heatsink DIY Project Craft Dell GF449 PowerEdge 2950"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920248646782",
+      "ebay_type": "CPU Heatsink",
+      "ebay_brand": "Dell",
+      "ebay_category": "Business & Industrial:Electrical Equipment & Supplies:Electronic Components & Semiconductors:Thermal Management:Heat Sinks",
       "images": [
         "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/02.webp",
         "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/03.webp",
         "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/04.webp",
         "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/05.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 2,
+      "pickup_only": true,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "ZO3LXFHWKQMMZKZNG5YV2US6",
@@ -145867,7 +147241,7 @@
     },
     {
       "id": "463K6SMU4MR2NDKD653QUZP7",
-      "name": "Gates 31108 Engine Oil Filler Cap NOS 1971-1994 Subaru Brat DL Deluxe GL RX XT",
+      "name": "Gates 31108 Engine Oil Filler Cap NOS 1978-1991 Subaru Brat XT GL-10 Justy RX",
       "price": 21.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/47517de0318d40d1f79327d1e718617a92fb1e0d/original.jpeg",
       "url": "https://square.link/u/6ge1xXce",
@@ -145877,22 +147251,19 @@
       "part_numbers": [
         "31108"
       ],
-      "interchange": [
-        "NAPA 703-1343",
-        "Stant 10093"
-      ],
+      "interchange": [],
       "vehicles": [
         "1978\u20131987 Subaru Brat",
-        "1973\u20131989 Subaru DL",
-        "1972\u20131973 Subaru Deluxe",
-        "1972\u20131989 Subaru GL",
+        "1985\u20131989 Subaru GL-10",
+        "1987\u20131988 Subaru Justy",
         "1985\u20131989 Subaru RX",
         "1985\u20131991 Subaru XT",
+        "1973\u20131989 Subaru DL",
+        "1972\u20131973 Subaru Deluxe",
         "1979 Subaru FE",
         "1975\u20131979 Subaru GF",
-        "1985\u20131989 Subaru GL-10",
+        "1972\u20131989 Subaru GL",
         "1980\u20131982 Subaru GLF",
-        "1987\u20131988 Subaru Justy",
         "1990\u20131994 Subaru Loyale",
         "1976\u20131987 Subaru Standard",
         "1971\u20131972 Subaru Star"
@@ -145903,10 +147274,7 @@
         "part_numbers": [
           "31108"
         ],
-        "interchange": [
-          "NAPA 703-1343",
-          "Stant 10093"
-        ],
+        "interchange": [],
         "vehicles": [
           {
             "year_from": 1978,
@@ -146051,16 +147419,16 @@
         ],
         "vehicle_labels": [
           "1978\u20131987 Subaru Brat",
-          "1973\u20131989 Subaru DL",
-          "1972\u20131973 Subaru Deluxe",
-          "1972\u20131989 Subaru GL",
+          "1985\u20131989 Subaru GL-10",
+          "1987\u20131988 Subaru Justy",
           "1985\u20131989 Subaru RX",
           "1985\u20131991 Subaru XT",
+          "1973\u20131989 Subaru DL",
+          "1972\u20131973 Subaru Deluxe",
           "1979 Subaru FE",
           "1975\u20131979 Subaru GF",
-          "1985\u20131989 Subaru GL-10",
+          "1972\u20131989 Subaru GL",
           "1980\u20131982 Subaru GLF",
-          "1987\u20131988 Subaru Justy",
           "1990\u20131994 Subaru Loyale",
           "1976\u20131987 Subaru Standard",
           "1971\u20131972 Subaru Star"
@@ -146072,9 +147440,9 @@
         "type": "Oil Filler Cap",
         "brand": "Gates",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Oil Drain Plugs, Filler Caps & Dipsticks",
-        "ebay_category_id": "",
+        "ebay_category_id": "33622",
         "fetched": true,
-        "fetch_title": "Gates 31108 Engine Oil Filler Cap NOS 1971-1994 Subaru Brat DL Deluxe GL RX XT"
+        "fetch_title": "Gates 31108 Engine Oil Filler Cap NOS 1978-1991 Subaru Brat XT GL-10 Justy RX"
       },
       "vehicle_count_raw": 294,
       "ebay_item_id": "398313188310",
@@ -152712,7 +154080,7 @@
     },
     {
       "id": "EEUYTJ4KFBEUW5XH5XRUB7MY",
-      "name": "Gates 33148 Thermostat 180 NOS 1967-1984 International 1000 1200 Cargostar M800",
+      "name": "Gates 33148 Thermostat 180F NOS 1971-1975 International 1010 1110 1210 1310 200",
       "price": 26.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/69707c052c90695d56ec3935f5f50093a4991bfc/original.jpeg",
       "url": "https://square.link/u/jlhP5ISf",
@@ -152720,35 +154088,361 @@
       "checkout": true,
       "variation_id": "5KMANLL2YOAZEF3J53YU3KCJ",
       "part_numbers": [
-        "33148",
-        "13698",
-        "221-180",
-        "31898"
+        "33148"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
-          "33148",
-          "13698",
-          "221-180",
-          "31898"
+          "33148"
         ],
         "interchange": [],
-        "vehicles": [],
-        "vehicle_labels": [],
-        "raw_compat_rows": 0,
+        "vehicles": [
+          {
+            "year_from": 1974,
+            "year_to": 1974,
+            "make": "International Harvester",
+            "model": "100",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1967,
+            "make": "International Harvester",
+            "model": "1000B",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1968,
+            "make": "International Harvester",
+            "model": "1000C",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1969,
+            "year_to": 1970,
+            "make": "International Harvester",
+            "model": "1000D",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1971,
+            "year_to": 1973,
+            "make": "International Harvester",
+            "model": "1010",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1967,
+            "make": "International Harvester",
+            "model": "1100B",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1968,
+            "make": "International Harvester",
+            "model": "1100C",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1969,
+            "year_to": 1970,
+            "make": "International Harvester",
+            "model": "1100D",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1971,
+            "year_to": 1973,
+            "make": "International Harvester",
+            "model": "1110",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1967,
+            "make": "International Harvester",
+            "model": "1200B",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1968,
+            "make": "International Harvester",
+            "model": "1200C",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1969,
+            "year_to": 1970,
+            "make": "International Harvester",
+            "model": "1200D",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1971,
+            "year_to": 1973,
+            "make": "International Harvester",
+            "model": "1210",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1967,
+            "make": "International Harvester",
+            "model": "1300B",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1968,
+            "make": "International Harvester",
+            "model": "1300C",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1969,
+            "year_to": 1970,
+            "make": "International Harvester",
+            "model": "1300D",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1971,
+            "year_to": 1973,
+            "make": "International Harvester",
+            "model": "1310",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1975,
+            "make": "International Harvester",
+            "model": "150",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1974,
+            "year_to": 1975,
+            "make": "International Harvester",
+            "model": "200",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1967,
+            "make": "International Harvester",
+            "model": "900A",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1967,
+            "make": "International Harvester",
+            "model": "908B",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1968,
+            "make": "International Harvester",
+            "model": "908C",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1969,
+            "make": "International Harvester",
+            "model": "M1100",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1969,
+            "make": "International Harvester",
+            "model": "M1200",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1969,
+            "make": "International Harvester",
+            "model": "M1400",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1967,
+            "make": "International Harvester",
+            "model": "M700",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1969,
+            "make": "International Harvester",
+            "model": "M800",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1969,
+            "year_to": 1969,
+            "make": "International Harvester",
+            "model": "M800 Navy",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1969,
+            "year_to": 1969,
+            "make": "International Harvester",
+            "model": "M800 Post Office",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1969,
+            "make": "International Harvester",
+            "model": "MA1200",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          }
+        ],
+        "vehicle_labels": [
+          "1974 International Harvester 100",
+          "1967 International Harvester 1000B",
+          "1968 International Harvester 1000C",
+          "1969\u20131970 International Harvester 1000D",
+          "1971\u20131973 International Harvester 1010",
+          "1967 International Harvester 1100B",
+          "1968 International Harvester 1100C",
+          "1969\u20131970 International Harvester 1100D",
+          "1971\u20131973 International Harvester 1110",
+          "1967 International Harvester 1200B",
+          "1968 International Harvester 1200C",
+          "1969\u20131970 International Harvester 1200D",
+          "1971\u20131973 International Harvester 1210",
+          "1967 International Harvester 1300B",
+          "1968 International Harvester 1300C",
+          "1969\u20131970 International Harvester 1300D",
+          "1971\u20131973 International Harvester 1310",
+          "1975 International Harvester 150",
+          "1974\u20131975 International Harvester 200",
+          "1967 International Harvester 900A",
+          "1967 International Harvester 908B",
+          "1968 International Harvester 908C",
+          "1967\u20131969 International Harvester M1100",
+          "1967\u20131969 International Harvester M1200",
+          "1967\u20131969 International Harvester M1400",
+          "1967 International Harvester M700",
+          "1967\u20131969 International Harvester M800",
+          "1969 International Harvester M800 Navy",
+          "1969 International Harvester M800 Post Office",
+          "1967\u20131969 International Harvester MA1200"
+        ],
+        "raw_compat_rows": 1277,
         "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398297577805",
         "type": "Thermostat",
         "brand": "Gates",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engine Cooling Components:Thermostats & Housings",
-        "ebay_category_id": "",
+        "ebay_category_id": "33603",
         "fetched": true,
-        "fetch_title": "Gates 33148 Thermostat 180 NOS 1967-1984 International 1000 1200 Cargostar M800"
+        "fetch_title": "Gates 33148 Thermostat 180F NOS 1971-1975 International 1010 1110 1210 1310 200"
       },
-      "vehicle_count_raw": 0,
+      "vehicle_count_raw": 1277,
       "ebay_item_id": "398297577805",
       "ebay_type": "Thermostat",
       "ebay_brand": "Gates",
@@ -152761,7 +154455,38 @@
       "condition_id": "1500",
       "stock": 1,
       "interchange": [],
-      "vehicles": []
+      "vehicles": [
+        "1974 International Harvester 100",
+        "1967 International Harvester 1000B",
+        "1968 International Harvester 1000C",
+        "1969\u20131970 International Harvester 1000D",
+        "1971\u20131973 International Harvester 1010",
+        "1967 International Harvester 1100B",
+        "1968 International Harvester 1100C",
+        "1969\u20131970 International Harvester 1100D",
+        "1971\u20131973 International Harvester 1110",
+        "1967 International Harvester 1200B",
+        "1968 International Harvester 1200C",
+        "1969\u20131970 International Harvester 1200D",
+        "1971\u20131973 International Harvester 1210",
+        "1967 International Harvester 1300B",
+        "1968 International Harvester 1300C",
+        "1969\u20131970 International Harvester 1300D",
+        "1971\u20131973 International Harvester 1310",
+        "1975 International Harvester 150",
+        "1974\u20131975 International Harvester 200",
+        "1967 International Harvester 900A",
+        "1967 International Harvester 908B",
+        "1968 International Harvester 908C",
+        "1967\u20131969 International Harvester M1100",
+        "1967\u20131969 International Harvester M1200",
+        "1967\u20131969 International Harvester M1400",
+        "1967 International Harvester M700",
+        "1967\u20131969 International Harvester M800",
+        "1969 International Harvester M800 Navy",
+        "1969 International Harvester M800 Post Office",
+        "1967\u20131969 International Harvester MA1200"
+      ]
     },
     {
       "id": "H2KTSFW7IOZFKZ7KKIZ5XH5E",
@@ -153235,7 +154960,7 @@
     },
     {
       "id": "OTIMLXHJMRAYFTXR75WVSIJB",
-      "name": "Gates 33198 Thermostat 180F 70-88 Toyota Pickup 4Runner NOS Ford Courier Renault",
+      "name": "Gates 33198 Thermostat 180F NOS 70-88 Toyota Pickup 4Runner 1.9 2.4 3.0",
       "price": 14.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/69707c052c90695d56ec3935f5f50093a4991bfc/original.jpeg",
       "url": "https://square.link/u/jMzVtMIV",
@@ -153246,9 +154971,9 @@
         "33198"
       ],
       "vehicles": [
-        "1972\u20131981 Ford Courier",
         "1986\u20131987 Toyota 4Runner",
         "1970\u20131988 Toyota Pickup",
+        "1972\u20131981 Ford Courier",
         "1985\u20131987 Renault Alliance",
         "1985\u20131986 Renault Encore",
         "1971 Toyota Corona",
@@ -153345,9 +155070,9 @@
           }
         ],
         "vehicle_labels": [
-          "1972\u20131981 Ford Courier",
           "1986\u20131987 Toyota 4Runner",
           "1970\u20131988 Toyota Pickup",
+          "1972\u20131981 Ford Courier",
           "1985\u20131987 Renault Alliance",
           "1985\u20131986 Renault Encore",
           "1971 Toyota Corona",
@@ -153361,9 +155086,9 @@
         "type": "Thermostat",
         "brand": "Gates",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engine Cooling Components:Thermostats & Housings",
-        "ebay_category_id": "",
+        "ebay_category_id": "33603",
         "fetched": true,
-        "fetch_title": "Gates 33198 Thermostat 180F 70-88 Toyota Pickup 4Runner NOS Ford Courier Renault"
+        "fetch_title": "Gates 33198 Thermostat 180F NOS 70-88 Toyota Pickup 4Runner 1.9 2.4 3.0"
       },
       "vehicle_count_raw": 262,
       "ebay_item_id": "398297580408",
@@ -168025,6 +169750,59 @@
       "part_numbers": [],
       "interchange": [],
       "vehicles": []
+    },
+    {
+      "id": "2SPAX2XY7CUMJG63VFTZRCKL",
+      "name": "John Deere AM134770 Spicer 4360-212 5 Speed Transaxle LA100 LA105 D100 L100",
+      "price": 294.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8710c6cd39e3aeb2dec13fd45ee94e6d79fc130b/original.jpeg",
+      "url": "https://square.link/u/PNDeYBBw",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "U7POH7CIV2MBS7465IQ7F7TB",
+      "ebay_item_id": "920248833422",
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "AM134770",
+        "4360-212 CH"
+      ],
+      "interchange": [],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Transaxle",
+      "ebay_brand": "John Deere",
+      "ebay_category": "Home & Garden:Yard, Garden & Outdoor Living:Lawn Mowers, Parts & Accessories:Lawn Mower Parts",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "high",
+      "fitment": {
+        "part_numbers": [
+          "AM134770",
+          "4360-212 CH"
+        ],
+        "interchange": [],
+        "vehicles": [],
+        "vehicle_labels": [],
+        "raw_compat_rows": 0,
+        "source": "ebay_listing",
+        "confidence": "high",
+        "ebay_item_id": "920248833422",
+        "type": "Transaxle",
+        "brand": "John Deere",
+        "ebay_category": "Home & Garden:Yard, Garden & Outdoor Living:Lawn Mowers, Parts & Accessories:Lawn Mower Parts",
+        "ebay_category_id": "260923",
+        "fetched": true,
+        "fetch_title": "John Deere AM134770 Spicer 4360-212 5 Speed Transaxle LA100 LA105 D100 L100"
+      },
+      "images": [
+        "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/02.webp",
+        "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/03.webp",
+        "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/04.webp",
+        "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/05.webp",
+        "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/06.webp",
+        "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/07.webp"
+      ]
     },
     {
       "id": "DH5EMRQAC65KWELKEBABDZAM",
@@ -194374,7 +196152,7 @@
     },
     {
       "id": "ZDNALWPKEN34Y57SYZN54FVG",
-      "name": "Standard PS-155 Oil Pressure Switch NOS 1977-1983 Buick Century Skylark Skyhawk",
+      "name": "Standard PS-155 Oil Pressure Switch NOS 82-86 Buick Skyhawk Chevy Citation",
       "price": 19.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/bee45dd41e9da17f5c3e6239df9c1bf9ec57143b/original.jpeg",
       "url": "https://square.link/u/y9BqFseN",
@@ -194385,8 +196163,9 @@
         "PS-155"
       ],
       "vehicles": [
-        "1977\u20131985 Buick Century",
         "1983\u20131986 Buick Skyhawk",
+        "1982\u20131985 Chevrolet Citation",
+        "1977\u20131985 Buick Century",
         "1980\u20131981 Buick Skylark",
         "1982\u20131986 Cadillac Cimarron",
         "1979\u20131984 Chevrolet C60",
@@ -194394,7 +196173,6 @@
         "1986\u20131987 Chevrolet Camaro",
         "1982\u20131986 Chevrolet Cavalier",
         "1982\u20131986 Chevrolet Celebrity",
-        "1982\u20131985 Chevrolet Citation",
         "1981\u20131988 Chevrolet Corvette",
         "1983\u20131991 Chevrolet G20",
         "1983\u20131991 Chevrolet G30",
@@ -194561,8 +196339,9 @@
           }
         ],
         "vehicle_labels": [
-          "1977\u20131985 Buick Century",
           "1983\u20131986 Buick Skyhawk",
+          "1982\u20131985 Chevrolet Citation",
+          "1977\u20131985 Buick Century",
           "1980\u20131981 Buick Skylark",
           "1982\u20131986 Cadillac Cimarron",
           "1979\u20131984 Chevrolet C60",
@@ -194570,7 +196349,6 @@
           "1986\u20131987 Chevrolet Camaro",
           "1982\u20131986 Chevrolet Cavalier",
           "1982\u20131986 Chevrolet Celebrity",
-          "1982\u20131985 Chevrolet Citation",
           "1981\u20131988 Chevrolet Corvette",
           "1983\u20131991 Chevrolet G20",
           "1983\u20131991 Chevrolet G30",
@@ -194584,9 +196362,9 @@
         "type": "Oil Pressure Switch",
         "brand": "Standard Motor Products",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Engine Sensors & Switches",
-        "ebay_category_id": "",
+        "ebay_category_id": "262125",
         "fetched": true,
-        "fetch_title": "Standard PS-155 Oil Pressure Switch NOS 1977-1983 Buick Century Skylark Skyhawk"
+        "fetch_title": "Standard PS-155 Oil Pressure Switch NOS 82-86 Buick Skyhawk Chevy Citation"
       },
       "vehicle_count_raw": 1002,
       "ebay_item_id": "398347273083",
@@ -207938,5 +209716,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-13T00:02:50Z"
+  "fitment_built": "2026-12-13T01:02:38Z"
 }
