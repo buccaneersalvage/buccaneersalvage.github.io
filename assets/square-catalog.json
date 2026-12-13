@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:01:21Z",
+  "updated": "2026-12-13T16:01:08Z",
   "store": "https://buccaneersalvage.square.site/",
   "count": 1270,
   "items": [
@@ -44887,7 +44887,7 @@
     },
     {
       "id": "JIBSVW6R77QCOA5HFO3R5EHA",
-      "name": "WIX 33046 Fuel Filter NOS In-Line 5/16 Ford F100 F150 Mustang Bronco 68-82",
+      "name": "WIX 33046 In-Line Fuel Filter 5/16 NOS 1964-1982 Ford Bronco Mustang LTD F100",
       "price": 20.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77556c14a6dca7f0e8c2cc9c6ad2537ed361e1fe/original.jpeg",
       "url": "https://square.link/u/IsXzAgFQ",
@@ -44904,6 +44904,7 @@
       ],
       "vehicles": [
         "1966\u20131976 Ford Bronco",
+        "1966\u20131982 Ford LTD",
         "1966\u20131982 Ford Mustang",
         "1969 AM General DJ5",
         "1968\u20131969 AMC Ambassador",
@@ -44916,12 +44917,16 @@
         "1966\u20131974 Ford Country Squire",
         "1966\u20131972 Ford Custom",
         "1966\u20131976 Ford Custom 500",
+        "1969\u20131976 Ford E-100 Econoline",
+        "1975\u20131976 Ford E-150 Econoline",
+        "1975\u20131976 Ford E-250 Econoline",
+        "1975\u20131976 Ford E-350 Econoline",
         "1962\u20131967 Ford Econoline",
         "1975\u20131976 Ford Elite",
-        "1969\u20131975 Ford F-100",
-        "1975 Ford F-150",
-        "1969\u20131975 Ford F-250",
-        "1969\u20131975 Ford F-350",
+        "1964\u20131976 Ford F-100",
+        "1975\u20131976 Ford F-150",
+        "1964\u20131976 Ford F-250",
+        "1964\u20131976 Ford F-350",
         "1977 Ford F-500",
         "1966\u20131970 Ford Fairlane",
         "1978\u20131983 Ford Fairmont",
@@ -44933,12 +44938,38 @@
         "1966\u20131974 Ford Galaxie 500",
         "1972\u20131976 Ford Gran Torino",
         "1975\u20131982 Ford Granada",
-        "1966\u20131982 Ford LTD",
         "1970\u20131977 Ford Maverick",
         "1974\u20131978 Ford Mustang II",
-        "1968\u20131976 Ford P-350",
+        "1975\u20131976 Ford P-350",
         "1975\u20131976 Ford P-400",
-        "1975\u20131977 Ford P-500"
+        "1975\u20131977 Ford P-500",
+        "1974\u20131980 Ford Pinto",
+        "1966\u20131974 Ford Ranch Wagon",
+        "1963\u20131976 Ford Ranchero",
+        "1967\u20131981 Ford Thunderbird",
+        "1968\u20131976 Ford Torino",
+        "1969 Jeep CJ5",
+        "1969 Jeep CJ6",
+        "1969 Jeep DJ5",
+        "1969 Jeep Gladiator",
+        "1969 Jeep Wagoneer",
+        "1968\u20131974 Lincoln Continental",
+        "1975\u20131980 Mercury Bobcat",
+        "1966 Mercury Caliente",
+        "1966\u20131982 Mercury Capri",
+        "1969\u20131974 Mercury Colony Park",
+        "1966\u20131977 Mercury Comet",
+        "1967\u20131982 Mercury Cougar",
+        "1968\u20131971 Mercury Cyclone",
+        "1975\u20131976 Mercury Grand Marquis",
+        "1970 Mercury Marauder",
+        "1970\u20131976 Mercury Marquis",
+        "1975\u20131980 Mercury Monarch",
+        "1968\u20131976 Mercury Montego",
+        "1970\u20131974 Mercury Monterey",
+        "1966 Mercury Villager",
+        "1966 Mercury Voyager",
+        "1978\u20131983 Mercury Zephyr"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -45073,6 +45104,46 @@
             "trim_count": null
           },
           {
+            "year_from": 1969,
+            "year_to": 1976,
+            "make": "Ford",
+            "model": "E-100 Econoline",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1976,
+            "make": "Ford",
+            "model": "E-150 Econoline",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1976,
+            "make": "Ford",
+            "model": "E-250 Econoline",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1976,
+            "make": "Ford",
+            "model": "E-350 Econoline",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
             "year_from": 1962,
             "year_to": 1967,
             "make": "Ford",
@@ -45093,8 +45164,8 @@
             "trim_count": null
           },
           {
-            "year_from": 1969,
-            "year_to": 1975,
+            "year_from": 1964,
+            "year_to": 1976,
             "make": "Ford",
             "model": "F-100",
             "notes": "",
@@ -45104,7 +45175,7 @@
           },
           {
             "year_from": 1975,
-            "year_to": 1975,
+            "year_to": 1976,
             "make": "Ford",
             "model": "F-150",
             "notes": "",
@@ -45113,8 +45184,8 @@
             "trim_count": null
           },
           {
-            "year_from": 1969,
-            "year_to": 1975,
+            "year_from": 1964,
+            "year_to": 1976,
             "make": "Ford",
             "model": "F-250",
             "notes": "",
@@ -45123,8 +45194,8 @@
             "trim_count": null
           },
           {
-            "year_from": 1969,
-            "year_to": 1975,
+            "year_from": 1964,
+            "year_to": 1976,
             "make": "Ford",
             "model": "F-350",
             "notes": "",
@@ -45283,7 +45354,7 @@
             "trim_count": null
           },
           {
-            "year_from": 1968,
+            "year_from": 1975,
             "year_to": 1976,
             "make": "Ford",
             "model": "P-350",
@@ -45311,10 +45382,281 @@
             "source": "ebay_compat",
             "confidence": "high",
             "trim_count": null
+          },
+          {
+            "year_from": 1974,
+            "year_to": 1980,
+            "make": "Ford",
+            "model": "Pinto",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1966,
+            "year_to": 1974,
+            "make": "Ford",
+            "model": "Ranch Wagon",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1963,
+            "year_to": 1976,
+            "make": "Ford",
+            "model": "Ranchero",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1981,
+            "make": "Ford",
+            "model": "Thunderbird",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1976,
+            "make": "Ford",
+            "model": "Torino",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1969,
+            "year_to": 1969,
+            "make": "Jeep",
+            "model": "CJ5",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1969,
+            "year_to": 1969,
+            "make": "Jeep",
+            "model": "CJ6",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1969,
+            "year_to": 1969,
+            "make": "Jeep",
+            "model": "DJ5",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1969,
+            "year_to": 1969,
+            "make": "Jeep",
+            "model": "Gladiator",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1969,
+            "year_to": 1969,
+            "make": "Jeep",
+            "model": "Wagoneer",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1974,
+            "make": "Lincoln",
+            "model": "Continental",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Mercury",
+            "model": "Bobcat",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1966,
+            "year_to": 1966,
+            "make": "Mercury",
+            "model": "Caliente",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1966,
+            "year_to": 1982,
+            "make": "Mercury",
+            "model": "Capri",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1969,
+            "year_to": 1974,
+            "make": "Mercury",
+            "model": "Colony Park",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1966,
+            "year_to": 1977,
+            "make": "Mercury",
+            "model": "Comet",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1982,
+            "make": "Mercury",
+            "model": "Cougar",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1971,
+            "make": "Mercury",
+            "model": "Cyclone",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1976,
+            "make": "Mercury",
+            "model": "Grand Marquis",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1970,
+            "year_to": 1970,
+            "make": "Mercury",
+            "model": "Marauder",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1970,
+            "year_to": 1976,
+            "make": "Mercury",
+            "model": "Marquis",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1980,
+            "make": "Mercury",
+            "model": "Monarch",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1968,
+            "year_to": 1976,
+            "make": "Mercury",
+            "model": "Montego",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1970,
+            "year_to": 1974,
+            "make": "Mercury",
+            "model": "Monterey",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1966,
+            "year_to": 1966,
+            "make": "Mercury",
+            "model": "Villager",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1966,
+            "year_to": 1966,
+            "make": "Mercury",
+            "model": "Voyager",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1978,
+            "year_to": 1983,
+            "make": "Mercury",
+            "model": "Zephyr",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
           }
         ],
         "vehicle_labels": [
           "1966\u20131976 Ford Bronco",
+          "1966\u20131982 Ford LTD",
           "1966\u20131982 Ford Mustang",
           "1969 AM General DJ5",
           "1968\u20131969 AMC Ambassador",
@@ -45327,12 +45669,16 @@
           "1966\u20131974 Ford Country Squire",
           "1966\u20131972 Ford Custom",
           "1966\u20131976 Ford Custom 500",
+          "1969\u20131976 Ford E-100 Econoline",
+          "1975\u20131976 Ford E-150 Econoline",
+          "1975\u20131976 Ford E-250 Econoline",
+          "1975\u20131976 Ford E-350 Econoline",
           "1962\u20131967 Ford Econoline",
           "1975\u20131976 Ford Elite",
-          "1969\u20131975 Ford F-100",
-          "1975 Ford F-150",
-          "1969\u20131975 Ford F-250",
-          "1969\u20131975 Ford F-350",
+          "1964\u20131976 Ford F-100",
+          "1975\u20131976 Ford F-150",
+          "1964\u20131976 Ford F-250",
+          "1964\u20131976 Ford F-350",
           "1977 Ford F-500",
           "1966\u20131970 Ford Fairlane",
           "1978\u20131983 Ford Fairmont",
@@ -45344,12 +45690,38 @@
           "1966\u20131974 Ford Galaxie 500",
           "1972\u20131976 Ford Gran Torino",
           "1975\u20131982 Ford Granada",
-          "1966\u20131982 Ford LTD",
           "1970\u20131977 Ford Maverick",
           "1974\u20131978 Ford Mustang II",
-          "1968\u20131976 Ford P-350",
+          "1975\u20131976 Ford P-350",
           "1975\u20131976 Ford P-400",
-          "1975\u20131977 Ford P-500"
+          "1975\u20131977 Ford P-500",
+          "1974\u20131980 Ford Pinto",
+          "1966\u20131974 Ford Ranch Wagon",
+          "1963\u20131976 Ford Ranchero",
+          "1967\u20131981 Ford Thunderbird",
+          "1968\u20131976 Ford Torino",
+          "1969 Jeep CJ5",
+          "1969 Jeep CJ6",
+          "1969 Jeep DJ5",
+          "1969 Jeep Gladiator",
+          "1969 Jeep Wagoneer",
+          "1968\u20131974 Lincoln Continental",
+          "1975\u20131980 Mercury Bobcat",
+          "1966 Mercury Caliente",
+          "1966\u20131982 Mercury Capri",
+          "1969\u20131974 Mercury Colony Park",
+          "1966\u20131977 Mercury Comet",
+          "1967\u20131982 Mercury Cougar",
+          "1968\u20131971 Mercury Cyclone",
+          "1975\u20131976 Mercury Grand Marquis",
+          "1970 Mercury Marauder",
+          "1970\u20131976 Mercury Marquis",
+          "1975\u20131980 Mercury Monarch",
+          "1968\u20131976 Mercury Montego",
+          "1970\u20131974 Mercury Monterey",
+          "1966 Mercury Villager",
+          "1966 Mercury Voyager",
+          "1978\u20131983 Mercury Zephyr"
         ],
         "raw_compat_rows": 3000,
         "source": "ebay_listing",
@@ -45358,9 +45730,9 @@
         "type": "In-Line Fuel Filter",
         "brand": "WIX",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Fuel Filters",
-        "ebay_category_id": "",
+        "ebay_category_id": "33660",
         "fetched": true,
-        "fetch_title": "WIX 33046 Fuel Filter NOS In-Line 5/16 Ford F100 F150 Mustang Bronco 68-82"
+        "fetch_title": "WIX 33046 In-Line Fuel Filter 5/16 NOS 1964-1982 Ford Bronco Mustang LTD F100"
       },
       "vehicle_count_raw": 3000,
       "ebay_item_id": "398322295240",
@@ -76718,7 +77090,7 @@
     },
     {
       "id": "YGQJF7ZM7OZRSQTEXIGNOQUO",
-      "name": "KEM 236X FD-151 Distributor Cap NOS Ford 4.9 F150 Bronco Mustang 1977-1985 6 Cyl",
+      "name": "KEM 236X FD-151 Distributor Cap NOS 1977-1985 Ford F150 Bronco Mustang 6 Cyl",
       "price": 19.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/60ec379299983798e142856708d69563e931a312/original.jpeg",
       "url": "https://square.link/u/7Fug6lVH",
@@ -76727,6 +77099,7 @@
       "variation_id": "EB6MWDYUO7R3QEIQWS6UPDX7",
       "part_numbers": [
         "236X",
+        "D7DZ-12106-A",
         "DH-367",
         "DH-367-B",
         "FD151T"
@@ -76736,16 +77109,25 @@
       ],
       "vehicles": [
         "1980\u20131985 Ford Bronco",
+        "1979\u20131983 Ford Mustang",
         "1977\u20131983 Ford F-100",
         "1977\u20131985 Ford F-150",
         "1977\u20131985 Ford F-250",
-        "1977\u20131985 Ford F-350"
+        "1977\u20131985 Ford F-350",
+        "1978\u20131983 Ford Fairmont",
+        "1977\u20131982 Ford Granada",
+        "1980\u20131983 Ford Thunderbird",
+        "1977\u20131985 Mercury Capri",
+        "1980\u20131985 Mercury Cougar",
+        "1983\u20131985 Mercury Marquis",
+        "1978\u20131983 Mercury Zephyr"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
           "236X",
+          "D7DZ-12106-A",
           "DH-367",
           "DH-367-B",
           "FD151T"
@@ -76803,27 +77185,115 @@
             "source": "ebay_compat",
             "confidence": "high",
             "trim_count": null
+          },
+          {
+            "year_from": 1978,
+            "year_to": 1983,
+            "make": "Ford",
+            "model": "Fairmont",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1982,
+            "make": "Ford",
+            "model": "Granada",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1979,
+            "year_to": 1983,
+            "make": "Ford",
+            "model": "Mustang",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1980,
+            "year_to": 1983,
+            "make": "Ford",
+            "model": "Thunderbird",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1985,
+            "make": "Mercury",
+            "model": "Capri",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1980,
+            "year_to": 1985,
+            "make": "Mercury",
+            "model": "Cougar",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1983,
+            "year_to": 1985,
+            "make": "Mercury",
+            "model": "Marquis",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1978,
+            "year_to": 1983,
+            "make": "Mercury",
+            "model": "Zephyr",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
           }
         ],
         "vehicle_labels": [
           "1980\u20131985 Ford Bronco",
+          "1979\u20131983 Ford Mustang",
           "1977\u20131983 Ford F-100",
           "1977\u20131985 Ford F-150",
           "1977\u20131985 Ford F-250",
-          "1977\u20131985 Ford F-350"
+          "1977\u20131985 Ford F-350",
+          "1978\u20131983 Ford Fairmont",
+          "1977\u20131982 Ford Granada",
+          "1980\u20131983 Ford Thunderbird",
+          "1977\u20131985 Mercury Capri",
+          "1980\u20131985 Mercury Cougar",
+          "1983\u20131985 Mercury Marquis",
+          "1978\u20131983 Mercury Zephyr"
         ],
-        "raw_compat_rows": 492,
+        "raw_compat_rows": 696,
         "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "920114429224",
         "type": "Distributor Cap",
         "brand": "KEM",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Distributor Caps",
-        "ebay_category_id": "",
+        "ebay_category_id": "262180",
         "fetched": true,
-        "fetch_title": "KEM 236X FD-151 Distributor Cap NOS Ford 4.9 F150 Bronco Mustang 1977-1985 6 Cyl"
+        "fetch_title": "KEM 236X FD-151 Distributor Cap NOS 1977-1985 Ford F150 Bronco Mustang 6 Cyl"
       },
-      "vehicle_count_raw": 492,
+      "vehicle_count_raw": 696,
       "ebay_item_id": "920114429224",
       "ebay_type": "Distributor Cap",
       "ebay_brand": "KEM",
@@ -79503,7 +79973,7 @@
     },
     {
       "id": "FH7D3KEJP3FU2GBI2OYXIEHB",
-      "name": "KEM W3058 Distributor Cap NOS 2.4 86-96 Nissan 240SX Sentra Pickup D21 Pulsar NX",
+      "name": "KEM W3058 Distributor Cap NOS 1986-1996 Nissan Pickup 240SX Sentra D21 Pulsar NX",
       "price": 26.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e7a0344ceea3275beb647f1d8208793bfccfa8f2/original.jpeg",
       "url": "https://square.link/u/3jIAhxE4",
@@ -79512,14 +79982,14 @@
       "variation_id": "VPJCDBQFJO4GC7WT55KD33DC",
       "part_numbers": [
         "W3058",
-        "W3056",
-        "E338A",
-        "174-6918",
-        "174-6939",
         "2216223G15",
         "2216240F10",
         "2216278A10",
-        "22162AA040"
+        "22162AA040",
+        "W3056",
+        "E338A",
+        "174-6918",
+        "174-6939"
       ],
       "interchange": [
         "JH-180",
@@ -79532,23 +80002,29 @@
         "1989\u20131990 Nissan 240SX",
         "1990\u20131994 Nissan D21",
         "1995\u20131996 Nissan Pickup",
-        "1986\u20131990 Nissan Pulsar NX",
-        "1986\u20131996 Nissan Sentra",
-        "1991\u20131994 Nissan Ichi Van"
+        "1987\u20131988 Nissan Pulsar NX",
+        "1986\u20131988 Nissan Sentra",
+        "1991\u20131994 Nissan Ichi Van",
+        "1986\u20131991 Nissan Micra",
+        "1987\u20131989 Subaru GL",
+        "1987\u20131989 Subaru GL-10",
+        "1990\u20131994 Subaru Loyale",
+        "1986\u20131989 Subaru RX",
+        "1987\u20131991 Subaru XT"
       ],
-      "fitment_source": "ebay_listing+title",
+      "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
           "W3058",
-          "W3056",
-          "E338A",
-          "174-6918",
-          "174-6939",
           "2216223G15",
           "2216240F10",
           "2216278A10",
-          "22162AA040"
+          "22162AA040",
+          "W3056",
+          "E338A",
+          "174-6918",
+          "174-6939"
         ],
         "interchange": [
           "JH-180",
@@ -79589,6 +80065,16 @@
             "trim_count": null
           },
           {
+            "year_from": 1986,
+            "year_to": 1991,
+            "make": "Nissan",
+            "model": "Micra",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
             "year_from": 1995,
             "year_to": 1996,
             "make": "Nissan",
@@ -79599,23 +80085,73 @@
             "trim_count": null
           },
           {
-            "year_from": 1986,
-            "year_to": 1990,
+            "year_from": 1987,
+            "year_to": 1988,
             "make": "Nissan",
             "model": "Pulsar NX",
             "notes": "",
-            "source": "title",
-            "confidence": "low",
+            "source": "ebay_compat",
+            "confidence": "high",
             "trim_count": null
           },
           {
             "year_from": 1986,
-            "year_to": 1996,
+            "year_to": 1988,
             "make": "Nissan",
             "model": "Sentra",
             "notes": "",
-            "source": "title",
-            "confidence": "low",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1987,
+            "year_to": 1989,
+            "make": "Subaru",
+            "model": "GL",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1987,
+            "year_to": 1989,
+            "make": "Subaru",
+            "model": "GL-10",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1990,
+            "year_to": 1994,
+            "make": "Subaru",
+            "model": "Loyale",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1989,
+            "make": "Subaru",
+            "model": "RX",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1987,
+            "year_to": 1991,
+            "make": "Subaru",
+            "model": "XT",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
             "trim_count": null
           }
         ],
@@ -79623,22 +80159,28 @@
           "1989\u20131990 Nissan 240SX",
           "1990\u20131994 Nissan D21",
           "1995\u20131996 Nissan Pickup",
-          "1986\u20131990 Nissan Pulsar NX",
-          "1986\u20131996 Nissan Sentra",
-          "1991\u20131994 Nissan Ichi Van"
+          "1987\u20131988 Nissan Pulsar NX",
+          "1986\u20131988 Nissan Sentra",
+          "1991\u20131994 Nissan Ichi Van",
+          "1986\u20131991 Nissan Micra",
+          "1987\u20131989 Subaru GL",
+          "1987\u20131989 Subaru GL-10",
+          "1990\u20131994 Subaru Loyale",
+          "1986\u20131989 Subaru RX",
+          "1987\u20131991 Subaru XT"
         ],
-        "raw_compat_rows": 40,
-        "source": "ebay_listing+title",
+        "raw_compat_rows": 123,
+        "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "920116944382",
         "type": "Distributor Cap",
         "brand": "KEM",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Distributor Caps",
-        "ebay_category_id": "",
+        "ebay_category_id": "262180",
         "fetched": true,
-        "fetch_title": "KEM W3058 Distributor Cap NOS 2.4 86-96 Nissan 240SX Sentra Pickup D21 Pulsar NX"
+        "fetch_title": "KEM W3058 Distributor Cap NOS 1986-1996 Nissan Pickup 240SX Sentra D21 Pulsar NX"
       },
-      "vehicle_count_raw": 40,
+      "vehicle_count_raw": 123,
       "ebay_item_id": "920116944382",
       "ebay_type": "Distributor Cap",
       "ebay_brand": "KEM",
@@ -86275,8 +86817,7 @@
       "images": [
         "../assets/pdp-gallery/H6H2IWEV3GEFTYHDZ7LA3NIV/02.webp",
         "../assets/pdp-gallery/H6H2IWEV3GEFTYHDZ7LA3NIV/03.webp",
-        "../assets/pdp-gallery/H6H2IWEV3GEFTYHDZ7LA3NIV/04.webp",
-        "../assets/pdp-gallery/H6H2IWEV3GEFTYHDZ7LA3NIV/05.webp"
+        "../assets/pdp-gallery/H6H2IWEV3GEFTYHDZ7LA3NIV/04.webp"
       ],
       "condition_id": "1500",
       "stock": 2,
@@ -90164,8 +90705,7 @@
       "images": [
         "../assets/pdp-gallery/LI45Z5HETBQEVIPVTKS47W3O/02.webp",
         "../assets/pdp-gallery/LI45Z5HETBQEVIPVTKS47W3O/03.webp",
-        "../assets/pdp-gallery/LI45Z5HETBQEVIPVTKS47W3O/04.webp",
-        "../assets/pdp-gallery/LI45Z5HETBQEVIPVTKS47W3O/05.webp"
+        "../assets/pdp-gallery/LI45Z5HETBQEVIPVTKS47W3O/04.webp"
       ],
       "condition_id": "1500",
       "stock": 1
@@ -91211,8 +91751,7 @@
       "images": [
         "../assets/pdp-gallery/R7LVGS5MA22XFERSGUIW7ALF/02.webp",
         "../assets/pdp-gallery/R7LVGS5MA22XFERSGUIW7ALF/03.webp",
-        "../assets/pdp-gallery/R7LVGS5MA22XFERSGUIW7ALF/04.webp",
-        "../assets/pdp-gallery/R7LVGS5MA22XFERSGUIW7ALF/05.webp"
+        "../assets/pdp-gallery/R7LVGS5MA22XFERSGUIW7ALF/04.webp"
       ],
       "condition_id": "1500",
       "stock": 1,
@@ -91500,8 +92039,7 @@
       "images": [
         "../assets/pdp-gallery/F4SVYW2BRPTT2MATTMXVR4E2/02.webp",
         "../assets/pdp-gallery/F4SVYW2BRPTT2MATTMXVR4E2/03.webp",
-        "../assets/pdp-gallery/F4SVYW2BRPTT2MATTMXVR4E2/04.webp",
-        "../assets/pdp-gallery/F4SVYW2BRPTT2MATTMXVR4E2/05.webp"
+        "../assets/pdp-gallery/F4SVYW2BRPTT2MATTMXVR4E2/04.webp"
       ],
       "condition_id": "1500",
       "stock": 1,
@@ -91689,8 +92227,7 @@
       "images": [
         "../assets/pdp-gallery/YE5CW2XDKZKZCPXIXKVW6WLA/02.webp",
         "../assets/pdp-gallery/YE5CW2XDKZKZCPXIXKVW6WLA/03.webp",
-        "../assets/pdp-gallery/YE5CW2XDKZKZCPXIXKVW6WLA/04.webp",
-        "../assets/pdp-gallery/YE5CW2XDKZKZCPXIXKVW6WLA/05.webp"
+        "../assets/pdp-gallery/YE5CW2XDKZKZCPXIXKVW6WLA/04.webp"
       ],
       "condition_id": "1500",
       "stock": 1,
@@ -92141,8 +92678,7 @@
       "images": [
         "../assets/pdp-gallery/IXDPBLFARHHT2XEQJSVKNAJV/02.webp",
         "../assets/pdp-gallery/IXDPBLFARHHT2XEQJSVKNAJV/03.webp",
-        "../assets/pdp-gallery/IXDPBLFARHHT2XEQJSVKNAJV/04.webp",
-        "../assets/pdp-gallery/IXDPBLFARHHT2XEQJSVKNAJV/05.webp"
+        "../assets/pdp-gallery/IXDPBLFARHHT2XEQJSVKNAJV/04.webp"
       ],
       "condition_id": "1500",
       "stock": 1,
@@ -92566,8 +93102,7 @@
       "images": [
         "../assets/pdp-gallery/O7S2C7MRTM3AYOXPAIWJJIX5/02.webp",
         "../assets/pdp-gallery/O7S2C7MRTM3AYOXPAIWJJIX5/03.webp",
-        "../assets/pdp-gallery/O7S2C7MRTM3AYOXPAIWJJIX5/04.webp",
-        "../assets/pdp-gallery/O7S2C7MRTM3AYOXPAIWJJIX5/05.webp"
+        "../assets/pdp-gallery/O7S2C7MRTM3AYOXPAIWJJIX5/04.webp"
       ],
       "condition_id": "1500",
       "stock": 1,
@@ -96106,8 +96641,7 @@
       "images": [
         "../assets/pdp-gallery/HJUBZP3VMJBO3RXFUUHDM7GV/02.webp",
         "../assets/pdp-gallery/HJUBZP3VMJBO3RXFUUHDM7GV/03.webp",
-        "../assets/pdp-gallery/HJUBZP3VMJBO3RXFUUHDM7GV/04.webp",
-        "../assets/pdp-gallery/HJUBZP3VMJBO3RXFUUHDM7GV/05.webp"
+        "../assets/pdp-gallery/HJUBZP3VMJBO3RXFUUHDM7GV/04.webp"
       ],
       "condition_id": "1500",
       "stock": 1,
@@ -109653,14 +110187,14 @@
         "Ford E7GZ-5B266-A"
       ],
       "vehicles": [
-        "2005\u20132015 Toyota Tacoma",
         "1978\u20131981 Datsun 510",
         "1974\u20131976 Datsun 610",
         "1980\u20131982 Datsun 720",
         "1984\u20131986 Nissan 200SX",
         "1983\u20131984 Nissan Pulsar NX",
         "1982\u20131983 Nissan Sentra",
-        "1984\u20131986 Nissan Stanza"
+        "1984\u20131986 Nissan Stanza",
+        "2005\u20132015 Toyota Tacoma"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -109760,14 +110294,14 @@
           }
         ],
         "vehicle_labels": [
-          "2005\u20132015 Toyota Tacoma",
           "1978\u20131981 Datsun 510",
           "1974\u20131976 Datsun 610",
           "1980\u20131982 Datsun 720",
           "1984\u20131986 Nissan 200SX",
           "1983\u20131984 Nissan Pulsar NX",
           "1982\u20131983 Nissan Sentra",
-          "1984\u20131986 Nissan Stanza"
+          "1984\u20131986 Nissan Stanza",
+          "2005\u20132015 Toyota Tacoma"
         ],
         "raw_compat_rows": 241,
         "source": "ebay_listing",
@@ -109927,8 +110461,7 @@
         "8749"
       ],
       "vehicles": [
-        "2013\u20132016 Toyota Corolla",
-        "2013\u20132016 Toyota Tacoma"
+        "2013\u20132016 Toyota Corolla"
       ],
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
@@ -109947,21 +110480,10 @@
             "source": "title",
             "confidence": "low",
             "trim_count": null
-          },
-          {
-            "year_from": 2013,
-            "year_to": 2016,
-            "make": "Toyota",
-            "model": "Tacoma",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
           }
         ],
         "vehicle_labels": [
-          "2013\u20132016 Toyota Corolla",
-          "2013\u20132016 Toyota Tacoma"
+          "2013\u20132016 Toyota Corolla"
         ],
         "raw_compat_rows": 2,
         "source": "ebay_listing+title",
@@ -123165,11 +123687,11 @@
       "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engine Cooling Components:Temperature Sensors",
       "images": [
         "../assets/pdp-gallery/YDRXEGU437ELFX6H5GGAHBOI/02.webp",
-        "../assets/pdp-gallery/YDRXEGU437ELFX6H5GGAHBOI/03.webp"
+        "../assets/pdp-gallery/YDRXEGU437ELFX6H5GGAHBOI/03.webp",
+        "../assets/pdp-gallery/YDRXEGU437ELFX6H5GGAHBOI/04.webp"
       ],
       "condition_id": "1500",
       "stock": 1,
-      "pickup_only": true,
       "interchange": []
     },
     {
@@ -126545,11 +127067,11 @@
       "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Interior Parts & Accessories:Switches & Controls",
       "images": [
         "../assets/pdp-gallery/UUYUCPLUPMCWBK2J4WDKLULK/02.webp",
-        "../assets/pdp-gallery/UUYUCPLUPMCWBK2J4WDKLULK/03.webp"
+        "../assets/pdp-gallery/UUYUCPLUPMCWBK2J4WDKLULK/03.webp",
+        "../assets/pdp-gallery/UUYUCPLUPMCWBK2J4WDKLULK/04.webp"
       ],
       "condition_id": "1500",
       "stock": 1,
-      "pickup_only": true,
       "interchange": []
     },
     {
@@ -139000,11 +139522,11 @@
         "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/02.webp",
         "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/03.webp",
         "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/04.webp",
-        "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/05.webp"
+        "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/05.webp",
+        "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/06.webp"
       ],
       "condition_id": "3000",
       "stock": 2,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -146509,9 +147031,9 @@
     {
       "id": "ZKPSLAVG3RBQSTH4V74KYPP7",
       "name": "Galvanized Steel I-Beam Post 25 in Welded Base Plate 11 x 8-3/4 in Guard Rail",
-      "price": 35.99,
+      "price": 59.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/394a31bc784ffc99fef454418dbbe1d8cac92f9e/original.jpeg",
-      "url": "https://square.link/u/SiAenQM6",
+      "url": "https://square.link/u/Lk8n77eA",
       "category": "other",
       "checkout": true,
       "variation_id": "JZGI24O66LFES2RWRWBVO7YK",
@@ -146548,7 +147070,6 @@
       ],
       "condition_id": "3000",
       "stock": 3,
-      "pickup_only": true,
       "part_numbers": [],
       "interchange": [],
       "vehicles": []
@@ -162577,11 +163098,11 @@
       "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Other Car & Truck Parts & Accessories",
       "images": [
         "../assets/pdp-gallery/ASRK5QMZNRHYYJMBSDSLSG3I/02.webp",
-        "../assets/pdp-gallery/ASRK5QMZNRHYYJMBSDSLSG3I/03.webp"
+        "../assets/pdp-gallery/ASRK5QMZNRHYYJMBSDSLSG3I/03.webp",
+        "../assets/pdp-gallery/ASRK5QMZNRHYYJMBSDSLSG3I/04.webp"
       ],
       "condition_id": "1500",
       "stock": 1,
-      "pickup_only": true,
       "interchange": []
     },
     {
@@ -162645,7 +163166,6 @@
       ],
       "condition_id": "1500",
       "stock": 1,
-      "pickup_only": true,
       "interchange": []
     },
     {
@@ -162687,11 +163207,11 @@
       "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Transmission & Drivetrain:Differentials, Assemblies & Parts:Additional Differential Parts",
       "images": [
         "../assets/pdp-gallery/6HX3WGV243NF3XDIBURSE465/02.webp",
-        "../assets/pdp-gallery/6HX3WGV243NF3XDIBURSE465/03.webp"
+        "../assets/pdp-gallery/6HX3WGV243NF3XDIBURSE465/03.webp",
+        "../assets/pdp-gallery/6HX3WGV243NF3XDIBURSE465/04.webp"
       ],
       "condition_id": "1500",
       "stock": 8,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -162736,11 +163256,11 @@
         "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/02.webp",
         "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/03.webp",
         "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/04.webp",
-        "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/05.webp"
+        "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/05.webp",
+        "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/06.webp"
       ],
       "condition_id": "1500",
       "stock": 1,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -163610,11 +164130,11 @@
         "../assets/pdp-gallery/3JY6OCSF5ULF3K334X4TZTFJ/02.webp",
         "../assets/pdp-gallery/3JY6OCSF5ULF3K334X4TZTFJ/03.webp",
         "../assets/pdp-gallery/3JY6OCSF5ULF3K334X4TZTFJ/04.webp",
-        "../assets/pdp-gallery/3JY6OCSF5ULF3K334X4TZTFJ/05.webp"
+        "../assets/pdp-gallery/3JY6OCSF5ULF3K334X4TZTFJ/05.webp",
+        "../assets/pdp-gallery/3JY6OCSF5ULF3K334X4TZTFJ/06.webp"
       ],
       "condition_id": "1500",
       "stock": 3,
-      "pickup_only": true,
       "interchange": []
     },
     {
@@ -164042,11 +164562,11 @@
         "../assets/pdp-gallery/OTH75D7J53SV5DQAIJASOFAR/02.webp",
         "../assets/pdp-gallery/OTH75D7J53SV5DQAIJASOFAR/03.webp",
         "../assets/pdp-gallery/OTH75D7J53SV5DQAIJASOFAR/04.webp",
-        "../assets/pdp-gallery/OTH75D7J53SV5DQAIJASOFAR/05.webp"
+        "../assets/pdp-gallery/OTH75D7J53SV5DQAIJASOFAR/05.webp",
+        "../assets/pdp-gallery/OTH75D7J53SV5DQAIJASOFAR/06.webp"
       ],
       "condition_id": "1500",
       "stock": 8,
-      "pickup_only": true,
       "interchange": []
     },
     {
@@ -165803,11 +166323,11 @@
         "../assets/pdp-gallery/CY6RKCRC2CWQLRTDAX6ZJWPC/03.webp",
         "../assets/pdp-gallery/CY6RKCRC2CWQLRTDAX6ZJWPC/04.webp",
         "../assets/pdp-gallery/CY6RKCRC2CWQLRTDAX6ZJWPC/05.webp",
-        "../assets/pdp-gallery/CY6RKCRC2CWQLRTDAX6ZJWPC/06.webp"
+        "../assets/pdp-gallery/CY6RKCRC2CWQLRTDAX6ZJWPC/06.webp",
+        "../assets/pdp-gallery/CY6RKCRC2CWQLRTDAX6ZJWPC/07.webp"
       ],
       "condition_id": "1500",
       "stock": 4,
-      "pickup_only": true,
       "interchange": []
     },
     {
@@ -166631,9 +167151,9 @@
     {
       "id": "DAQ6R5LGZ53FZ4HTSELGZD7J",
       "name": "Hisense 32D12 TV Stand Pedestal Base with Mounting Screws Replacement Used Model",
-      "price": 20.99,
+      "price": 24.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8fe0fa5166a163003dd69b2c1bac01d103eca360/original.jpeg",
-      "url": "https://square.link/u/hbP5w3AV",
+      "url": "https://square.link/u/15yp6ls0",
       "category": "other",
       "checkout": true,
       "variation_id": "SQGKYAMC5QMWYFG74EM2ACVH",
@@ -166664,11 +167184,11 @@
         "../assets/pdp-gallery/DAQ6R5LGZ53FZ4HTSELGZD7J/02.webp",
         "../assets/pdp-gallery/DAQ6R5LGZ53FZ4HTSELGZD7J/03.webp",
         "../assets/pdp-gallery/DAQ6R5LGZ53FZ4HTSELGZD7J/04.webp",
-        "../assets/pdp-gallery/DAQ6R5LGZ53FZ4HTSELGZD7J/05.webp"
+        "../assets/pdp-gallery/DAQ6R5LGZ53FZ4HTSELGZD7J/05.webp",
+        "../assets/pdp-gallery/DAQ6R5LGZ53FZ4HTSELGZD7J/06.webp"
       ],
       "condition_id": "3000",
       "stock": 1,
-      "pickup_only": true,
       "part_numbers": [],
       "interchange": [],
       "vehicles": []
@@ -170630,11 +171150,11 @@
       "images": [
         "../assets/pdp-gallery/F2PADI5236SVJHONV4A5BJT5/02.webp",
         "../assets/pdp-gallery/F2PADI5236SVJHONV4A5BJT5/03.webp",
-        "../assets/pdp-gallery/F2PADI5236SVJHONV4A5BJT5/04.webp"
+        "../assets/pdp-gallery/F2PADI5236SVJHONV4A5BJT5/04.webp",
+        "../assets/pdp-gallery/F2PADI5236SVJHONV4A5BJT5/05.webp"
       ],
       "condition_id": "1500",
       "stock": 1,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -170865,7 +171385,6 @@
       ],
       "condition_id": "3000",
       "stock": 1,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -176270,7 +176789,6 @@
       ],
       "condition_id": "7000",
       "stock": 1,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -176852,7 +177370,6 @@
       ],
       "condition_id": "3000",
       "stock": 1,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -188467,7 +188984,6 @@
       ],
       "condition_id": "1500",
       "stock": 1,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -210552,7 +211068,6 @@
       ],
       "condition_id": "3000",
       "stock": 1,
-      "pickup_only": true,
       "interchange": [],
       "vehicles": []
     },
@@ -210751,5 +211266,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-13T10:01:21Z"
+  "fitment_built": "2026-12-13T16:01:08Z"
 }
