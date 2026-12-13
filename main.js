@@ -623,7 +623,7 @@
     if (!wanted.length) return;
     let cat;
     try {
-      const res = await fetch("/assets/store-catalog.json?v=1152f39b4e", { credentials: "same-origin" });
+      const res = await fetch("/assets/store-catalog.json?v=1e80b7b017", { credentials: "same-origin" });
       cat = await res.json();
     } catch (_) {
       return;
