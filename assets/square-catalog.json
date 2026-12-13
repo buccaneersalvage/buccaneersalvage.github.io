@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T16:01:08Z",
+  "updated": "2026-12-13T19:01:56Z",
   "store": "https://buccaneersalvage.square.site/",
   "count": 1270,
   "items": [
@@ -50552,7 +50552,7 @@
     },
     {
       "id": "X6JSPQJL43HDJO7OOZZ4MB7T",
-      "name": "WIX 46023 Air Filter NOS Ford Ranger Taurus Sable Round Ring 2.3 3.0 4.0 04-08",
+      "name": "WIX 46023 Air Filter Element NOS Round Ring Dry Media 8.50 OD 6.13 ID 1.80 Tall",
       "price": 29.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8d9649fd68d38a29f9eac96071a104ce2bb52e2a/original.jpeg",
       "url": "https://square.link/u/9mDSncTL",
@@ -50566,18 +50566,12 @@
         "PA2184"
       ],
       "interchange": [
-        "NAPA 6023",
         "CA6369",
         "FA1058",
         "E8BZ-9601-A"
       ],
-      "vehicles": [
-        "2004\u20132008 Ford Ranger",
-        "2004\u20132008 Ford Taurus",
-        "2004\u20132008 Mercury Sable",
-        "1988\u20131989 Ford Festiva"
-      ],
-      "fitment_source": "ebay_listing+title",
+      "vehicles": [],
+      "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -50587,69 +50581,22 @@
           "PA2184"
         ],
         "interchange": [
-          "NAPA 6023",
           "CA6369",
           "FA1058",
           "E8BZ-9601-A"
         ],
-        "vehicles": [
-          {
-            "year_from": 1988,
-            "year_to": 1989,
-            "make": "Ford",
-            "model": "Festiva",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2004,
-            "year_to": 2008,
-            "make": "Ford",
-            "model": "Ranger",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 2004,
-            "year_to": 2008,
-            "make": "Ford",
-            "model": "Taurus",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 2004,
-            "year_to": 2008,
-            "make": "Mercury",
-            "model": "Sable",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "2004\u20132008 Ford Ranger",
-          "2004\u20132008 Ford Taurus",
-          "2004\u20132008 Mercury Sable",
-          "1988\u20131989 Ford Festiva"
-        ],
+        "vehicles": [],
+        "vehicle_labels": [],
         "raw_compat_rows": 5,
-        "source": "ebay_listing+title",
+        "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398268468305",
         "type": "Air Filter",
         "brand": "WIX",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Air Filters",
-        "ebay_category_id": "",
+        "ebay_category_id": "33659",
         "fetched": true,
-        "fetch_title": "WIX 46023 Air Filter NOS Ford Ranger Taurus Sable Round Ring 2.3 3.0 4.0 04-08"
+        "fetch_title": "WIX 46023 Air Filter Element NOS Round Ring Dry Media 8.50 OD 6.13 ID 1.80 Tall"
       },
       "vehicle_count_raw": 5,
       "ebay_item_id": "398268468305",
@@ -211266,5 +211213,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-13T16:01:08Z"
+  "fitment_built": "2026-12-13T19:01:56Z"
 }
