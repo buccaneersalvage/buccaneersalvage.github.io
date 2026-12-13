@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-13T22:00:54Z",
+  "updated": "2026-12-13T23:01:24Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1274,
+  "count": 1273,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -136938,6 +136938,53 @@
       "vehicles": []
     },
     {
+      "id": "JIDNQQY4F2FAEKE6ENHNQ2R3",
+      "name": "BiCai CH85 Microwave HV Capacitor High Voltage Oven Magnetron Replacement Parts",
+      "price": 16.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ee827696f4acccd77536dff8addb9d9f77104cb1/original.jpeg",
+      "url": "https://square.link/u/whuotSMW",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "CFZYXYUC7QB5FTDJ63RSJBIS",
+      "ebay_item_id": "920251617911",
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "CH85"
+      ],
+      "interchange": [],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Microwave HV Capacitor",
+      "ebay_brand": "BiCai",
+      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Microwave Parts",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [
+          "CH85"
+        ],
+        "interchange": [],
+        "vehicles": [],
+        "vehicle_labels": [],
+        "raw_compat_rows": 0,
+        "source": "ebay_listing",
+        "confidence": "medium",
+        "ebay_item_id": "920251617911",
+        "type": "Microwave HV Capacitor",
+        "brand": "BiCai",
+        "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Microwave Parts",
+        "ebay_category_id": "159903",
+        "fetched": true,
+        "fetch_title": "BiCai CH85 Microwave HV Capacitor High Voltage Oven Magnetron Replacement Parts"
+      },
+      "images": [
+        "../assets/pdp-gallery/JIDNQQY4F2FAEKE6ENHNQ2R3/02.webp",
+        "../assets/pdp-gallery/JIDNQQY4F2FAEKE6ENHNQ2R3/03.webp"
+      ]
+    },
+    {
       "id": "NT44FRZPPSSAJBGAT5GZPAPI",
       "name": "Big A 12-4202 Universal Power Steering Cap Service Line NOS General Repair",
       "price": 16.99,
@@ -167400,277 +167447,6 @@
       "vehicles": []
     },
     {
-      "id": "QVTHCYWEVWJHIGJ4FWRBKXUN",
-      "name": "Hygrade CPA-145 Choke Pull-Off 2.5 3.8 4.3 5.0 5.7 Century Malibu 1975 78-83 GM",
-      "price": 24.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b6acfcaa77a533217480fc88faf7cc7933681a09/original.jpeg",
-      "url": "https://square.link/u/Ok5Yn9me",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "72W5OB4IEVW3DVGACSHPXMOZ",
-      "part_numbers": [
-        "CPA-145",
-        "101-880",
-        "CPA145"
-      ],
-      "vehicles": [
-        "1975\u20131984 Buick Century",
-        "1976\u20131984 Buick Electra",
-        "1975\u20131984 Buick LeSabre",
-        "1975\u20131984 Buick Regal",
-        "1977\u20131984 Buick Riviera",
-        "1975\u20131980 Buick Skyhawk",
-        "1975\u20131984 Chevrolet Camaro",
-        "1975\u20131984 Chevrolet Caprice",
-        "1975\u20131984 Chevrolet El Camino",
-        "1975\u20131984 Chevrolet Impala",
-        "1975\u20131983 Chevrolet Malibu",
-        "1975\u20131984 Chevrolet Monte Carlo",
-        "1978\u20131984 GMC Caballero",
-        "1975\u20131984 GMC Jimmy",
-        "1975\u20131981 Oldsmobile Cutlass",
-        "1975\u20131984 Pontiac Firebird",
-        "1976\u20131984 Pontiac Grand Prix",
-        "1975\u20131981 Pontiac LeMans"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "CPA-145",
-          "101-880",
-          "CPA145"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 1975,
-            "year_to": 1984,
-            "make": "Buick",
-            "model": "Century",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1976,
-            "year_to": 1984,
-            "make": "Buick",
-            "model": "Electra",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1984,
-            "make": "Buick",
-            "model": "LeSabre",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1984,
-            "make": "Buick",
-            "model": "Regal",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1977,
-            "year_to": 1984,
-            "make": "Buick",
-            "model": "Riviera",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1980,
-            "make": "Buick",
-            "model": "Skyhawk",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1984,
-            "make": "Chevrolet",
-            "model": "Camaro",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1984,
-            "make": "Chevrolet",
-            "model": "Caprice",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1984,
-            "make": "Chevrolet",
-            "model": "El Camino",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1984,
-            "make": "Chevrolet",
-            "model": "Impala",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1983,
-            "make": "Chevrolet",
-            "model": "Malibu",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1984,
-            "make": "Chevrolet",
-            "model": "Monte Carlo",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1978,
-            "year_to": 1984,
-            "make": "GMC",
-            "model": "Caballero",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1984,
-            "make": "GMC",
-            "model": "Jimmy",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1981,
-            "make": "Oldsmobile",
-            "model": "Cutlass",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1984,
-            "make": "Pontiac",
-            "model": "Firebird",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1976,
-            "year_to": 1984,
-            "make": "Pontiac",
-            "model": "Grand Prix",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1981,
-            "make": "Pontiac",
-            "model": "LeMans",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1975\u20131984 Buick Century",
-          "1976\u20131984 Buick Electra",
-          "1975\u20131984 Buick LeSabre",
-          "1975\u20131984 Buick Regal",
-          "1977\u20131984 Buick Riviera",
-          "1975\u20131980 Buick Skyhawk",
-          "1975\u20131984 Chevrolet Camaro",
-          "1975\u20131984 Chevrolet Caprice",
-          "1975\u20131984 Chevrolet El Camino",
-          "1975\u20131984 Chevrolet Impala",
-          "1975\u20131983 Chevrolet Malibu",
-          "1975\u20131984 Chevrolet Monte Carlo",
-          "1978\u20131984 GMC Caballero",
-          "1975\u20131984 GMC Jimmy",
-          "1975\u20131981 Oldsmobile Cutlass",
-          "1975\u20131984 Pontiac Firebird",
-          "1976\u20131984 Pontiac Grand Prix",
-          "1975\u20131981 Pontiac LeMans"
-        ],
-        "raw_compat_rows": 1558,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "398339200241",
-        "type": "Choke Pull-Off Assembly",
-        "brand": "Hygrade",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Carburetor Parts",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Hygrade CPA-145 Choke Pull-Off 2.5 3.8 4.3 5.0 5.7 Century Malibu 1975 78-83 GM"
-      },
-      "vehicle_count_raw": 1558,
-      "ebay_item_id": "398339200241",
-      "ebay_type": "Choke Pull-Off Assembly",
-      "ebay_brand": "Hygrade",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Carburetor Parts",
-      "images": [
-        "../assets/pdp-gallery/QVTHCYWEVWJHIGJ4FWRBKXUN/02.webp",
-        "../assets/pdp-gallery/QVTHCYWEVWJHIGJ4FWRBKXUN/03.webp",
-        "../assets/pdp-gallery/QVTHCYWEVWJHIGJ4FWRBKXUN/04.webp",
-        "../assets/pdp-gallery/QVTHCYWEVWJHIGJ4FWRBKXUN/05.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
-    },
-    {
       "id": "6O2WQZ7MQVSSVPITZP3ECJY2",
       "name": "Hygrade CPA177 Choke Pull-Off 5.0 5.7 6.6 77-90 Buick LeSabre Caprice NOS 98",
       "price": 25.99,
@@ -168077,176 +167853,6 @@
       ],
       "condition_id": "1500",
       "stock": 1
-    },
-    {
-      "id": "ZQQQRZMKIIFWIOENNJJHMZ3Z",
-      "name": "Hygrade CPA236 Carburetor NOS Choke Pull-Off Malibu LeSabre Quadrajet 75-84",
-      "price": 26.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c7d7c3d100c9f82553c9a9b4d62aa10f68cdddd1/original.jpeg",
-      "url": "https://square.link/u/Y6byqREf",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "2SB36IYIFJMYGCH3ZXC5IKOO",
-      "part_numbers": [
-        "CPA236"
-      ],
-      "vehicles": [
-        "1975\u20131984 Buick LeSabre",
-        "1975\u20131984 Buick Regal",
-        "1981\u20131982 Cadillac Seville",
-        "1980\u20131984 Chevrolet Caprice",
-        "1979\u20131984 Chevrolet El Camino",
-        "1979\u20131983 Chevrolet Malibu",
-        "1979\u20131984 Chevrolet Monte Carlo",
-        "1979\u20131984 GMC Caballero",
-        "1977\u20131984 Pontiac Bonneville",
-        "1975\u20131981 Pontiac Firebird"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "CPA236"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 1975,
-            "year_to": 1984,
-            "make": "Buick",
-            "model": "LeSabre",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1984,
-            "make": "Buick",
-            "model": "Regal",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1981,
-            "year_to": 1982,
-            "make": "Cadillac",
-            "model": "Seville",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1980,
-            "year_to": 1984,
-            "make": "Chevrolet",
-            "model": "Caprice",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1979,
-            "year_to": 1984,
-            "make": "Chevrolet",
-            "model": "El Camino",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1979,
-            "year_to": 1983,
-            "make": "Chevrolet",
-            "model": "Malibu",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1979,
-            "year_to": 1984,
-            "make": "Chevrolet",
-            "model": "Monte Carlo",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1979,
-            "year_to": 1984,
-            "make": "GMC",
-            "model": "Caballero",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1977,
-            "year_to": 1984,
-            "make": "Pontiac",
-            "model": "Bonneville",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1975,
-            "year_to": 1981,
-            "make": "Pontiac",
-            "model": "Firebird",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1975\u20131984 Buick LeSabre",
-          "1975\u20131984 Buick Regal",
-          "1981\u20131982 Cadillac Seville",
-          "1980\u20131984 Chevrolet Caprice",
-          "1979\u20131984 Chevrolet El Camino",
-          "1979\u20131983 Chevrolet Malibu",
-          "1979\u20131984 Chevrolet Monte Carlo",
-          "1979\u20131984 GMC Caballero",
-          "1977\u20131984 Pontiac Bonneville",
-          "1975\u20131981 Pontiac Firebird"
-        ],
-        "raw_compat_rows": 1042,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "398309884345",
-        "type": "Carburetor Choke Pull-Off",
-        "brand": "Hygrade",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Carburetor Parts",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Hygrade CPA236 Carburetor NOS Choke Pull-Off Malibu LeSabre Quadrajet 75-84"
-      },
-      "vehicle_count_raw": 1042,
-      "ebay_item_id": "398309884345",
-      "ebay_type": "Carburetor Choke Pull-Off",
-      "ebay_brand": "Hygrade",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Carburetor Parts",
-      "images": [
-        "../assets/pdp-gallery/ZQQQRZMKIIFWIOENNJJHMZ3Z/02.webp",
-        "../assets/pdp-gallery/ZQQQRZMKIIFWIOENNJJHMZ3Z/03.webp",
-        "../assets/pdp-gallery/ZQQQRZMKIIFWIOENNJJHMZ3Z/04.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
     },
     {
       "id": "OLYQY2ZGOYCPRFJBVSN6XU53",
@@ -211400,5 +211006,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-13T22:00:54Z"
+  "fitment_built": "2026-12-13T23:01:24Z"
 }
