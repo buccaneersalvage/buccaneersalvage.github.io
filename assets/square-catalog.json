@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T23:03:03Z",
+  "updated": "2026-12-13T00:02:50Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1269,
+  "count": 1270,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -120643,20 +120643,12 @@
       "category": "other",
       "checkout": true,
       "variation_id": "HEIOQPSYGKA4PABHT3CW32BX",
-      "ebay_item_id": "920248630587",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "1616825"
       ],
-      "interchange": [],
       "vehicles": [
         "1982\u20131984 Cadillac Commercial Chassis"
       ],
-      "vehicle_count_raw": 1,
-      "ebay_type": "Sender, Temperature",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engine Cooling Components:Temperature Sensors",
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
       "fitment": {
@@ -120690,10 +120682,19 @@
         "fetched": true,
         "fetch_title": "1982-1984 General Motors NOS 1616825 Temp Sender Cadillac Commercial 6.0L OEM"
       },
+      "vehicle_count_raw": 1,
+      "ebay_item_id": "920248630587",
+      "ebay_type": "Sender, Temperature",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engine Cooling Components:Temperature Sensors",
       "images": [
         "../assets/pdp-gallery/YDRXEGU437ELFX6H5GGAHBOI/02.webp",
         "../assets/pdp-gallery/YDRXEGU437ELFX6H5GGAHBOI/03.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": []
     },
     {
       "id": "KMOFOKITRJGHVED7VLH576T7",
@@ -123093,14 +123094,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "L2KPCAXUGH54POPS3GAVX6XC",
-      "ebay_item_id": "920248503168",
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "15958642"
       ],
-      "interchange": [],
       "vehicles": [
         "1992\u20131994 Chevrolet Blazer",
         "1991\u20131994 Chevrolet C1500",
@@ -123118,10 +123114,6 @@
         "1992\u20131994 GMC K3500",
         "1992\u20131994 GMC Yukon"
       ],
-      "vehicle_count_raw": 1297,
-      "ebay_type": "Spring, Clutch Pedal Return",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Transmission & Drivetrain:Clutch Parts & Kits:Additional Clutch Parts",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
@@ -123309,10 +123301,19 @@
         "fetched": true,
         "fetch_title": "1988-1994 General Motors 15958642 Clutch Pedal Return Spring NOS Chevrolet GMC"
       },
+      "vehicle_count_raw": 1297,
+      "ebay_item_id": "920248503168",
+      "ebay_type": "Spring, Clutch Pedal Return",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Transmission & Drivetrain:Clutch Parts & Kits:Additional Clutch Parts",
       "images": [
         "../assets/pdp-gallery/EVRL5QXV2B77ZPMC6YV3UTCE/02.webp",
         "../assets/pdp-gallery/EVRL5QXV2B77ZPMC6YV3UTCE/03.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": []
     },
     {
       "id": "P6Z7GLVSHKXD6PLVHOPYPOY7",
@@ -136737,6 +136738,55 @@
       "vehicles": []
     },
     {
+      "id": "AGNSAWEENPMYUISKBLLRVNOY",
+      "name": "Copper Heat Pipe Aluminum Heatsink DIY Project Craft Dell GF449 PowerEdge 2950",
+      "price": 15.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/bf8ccce29298b2494c29d445144d7933258c5220/original.jpeg",
+      "url": "https://square.link/u/NGvSdt73",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "3H77I46RBTVC3DSCQD7RHJAZ",
+      "ebay_item_id": "920248646782",
+      "condition_id": "3000",
+      "stock": 2,
+      "pickup_only": true,
+      "part_numbers": [
+        "GF449"
+      ],
+      "interchange": [],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "CPU Heatsink",
+      "ebay_brand": "Dell",
+      "ebay_category": "Business & Industrial:Electrical Equipment & Supplies:Electronic Components & Semiconductors:Thermal Management:Heat Sinks",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [
+          "GF449"
+        ],
+        "interchange": [],
+        "vehicles": [],
+        "vehicle_labels": [],
+        "raw_compat_rows": 0,
+        "source": "ebay_listing",
+        "confidence": "medium",
+        "ebay_item_id": "920248646782",
+        "type": "CPU Heatsink",
+        "brand": "Dell",
+        "ebay_category": "Business & Industrial:Electrical Equipment & Supplies:Electronic Components & Semiconductors:Thermal Management:Heat Sinks",
+        "ebay_category_id": "66946",
+        "fetched": true,
+        "fetch_title": "Copper Heat Pipe Aluminum Heatsink DIY Project Craft Dell GF449 PowerEdge 2950"
+      },
+      "images": [
+        "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/02.webp",
+        "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/03.webp",
+        "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/04.webp",
+        "../assets/pdp-gallery/AGNSAWEENPMYUISKBLLRVNOY/05.webp"
+      ]
+    },
+    {
       "id": "ZO3LXFHWKQMMZKZNG5YV2US6",
       "name": "Corrugated Stainless Steel Water Heater Connector Flex Hose FIP Used",
       "price": 12.99,
@@ -144233,6 +144283,53 @@
       "stock": 1,
       "part_numbers": [],
       "interchange": []
+    },
+    {
+      "id": "ZKPSLAVG3RBQSTH4V74KYPP7",
+      "name": "Galvanized Steel I-Beam Post 25 in Welded Base Plate 11 x 8-3/4 in Guard Rail",
+      "price": 35.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/394a31bc784ffc99fef454418dbbe1d8cac92f9e/original.jpeg",
+      "url": "https://square.link/u/rKXtKVIT",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "JZGI24O66LFES2RWRWBVO7YK",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [],
+        "interchange": [],
+        "vehicles": [],
+        "vehicle_labels": [],
+        "raw_compat_rows": 0,
+        "source": "ebay_listing",
+        "confidence": "medium",
+        "ebay_item_id": "920248601086",
+        "type": "I-Beam Mounting Plate",
+        "brand": "Unbranded",
+        "ebay_category": "Business & Industrial:Facility Maintenance & Safety:Safety Signs & Traffic Control:Safety Cones, Posts & Barriers",
+        "ebay_category_id": "183894",
+        "fetched": true,
+        "fetch_title": "Galvanized Steel I-Beam Post 25 in Welded Base Plate 11 x 8-3/4 in Guard Rail"
+      },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920248601086",
+      "ebay_type": "I-Beam Mounting Plate",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Business & Industrial:Facility Maintenance & Safety:Safety Signs & Traffic Control:Safety Cones, Posts & Barriers",
+      "images": [
+        "../assets/pdp-gallery/ZKPSLAVG3RBQSTH4V74KYPP7/02.webp",
+        "../assets/pdp-gallery/ZKPSLAVG3RBQSTH4V74KYPP7/03.webp",
+        "../assets/pdp-gallery/ZKPSLAVG3RBQSTH4V74KYPP7/04.webp",
+        "../assets/pdp-gallery/ZKPSLAVG3RBQSTH4V74KYPP7/05.webp",
+        "../assets/pdp-gallery/ZKPSLAVG3RBQSTH4V74KYPP7/06.webp",
+        "../assets/pdp-gallery/ZKPSLAVG3RBQSTH4V74KYPP7/07.webp"
+      ],
+      "condition_id": "3000",
+      "stock": 3,
+      "pickup_only": true,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "LYDG34LYYNLO547GBDQWOPJU",
@@ -159649,21 +159746,12 @@
       "category": "other",
       "checkout": true,
       "variation_id": "WISZVQGDKGB3YDJX4LS56KZG",
-      "ebay_item_id": "920248501682",
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "15677022"
       ],
-      "interchange": [],
       "vehicles": [
         "GM"
       ],
-      "vehicle_count_raw": 1,
-      "ebay_type": "Seat Belt Bolt",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Other Car & Truck Parts & Accessories",
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
       "fitment": {
@@ -159697,10 +159785,19 @@
         "fetched": true,
         "fetch_title": "General Motors 15677022 Seat Belt Bolt NOS GM Genuine OEM New Old Stock Hardware"
       },
+      "vehicle_count_raw": 1,
+      "ebay_item_id": "920248501682",
+      "ebay_type": "Seat Belt Bolt",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Other Car & Truck Parts & Accessories",
       "images": [
         "../assets/pdp-gallery/ASRK5QMZNRHYYJMBSDSLSG3I/02.webp",
         "../assets/pdp-gallery/ASRK5QMZNRHYYJMBSDSLSG3I/03.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": []
     },
     {
       "id": "XSAW37YECTCZQ7HUYFBQASMB",
@@ -159770,19 +159867,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "32NE5HQ5DIWCY5RP73TDIUSW",
-      "ebay_item_id": "920248518090",
-      "condition_id": "1500",
-      "stock": 8,
-      "pickup_only": true,
       "part_numbers": [
         "94250109"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Pin, Front Differential Pinion Gear Shaft Lock",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Transmission & Drivetrain:Differentials, Assemblies & Parts:Additional Differential Parts",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -159803,10 +159890,20 @@
         "fetched": true,
         "fetch_title": "General Motors 94250109 Front Differential Pinion Gear Shaft Lock Pin NOS"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920248518090",
+      "ebay_type": "Pin, Front Differential Pinion Gear Shaft Lock",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Transmission & Drivetrain:Differentials, Assemblies & Parts:Additional Differential Parts",
       "images": [
         "../assets/pdp-gallery/6HX3WGV243NF3XDIBURSE465/02.webp",
         "../assets/pdp-gallery/6HX3WGV243NF3XDIBURSE465/03.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 8,
+      "pickup_only": true,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "KEM5ETHCXNUJBBC6YYVRGTO6",
@@ -159817,19 +159914,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "ZCFXY3AGTBBQCWTICRGEK4UG",
-      "ebay_item_id": "920248520793",
-      "condition_id": "1500",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "9655646"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Front Side Door Upper Hinge Bushing",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Exterior Locks & Lock Hardware",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -159850,12 +159937,22 @@
         "fetched": true,
         "fetch_title": "General Motors 9655646 Front Side Door Upper Hinge Bushing NOS Driver Side OEM"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920248520793",
+      "ebay_type": "Front Side Door Upper Hinge Bushing",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Exterior Locks & Lock Hardware",
       "images": [
         "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/02.webp",
         "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/03.webp",
         "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/04.webp",
         "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/05.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "OLBHPBPDZQJ56VREPWWYQ6VX",
@@ -161107,21 +161204,12 @@
       "category": "other",
       "checkout": true,
       "variation_id": "4EZCX5SFQ6ST74P6L4KVXAD7",
-      "ebay_item_id": "920248511870",
-      "condition_id": "1500",
-      "stock": 8,
-      "pickup_only": true,
       "part_numbers": [
         "16602550"
       ],
-      "interchange": [],
       "vehicles": [
         "GM"
       ],
-      "vehicle_count_raw": 1,
-      "ebay_type": "Door Switch",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Interior Parts & Accessories:Switches & Controls",
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
       "fitment": {
@@ -161155,12 +161243,21 @@
         "fetched": true,
         "fetch_title": "GM 16602550 Door Lock Switch Spring Clip Genuine General Motors OEM NOS"
       },
+      "vehicle_count_raw": 1,
+      "ebay_item_id": "920248511870",
+      "ebay_type": "Door Switch",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Interior Parts & Accessories:Switches & Controls",
       "images": [
         "../assets/pdp-gallery/OTH75D7J53SV5DQAIJASOFAR/02.webp",
         "../assets/pdp-gallery/OTH75D7J53SV5DQAIJASOFAR/03.webp",
         "../assets/pdp-gallery/OTH75D7J53SV5DQAIJASOFAR/04.webp",
         "../assets/pdp-gallery/OTH75D7J53SV5DQAIJASOFAR/05.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 8,
+      "pickup_only": true,
+      "interchange": []
     },
     {
       "id": "GJ7OTIZCNPQJEBTFE4SDVTBN",
@@ -162867,21 +162964,12 @@
       "category": "other",
       "checkout": true,
       "variation_id": "JKROHEM4WJMEVI7VGMYSSZ7S",
-      "ebay_item_id": "920248515117",
-      "condition_id": "1500",
-      "stock": 4,
-      "pickup_only": true,
       "part_numbers": [
         "5233335"
       ],
-      "interchange": [],
       "vehicles": [
         "GM"
       ],
-      "vehicle_count_raw": 1,
-      "ebay_type": "Hydraulic Lifter",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Valvetrain Components:Tappets & Lifters",
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
       "fitment": {
@@ -162915,13 +163003,22 @@
         "fetched": true,
         "fetch_title": "GM 5233335 HL-78 Hydraulic Valve Lifter NOS General Motors Genuine OEM Tappet"
       },
+      "vehicle_count_raw": 1,
+      "ebay_item_id": "920248515117",
+      "ebay_type": "Hydraulic Lifter",
+      "ebay_brand": "General Motors",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Valvetrain Components:Tappets & Lifters",
       "images": [
         "../assets/pdp-gallery/CY6RKCRC2CWQLRTDAX6ZJWPC/02.webp",
         "../assets/pdp-gallery/CY6RKCRC2CWQLRTDAX6ZJWPC/03.webp",
         "../assets/pdp-gallery/CY6RKCRC2CWQLRTDAX6ZJWPC/04.webp",
         "../assets/pdp-gallery/CY6RKCRC2CWQLRTDAX6ZJWPC/05.webp",
         "../assets/pdp-gallery/CY6RKCRC2CWQLRTDAX6ZJWPC/06.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 4,
+      "pickup_only": true,
+      "interchange": []
     },
     {
       "id": "D4ADTAA2AU2OQAGUQ2CNE54H",
@@ -163746,21 +163843,10 @@
       "name": "Hisense 32D12 TV Stand Pedestal Base with Mounting Screws Replacement Used Model",
       "price": 20.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8fe0fa5166a163003dd69b2c1bac01d103eca360/original.jpeg",
-      "url": "https://square.link/u/YbPHq3vn",
+      "url": "https://square.link/u/iiJxm0AH",
       "category": "other",
       "checkout": true,
       "variation_id": "SQGKYAMC5QMWYFG74EM2ACVH",
-      "ebay_item_id": "920248595944",
-      "condition_id": "3000",
-      "stock": 1,
-      "pickup_only": true,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "TV Stand Pedestal",
-      "ebay_brand": "Hisense",
-      "ebay_category": "Consumer Electronics:TV, Video & Home Audio:TV, Video & Audio Accessories:TV & Video Accessories:TV Stands & Mounts",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -163779,12 +163865,23 @@
         "fetched": true,
         "fetch_title": "Hisense 32D12 TV Stand Pedestal Base with Mounting Screws Replacement Used Model"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920248595944",
+      "ebay_type": "TV Stand Pedestal",
+      "ebay_brand": "Hisense",
+      "ebay_category": "Consumer Electronics:TV, Video & Home Audio:TV, Video & Audio Accessories:TV & Video Accessories:TV Stands & Mounts",
       "images": [
         "../assets/pdp-gallery/DAQ6R5LGZ53FZ4HTSELGZD7J/02.webp",
         "../assets/pdp-gallery/DAQ6R5LGZ53FZ4HTSELGZD7J/03.webp",
         "../assets/pdp-gallery/DAQ6R5LGZ53FZ4HTSELGZD7J/04.webp",
         "../assets/pdp-gallery/DAQ6R5LGZ53FZ4HTSELGZD7J/05.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "6DY5OFKULGH6GZ2VOQXPD7UY",
@@ -203813,53 +203910,6 @@
       "vehicles": []
     },
     {
-      "id": "ZKPSLAVG3RBQSTH4V74KYPP7",
-      "name": "Unbranded I-Beam Mounting Plate Galvanized Large Square Project Material Beam",
-      "price": 35.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/394a31bc784ffc99fef454418dbbe1d8cac92f9e/original.jpeg",
-      "url": "https://square.link/u/QtGrWkBs",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "JZGI24O66LFES2RWRWBVO7YK",
-      "ebay_item_id": "920248601086",
-      "condition_id": "3000",
-      "stock": 3,
-      "pickup_only": true,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "I-Beam Mounting Plate",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Business & Industrial:Fasteners & Hardware:Brackets & Joining Plates",
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "medium",
-      "fitment": {
-        "part_numbers": [],
-        "interchange": [],
-        "vehicles": [],
-        "vehicle_labels": [],
-        "raw_compat_rows": 0,
-        "source": "ebay_listing",
-        "confidence": "medium",
-        "ebay_item_id": "920248601086",
-        "type": "I-Beam Mounting Plate",
-        "brand": "Unbranded",
-        "ebay_category": "Business & Industrial:Fasteners & Hardware:Brackets & Joining Plates",
-        "ebay_category_id": "109490",
-        "fetched": true,
-        "fetch_title": "Unbranded I-Beam Mounting Plate Galvanized Large Square Project Material Beam"
-      },
-      "images": [
-        "../assets/pdp-gallery/ZKPSLAVG3RBQSTH4V74KYPP7/02.webp",
-        "../assets/pdp-gallery/ZKPSLAVG3RBQSTH4V74KYPP7/03.webp",
-        "../assets/pdp-gallery/ZKPSLAVG3RBQSTH4V74KYPP7/04.webp",
-        "../assets/pdp-gallery/ZKPSLAVG3RBQSTH4V74KYPP7/05.webp",
-        "../assets/pdp-gallery/ZKPSLAVG3RBQSTH4V74KYPP7/06.webp",
-        "../assets/pdp-gallery/ZKPSLAVG3RBQSTH4V74KYPP7/07.webp"
-      ]
-    },
-    {
       "id": "MC7XTIXE26KANICPHYDA763W",
       "name": "Unbranded Parallel Serial Printer Cable 25-pin D-Sub DB25 Connector 6-10 ft",
       "price": 12.99,
@@ -207888,5 +207938,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-12T23:03:03Z"
+  "fitment_built": "2026-12-13T00:02:50Z"
 }
