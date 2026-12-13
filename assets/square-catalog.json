@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-13T01:02:38Z",
+  "updated": "2026-12-13T02:02:30Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1271,
+  "count": 1272,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -7190,6 +7190,11 @@
         "H1414",
         "FHH1414-2"
       ],
+      "interchange": [
+        "Raybestos H1414",
+        "BrakeBest H1414-2",
+        "FVP FHH1414-2"
+      ],
       "vehicles": [
         "1970\u20131974 Dodge Challenger",
         "1970\u20131978 Dodge Charger",
@@ -7399,12 +7404,7 @@
         "../assets/pdp-gallery/UPHKK42GJ43FH2VEH3HRBZDU/04.webp"
       ],
       "condition_id": "1500",
-      "stock": 1,
-      "interchange": [
-        "Raybestos H1414",
-        "BrakeBest H1414-2",
-        "FVP FHH1414-2"
-      ]
+      "stock": 1
     },
     {
       "id": "X5XKB3GVXSFSHCBS6UPXLPOG",
@@ -30016,7 +30016,7 @@
     },
     {
       "id": "KDA7INW5WTYHGIE3TIYZF6JA",
-      "name": "NJA D31A Organic Brake Pads NOS Porsche 914 912 Alfa Romeo Spider Alfetta 65-91",
+      "name": "NJA D31A Organic Brake Pads NOS 1967-1979 Porsche 911 912 914 Opel Kadett",
       "price": 34.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c1a3994e9bd486a2bc65e2e9a506d66f7d2896cd/original.jpeg",
       "url": "https://square.link/u/5oIHUxLl",
@@ -30030,10 +30030,12 @@
         "FDB2"
       ],
       "vehicles": [
-        "1975\u20131977 Alfa Romeo Alfetta",
-        "1969\u20131977 Alfa Romeo Spider",
-        "1965\u20131969 Porsche 912",
-        "1970\u20131976 Porsche 914"
+        "1964\u20131968 Alfa Romeo Giulia",
+        "1973\u20131974 Audi 100 Series",
+        "1968\u20131971 Opel Kadett",
+        "1967\u20131979 Porsche 911",
+        "1967\u20131969 Porsche 912",
+        "1970\u20131975 Porsche 914"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -30044,30 +30046,52 @@
           "D031",
           "FDB2"
         ],
-        "interchange": [],
+        "interchange": [
+          "Ferodo FDB2"
+        ],
         "vehicles": [
           {
-            "year_from": 1975,
-            "year_to": 1977,
+            "year_from": 1964,
+            "year_to": 1968,
             "make": "Alfa Romeo",
-            "model": "Alfetta",
+            "model": "Giulia",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
             "trim_count": null
           },
           {
-            "year_from": 1969,
-            "year_to": 1977,
-            "make": "Alfa Romeo",
-            "model": "Spider",
+            "year_from": 1973,
+            "year_to": 1974,
+            "make": "Audi",
+            "model": "100 Series",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
             "trim_count": null
           },
           {
-            "year_from": 1965,
+            "year_from": 1968,
+            "year_to": 1971,
+            "make": "Opel",
+            "model": "Kadett",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
+            "year_to": 1979,
+            "make": "Porsche",
+            "model": "911",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1967,
             "year_to": 1969,
             "make": "Porsche",
             "model": "912",
@@ -30078,7 +30102,7 @@
           },
           {
             "year_from": 1970,
-            "year_to": 1976,
+            "year_to": 1975,
             "make": "Porsche",
             "model": "914",
             "notes": "",
@@ -30088,23 +30112,25 @@
           }
         ],
         "vehicle_labels": [
-          "1975\u20131977 Alfa Romeo Alfetta",
-          "1969\u20131977 Alfa Romeo Spider",
-          "1965\u20131969 Porsche 912",
-          "1970\u20131976 Porsche 914"
+          "1964\u20131968 Alfa Romeo Giulia",
+          "1973\u20131974 Audi 100 Series",
+          "1968\u20131971 Opel Kadett",
+          "1967\u20131979 Porsche 911",
+          "1967\u20131969 Porsche 912",
+          "1970\u20131975 Porsche 914"
         ],
-        "raw_compat_rows": 50,
+        "raw_compat_rows": 188,
         "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398310188179",
         "type": "Disc Brake Pads",
         "brand": "NJA",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pads",
-        "ebay_category_id": "",
+        "ebay_category_id": "57357",
         "fetched": true,
-        "fetch_title": "NJA D31A Organic Brake Pads NOS Porsche 914 912 Alfa Romeo Spider Alfetta 65-91"
+        "fetch_title": "NJA D31A Organic Brake Pads NOS 1967-1979 Porsche 911 912 914 Opel Kadett"
       },
-      "vehicle_count_raw": 50,
+      "vehicle_count_raw": 188,
       "ebay_item_id": "398310188179",
       "ebay_type": "Disc Brake Pads",
       "ebay_brand": "NJA",
@@ -30117,7 +30143,9 @@
       ],
       "condition_id": "1500",
       "stock": 1,
-      "interchange": []
+      "interchange": [
+        "Ferodo FDB2"
+      ]
     },
     {
       "id": "MV4FACZJQKOQZGNFCYJA6MDF",
@@ -31113,6 +31141,12 @@
         "2093",
         "140385"
       ],
+      "interchange": [
+        "Wagner BD125386",
+        "AIMCO 8898",
+        "Raybestos 2093",
+        "Bendix 140385"
+      ],
       "vehicles": [
         "1987\u20131996 Chevrolet Beretta",
         "1984\u20132002 Chevrolet Cavalier",
@@ -31240,13 +31274,7 @@
         "../assets/pdp-gallery/VYBQUPEFPHBAKZSDPG6YPBC4/04.webp"
       ],
       "condition_id": "1500",
-      "stock": 1,
-      "interchange": [
-        "Wagner BD125386",
-        "AIMCO 8898",
-        "Raybestos 2093",
-        "Bendix 140385"
-      ]
+      "stock": 1
     },
     {
       "id": "E5W6LM2IYFLBQ26MLWESLEQK",
@@ -36931,7 +36959,7 @@
     },
     {
       "id": "CBTIILXWV6EWPFJHFUOMAZHC",
-      "name": "Bosch 3422 Premium Oil Filter NOS 3.5 4.0 4.6 Ford Edge Flex Escape 2001-2010",
+      "name": "Bosch 3422 Premium Oil Filter NOS 2007-2009 Ford Edge Flex 3.5L V6 Spin On USA",
       "price": 13.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0e67d878c39600c1cb71629b1dc8e9e8a38c312f/original.jpeg",
       "url": "https://square.link/u/JhIN4vJD",
@@ -36942,11 +36970,10 @@
         "3422"
       ],
       "vehicles": [
-        "2007\u20132010 Ford Edge",
-        "2001\u20132010 Ford Escape",
-        "2009\u20132010 Ford Flex"
+        "2007\u20132009 Ford Edge",
+        "2009 Ford Flex"
       ],
-      "fitment_source": "ebay_listing+title",
+      "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -36956,7 +36983,7 @@
         "vehicles": [
           {
             "year_from": 2007,
-            "year_to": 2010,
+            "year_to": 2009,
             "make": "Ford",
             "model": "Edge",
             "notes": "",
@@ -36965,18 +36992,8 @@
             "trim_count": null
           },
           {
-            "year_from": 2001,
-            "year_to": 2010,
-            "make": "Ford",
-            "model": "Escape",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
             "year_from": 2009,
-            "year_to": 2010,
+            "year_to": 2009,
             "make": "Ford",
             "model": "Flex",
             "notes": "",
@@ -36986,20 +37003,19 @@
           }
         ],
         "vehicle_labels": [
-          "2007\u20132010 Ford Edge",
-          "2001\u20132010 Ford Escape",
-          "2009\u20132010 Ford Flex"
+          "2007\u20132009 Ford Edge",
+          "2009 Ford Flex"
         ],
         "raw_compat_rows": 22,
-        "source": "ebay_listing+title",
+        "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398411824191",
         "type": "Oil Filter",
         "brand": "Bosch",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Oil Filters",
-        "ebay_category_id": "",
+        "ebay_category_id": "33661",
         "fetched": true,
-        "fetch_title": "Bosch 3422 Premium Oil Filter NOS 3.5 4.0 4.6 Ford Edge Flex Escape 2001-2010"
+        "fetch_title": "Bosch 3422 Premium Oil Filter NOS 2007-2009 Ford Edge Flex 3.5L V6 Spin On USA"
       },
       "vehicle_count_raw": 22,
       "ebay_item_id": "398411824191",
@@ -39292,7 +39308,7 @@
     },
     {
       "id": "67HCXJ5DAGZTVU4JHC4LV543",
-      "name": "Parts Master 62472 WIX 42472 Air Filter NOS Beetle Jetta Golf GTI TT 98-10",
+      "name": "Parts Master 62472 WIX 42472 Air Filter NOS 98-11 VW Beetle Jetta Golf Audi TT",
       "price": 24.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e53a8767a92e51c5c407f7163eb46dd9bbe74683/original.jpeg",
       "url": "https://square.link/u/Ek83ZODe",
@@ -39306,7 +39322,7 @@
         "1J0129620A"
       ],
       "vehicles": [
-        "2007 Audi TT",
+        "1999\u20132011 Audi TT",
         "1998\u20132010 Volkswagen Beetle",
         "1998\u20132006 Volkswagen Golf",
         "2007\u20132010 Volkswagen Golf City",
@@ -39323,11 +39339,13 @@
           "1J0129620",
           "1J0129620A"
         ],
-        "interchange": [],
+        "interchange": [
+          "WIX 42472"
+        ],
         "vehicles": [
           {
-            "year_from": 2007,
-            "year_to": 2007,
+            "year_from": 1999,
+            "year_to": 2011,
             "make": "Audi",
             "model": "TT",
             "notes": "",
@@ -39397,7 +39415,7 @@
           }
         ],
         "vehicle_labels": [
-          "2007 Audi TT",
+          "1999\u20132011 Audi TT",
           "1998\u20132010 Volkswagen Beetle",
           "1998\u20132006 Volkswagen Golf",
           "2007\u20132010 Volkswagen Golf City",
@@ -39405,18 +39423,18 @@
           "2007\u20132009 Volkswagen Jetta City",
           "2004 Volkswagen R32"
         ],
-        "raw_compat_rows": 331,
+        "raw_compat_rows": 352,
         "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398392080159",
         "type": "Air Filter",
         "brand": "Parts Master",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Air Filters",
-        "ebay_category_id": "",
+        "ebay_category_id": "33659",
         "fetched": true,
-        "fetch_title": "Parts Master 62472 WIX 42472 Air Filter NOS Beetle Jetta Golf GTI TT 98-10"
+        "fetch_title": "Parts Master 62472 WIX 42472 Air Filter NOS 98-11 VW Beetle Jetta Golf Audi TT"
       },
-      "vehicle_count_raw": 331,
+      "vehicle_count_raw": 352,
       "ebay_item_id": "398392080159",
       "ebay_type": "Air Filter",
       "ebay_brand": "Parts Master",
@@ -39429,7 +39447,9 @@
       ],
       "condition_id": "1500",
       "stock": 1,
-      "interchange": []
+      "interchange": [
+        "WIX 42472"
+      ]
     },
     {
       "id": "TMVAM6WSQIMVZSAZLGAPPJSD",
@@ -46241,7 +46261,7 @@
     },
     {
       "id": "4UBS2MBQVTD2HEXBDH6SCKBJ",
-      "name": "WIX 33054 In-Line Fuel Filter NOS 74-89 Chrysler Dodge Plymouth Cordoba Aspen",
+      "name": "WIX 33054 In-Line Fuel Filter NOS 1979-1989 Dodge Diplomat Plymouth Gran Fury",
       "price": 12.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f1b8bcf2607a1c700d7d73bfa6bd9ead7074ac9e/original.jpeg",
       "url": "https://square.link/u/XtrppPVO",
@@ -46249,21 +46269,20 @@
       "checkout": true,
       "variation_id": "26DIPV4DWKWZRPI4KX5WD6B5",
       "part_numbers": [
-        "WIX-33054",
-        "3I1183",
-        "CHF513"
+        "33054"
       ],
       "interchange": [
-        "NAPA 3054",
         "G474",
         "25055048"
       ],
       "vehicles": [
+        "1979\u20131989 Dodge Diplomat",
+        "1980\u20131989 Plymouth Gran Fury",
         "1975\u20131983 Chrysler Cordoba",
         "1983\u20131989 Chrysler Fifth Avenue",
         "1983 Chrysler Imperial",
         "1979\u20131981 Chrysler LeBaron",
-        "1974\u20131982 Chrysler New Yorker",
+        "1975\u20131982 Chrysler New Yorker",
         "1975\u20131981 Chrysler Newport",
         "1975\u20131981 Chrysler Town & Country",
         "1979\u20131980 Dodge Aspen",
@@ -46272,16 +46291,22 @@
         "1981 Dodge D250",
         "1987 Dodge Dakota",
         "1982\u20131989 Dodge Dart",
-        "1979\u20131989 Dodge Diplomat",
         "1979 Dodge Magnum",
         "1980\u20131983 Dodge Mirada",
         "1984\u20131987 Dodge Omni",
         "1978\u20131988 Dodge Ramcharger",
         "1975 Dodge Royal Monaco",
+        "1979\u20131981 Dodge St. Regis",
         "1981 Dodge W150",
-        "1981\u20131988 Plymouth Caravelle",
+        "1978\u20131988 Plymouth Caravelle",
         "1978 Plymouth Fury",
-        "1980\u20131989 Plymouth Gran Fury",
+        "1986\u20131987 Plymouth Horizon",
+        "1978\u20131980 Plymouth PB100",
+        "1981\u20131983 Plymouth PB150",
+        "1978\u20131980 Plymouth PB200",
+        "1981\u20131983 Plymouth PB250",
+        "1980 Plymouth PB300",
+        "1981\u20131983 Plymouth PB350",
         "1986\u20131987 Plymouth Turismo",
         "1979\u20131980 Plymouth Volare"
       ],
@@ -46289,12 +46314,9 @@
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
-          "WIX-33054",
-          "3I1183",
-          "CHF513"
+          "33054"
         ],
         "interchange": [
-          "NAPA 3054",
           "G474",
           "25055048"
         ],
@@ -46340,7 +46362,7 @@
             "trim_count": null
           },
           {
-            "year_from": 1974,
+            "year_from": 1975,
             "year_to": 1982,
             "make": "Chrysler",
             "model": "New Yorker",
@@ -46490,6 +46512,16 @@
             "trim_count": null
           },
           {
+            "year_from": 1979,
+            "year_to": 1981,
+            "make": "Dodge",
+            "model": "St. Regis",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
             "year_from": 1981,
             "year_to": 1981,
             "make": "Dodge",
@@ -46500,7 +46532,7 @@
             "trim_count": null
           },
           {
-            "year_from": 1981,
+            "year_from": 1978,
             "year_to": 1988,
             "make": "Plymouth",
             "model": "Caravelle",
@@ -46533,6 +46565,76 @@
             "year_from": 1986,
             "year_to": 1987,
             "make": "Plymouth",
+            "model": "Horizon",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1978,
+            "year_to": 1980,
+            "make": "Plymouth",
+            "model": "PB100",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1983,
+            "make": "Plymouth",
+            "model": "PB150",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1978,
+            "year_to": 1980,
+            "make": "Plymouth",
+            "model": "PB200",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1983,
+            "make": "Plymouth",
+            "model": "PB250",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1980,
+            "year_to": 1980,
+            "make": "Plymouth",
+            "model": "PB300",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1981,
+            "year_to": 1983,
+            "make": "Plymouth",
+            "model": "PB350",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1987,
+            "make": "Plymouth",
             "model": "Turismo",
             "notes": "",
             "source": "ebay_compat",
@@ -46551,11 +46653,13 @@
           }
         ],
         "vehicle_labels": [
+          "1979\u20131989 Dodge Diplomat",
+          "1980\u20131989 Plymouth Gran Fury",
           "1975\u20131983 Chrysler Cordoba",
           "1983\u20131989 Chrysler Fifth Avenue",
           "1983 Chrysler Imperial",
           "1979\u20131981 Chrysler LeBaron",
-          "1974\u20131982 Chrysler New Yorker",
+          "1975\u20131982 Chrysler New Yorker",
           "1975\u20131981 Chrysler Newport",
           "1975\u20131981 Chrysler Town & Country",
           "1979\u20131980 Dodge Aspen",
@@ -46564,16 +46668,22 @@
           "1981 Dodge D250",
           "1987 Dodge Dakota",
           "1982\u20131989 Dodge Dart",
-          "1979\u20131989 Dodge Diplomat",
           "1979 Dodge Magnum",
           "1980\u20131983 Dodge Mirada",
           "1984\u20131987 Dodge Omni",
           "1978\u20131988 Dodge Ramcharger",
           "1975 Dodge Royal Monaco",
+          "1979\u20131981 Dodge St. Regis",
           "1981 Dodge W150",
-          "1981\u20131988 Plymouth Caravelle",
+          "1978\u20131988 Plymouth Caravelle",
           "1978 Plymouth Fury",
-          "1980\u20131989 Plymouth Gran Fury",
+          "1986\u20131987 Plymouth Horizon",
+          "1978\u20131980 Plymouth PB100",
+          "1981\u20131983 Plymouth PB150",
+          "1978\u20131980 Plymouth PB200",
+          "1981\u20131983 Plymouth PB250",
+          "1980 Plymouth PB300",
+          "1981\u20131983 Plymouth PB350",
           "1986\u20131987 Plymouth Turismo",
           "1979\u20131980 Plymouth Volare"
         ],
@@ -46584,9 +46694,9 @@
         "type": "Fuel Filter",
         "brand": "WIX",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Fuel Filters",
-        "ebay_category_id": "",
+        "ebay_category_id": "33660",
         "fetched": true,
-        "fetch_title": "WIX 33054 In-Line Fuel Filter NOS 74-89 Chrysler Dodge Plymouth Cordoba Aspen"
+        "fetch_title": "WIX 33054 In-Line Fuel Filter NOS 1979-1989 Dodge Diplomat Plymouth Gran Fury"
       },
       "vehicle_count_raw": 552,
       "ebay_item_id": "398318182381",
@@ -47299,7 +47409,7 @@
     },
     {
       "id": "W2X6KTM65AVJCG5H63ESWO2K",
-      "name": "WIX 33323 Fuel Filter NOS Chrysler Daytona Dodge Shadow Plymouth Acclaim 87-94",
+      "name": "WIX 33323 Fuel Filter NOS 88-90 Dodge Daytona Shadow Dynasty Plymouth Acclaim",
       "price": 12.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/05f28583f297e429b88d8d94efbda4c32c5702e5/original.jpeg",
       "url": "https://square.link/u/p1JPSbdv",
@@ -47309,22 +47419,24 @@
       "part_numbers": [
         "33323"
       ],
-      "interchange": [
-        "NAPA 3323"
-      ],
+      "interchange": [],
       "vehicles": [
-        "1987\u20131993 Chrysler Daytona",
-        "1987\u20131994 Dodge Shadow",
-        "1989\u20131994 Plymouth Acclaim",
-        "1988\u20131993 Chrysler Dynasty",
-        "1987\u20131994 Chrysler LeBaron",
-        "1987\u20131994 Chrysler New Yorker",
-        "1987\u20131988 Dodge 600",
-        "1987\u20131989 Dodge Aries",
-        "1987\u20131989 Dodge Lancer",
-        "1987\u20131989 Plymouth Caravelle",
-        "1987\u20131989 Plymouth Reliant",
-        "1987\u20131994 Plymouth Sundance"
+        "1988\u20131990 Dodge Daytona",
+        "1988\u20131990 Dodge Dynasty",
+        "1988\u20131990 Dodge Shadow",
+        "1989\u20131990 Plymouth Acclaim",
+        "1990 Chrysler Imperial",
+        "1987\u20131990 Chrysler LeBaron",
+        "1988\u20131990 Chrysler New Yorker",
+        "1988 Dodge 600",
+        "1988\u20131989 Dodge Aries",
+        "1988\u20131989 Dodge Lancer",
+        "1990 Dodge Omni",
+        "1989\u20131990 Dodge Spirit",
+        "1988 Plymouth Caravelle",
+        "1990 Plymouth Horizon",
+        "1988\u20131989 Plymouth Reliant",
+        "1988\u20131990 Plymouth Sundance"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -47332,25 +47444,13 @@
         "part_numbers": [
           "33323"
         ],
-        "interchange": [
-          "NAPA 3323"
-        ],
+        "interchange": [],
         "vehicles": [
           {
-            "year_from": 1987,
-            "year_to": 1993,
+            "year_from": 1990,
+            "year_to": 1990,
             "make": "Chrysler",
-            "model": "Daytona",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1988,
-            "year_to": 1993,
-            "make": "Chrysler",
-            "model": "Dynasty",
+            "model": "Imperial",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
@@ -47358,7 +47458,7 @@
           },
           {
             "year_from": 1987,
-            "year_to": 1994,
+            "year_to": 1990,
             "make": "Chrysler",
             "model": "LeBaron",
             "notes": "",
@@ -47367,8 +47467,8 @@
             "trim_count": null
           },
           {
-            "year_from": 1987,
-            "year_to": 1994,
+            "year_from": 1988,
+            "year_to": 1990,
             "make": "Chrysler",
             "model": "New Yorker",
             "notes": "",
@@ -47377,7 +47477,7 @@
             "trim_count": null
           },
           {
-            "year_from": 1987,
+            "year_from": 1988,
             "year_to": 1988,
             "make": "Dodge",
             "model": "600",
@@ -47387,7 +47487,7 @@
             "trim_count": null
           },
           {
-            "year_from": 1987,
+            "year_from": 1988,
             "year_to": 1989,
             "make": "Dodge",
             "model": "Aries",
@@ -47397,7 +47497,27 @@
             "trim_count": null
           },
           {
-            "year_from": 1987,
+            "year_from": 1988,
+            "year_to": 1990,
+            "make": "Dodge",
+            "model": "Daytona",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1988,
+            "year_to": 1990,
+            "make": "Dodge",
+            "model": "Dynasty",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1988,
             "year_to": 1989,
             "make": "Dodge",
             "model": "Lancer",
@@ -47407,8 +47527,18 @@
             "trim_count": null
           },
           {
-            "year_from": 1987,
-            "year_to": 1994,
+            "year_from": 1990,
+            "year_to": 1990,
+            "make": "Dodge",
+            "model": "Omni",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1988,
+            "year_to": 1990,
             "make": "Dodge",
             "model": "Shadow",
             "notes": "",
@@ -47418,7 +47548,17 @@
           },
           {
             "year_from": 1989,
-            "year_to": 1994,
+            "year_to": 1990,
+            "make": "Dodge",
+            "model": "Spirit",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1989,
+            "year_to": 1990,
             "make": "Plymouth",
             "model": "Acclaim",
             "notes": "",
@@ -47427,8 +47567,8 @@
             "trim_count": null
           },
           {
-            "year_from": 1987,
-            "year_to": 1989,
+            "year_from": 1988,
+            "year_to": 1988,
             "make": "Plymouth",
             "model": "Caravelle",
             "notes": "",
@@ -47437,7 +47577,17 @@
             "trim_count": null
           },
           {
-            "year_from": 1987,
+            "year_from": 1990,
+            "year_to": 1990,
+            "make": "Plymouth",
+            "model": "Horizon",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1988,
             "year_to": 1989,
             "make": "Plymouth",
             "model": "Reliant",
@@ -47447,8 +47597,8 @@
             "trim_count": null
           },
           {
-            "year_from": 1987,
-            "year_to": 1994,
+            "year_from": 1988,
+            "year_to": 1990,
             "make": "Plymouth",
             "model": "Sundance",
             "notes": "",
@@ -47458,31 +47608,35 @@
           }
         ],
         "vehicle_labels": [
-          "1987\u20131993 Chrysler Daytona",
-          "1987\u20131994 Dodge Shadow",
-          "1989\u20131994 Plymouth Acclaim",
-          "1988\u20131993 Chrysler Dynasty",
-          "1987\u20131994 Chrysler LeBaron",
-          "1987\u20131994 Chrysler New Yorker",
-          "1987\u20131988 Dodge 600",
-          "1987\u20131989 Dodge Aries",
-          "1987\u20131989 Dodge Lancer",
-          "1987\u20131989 Plymouth Caravelle",
-          "1987\u20131989 Plymouth Reliant",
-          "1987\u20131994 Plymouth Sundance"
+          "1988\u20131990 Dodge Daytona",
+          "1988\u20131990 Dodge Dynasty",
+          "1988\u20131990 Dodge Shadow",
+          "1989\u20131990 Plymouth Acclaim",
+          "1990 Chrysler Imperial",
+          "1987\u20131990 Chrysler LeBaron",
+          "1988\u20131990 Chrysler New Yorker",
+          "1988 Dodge 600",
+          "1988\u20131989 Dodge Aries",
+          "1988\u20131989 Dodge Lancer",
+          "1990 Dodge Omni",
+          "1989\u20131990 Dodge Spirit",
+          "1988 Plymouth Caravelle",
+          "1990 Plymouth Horizon",
+          "1988\u20131989 Plymouth Reliant",
+          "1988\u20131990 Plymouth Sundance"
         ],
-        "raw_compat_rows": 24,
+        "raw_compat_rows": 272,
         "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398268361954",
         "type": "Fuel Filter",
         "brand": "WIX",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Fuel Filters",
-        "ebay_category_id": "",
+        "ebay_category_id": "33660",
         "fetched": true,
-        "fetch_title": "WIX 33323 Fuel Filter NOS Chrysler Daytona Dodge Shadow Plymouth Acclaim 87-94"
+        "fetch_title": "WIX 33323 Fuel Filter NOS 88-90 Dodge Daytona Shadow Dynasty Plymouth Acclaim"
       },
-      "vehicle_count_raw": 24,
+      "vehicle_count_raw": 272,
       "ebay_item_id": "398268361954",
       "ebay_type": "Fuel Filter",
       "ebay_brand": "WIX",
@@ -73300,7 +73454,7 @@
     },
     {
       "id": "P3S42QL26HEJARCXKE3OLO6Z",
-      "name": "IAD D433HP Distributor Rotor NOS GM HEI 1974-1995 Chevy GMC Pontiac Cadillac",
+      "name": "IAD D433HP Distributor Rotor NOS HEI Style Replaces DR318X D157P DR51CS 1280M",
       "price": 24.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dd7d6631c811d9b1a5ce5157bc7e5ea1102d8bf5/original.jpeg",
       "url": "https://square.link/u/0MOCdRTl",
@@ -73314,17 +73468,14 @@
         "Standard DR318X",
         "BWD D157P",
         "Niehoff DR51CS",
-        "KEM 1280M"
+        "KEM 1280M",
+        "DR318X",
+        "D157P",
+        "DR51CS"
       ],
-      "vehicles": [
-        "1974\u20131995 Cadillac",
-        "1974\u20131995 Chevrolet",
-        "1974\u20131995 GM",
-        "1974\u20131995 GMC",
-        "1974\u20131995 Pontiac"
-      ],
-      "fitment_source": "ebay_listing+title",
-      "fitment_confidence": "medium",
+      "vehicles": [],
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
           "D433HP"
@@ -73333,77 +73484,23 @@
           "Standard DR318X",
           "BWD D157P",
           "Niehoff DR51CS",
-          "KEM 1280M"
+          "KEM 1280M",
+          "DR318X",
+          "D157P",
+          "DR51CS"
         ],
-        "vehicles": [
-          {
-            "year_from": 1974,
-            "year_to": 1995,
-            "make": "Cadillac",
-            "model": "",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 1974,
-            "year_to": 1995,
-            "make": "Chevrolet",
-            "model": "",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 1974,
-            "year_to": 1995,
-            "make": "GM",
-            "model": "",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 1974,
-            "year_to": 1995,
-            "make": "GMC",
-            "model": "",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 1974,
-            "year_to": 1995,
-            "make": "Pontiac",
-            "model": "",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1974\u20131995 Cadillac",
-          "1974\u20131995 Chevrolet",
-          "1974\u20131995 GM",
-          "1974\u20131995 GMC",
-          "1974\u20131995 Pontiac"
-        ],
+        "vehicles": [],
+        "vehicle_labels": [],
         "raw_compat_rows": 8,
-        "source": "ebay_listing+title",
-        "confidence": "medium",
+        "source": "ebay_listing",
+        "confidence": "high",
         "ebay_item_id": "398310435889",
         "type": "Distributor Rotor",
         "brand": "IAD",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Distributor Rotors",
-        "ebay_category_id": "",
+        "ebay_category_id": "262181",
         "fetched": true,
-        "fetch_title": "IAD D433HP Distributor Rotor NOS GM HEI 1974-1995 Chevy GMC Pontiac Cadillac"
+        "fetch_title": "IAD D433HP Distributor Rotor NOS HEI Style Replaces DR318X D157P DR51CS 1280M"
       },
       "vehicle_count_raw": 8,
       "ebay_item_id": "398310435889",
@@ -80375,7 +80472,7 @@
     },
     {
       "id": "Y2ULLYQB45OWGOE55DJBMEH3",
-      "name": "LaSalle 780077 Engine Spark Plug Wire Set NOS Nova 1969-1970 Direct Replacement",
+      "name": "LaSalle 780077 Spark Plug Wire Set NOS 7mm 4 Cyl Original Equipment Replacement",
       "price": 50.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/90400d485746ecfcb41c70d2e35cc1fc8030eaa2/original.jpeg",
       "url": "https://square.link/u/8FOTH56F",
@@ -80385,65 +80482,26 @@
       "part_numbers": [
         "780077"
       ],
-      "vehicles": [
-        "1969\u20131970 Chevrolet Nova",
-        "1971\u20131974 Chevrolet Vega",
-        "1961\u20131963 Pontiac Tempest"
-      ],
+      "vehicles": [],
       "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
+      "fitment_confidence": "medium",
       "fitment": {
         "part_numbers": [
           "780077"
         ],
         "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 1969,
-            "year_to": 1970,
-            "make": "Chevrolet",
-            "model": "Nova",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1971,
-            "year_to": 1974,
-            "make": "Chevrolet",
-            "model": "Vega",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1961,
-            "year_to": 1963,
-            "make": "Pontiac",
-            "model": "Tempest",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1969\u20131970 Chevrolet Nova",
-          "1971\u20131974 Chevrolet Vega",
-          "1961\u20131963 Pontiac Tempest"
-        ],
+        "vehicles": [],
+        "vehicle_labels": [],
         "raw_compat_rows": 120,
         "source": "ebay_listing",
-        "confidence": "high",
+        "confidence": "medium",
         "ebay_item_id": "398357215196",
         "type": "Spark Plug Wire Set",
         "brand": "LaSalle",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Ignition Wires & Coil Boots",
-        "ebay_category_id": "",
+        "ebay_category_id": "33692",
         "fetched": true,
-        "fetch_title": "LaSalle 780077 Engine Spark Plug Wire Set NOS Nova 1969-1970 Direct Replacement"
+        "fetch_title": "LaSalle 780077 Spark Plug Wire Set NOS 7mm 4 Cyl Original Equipment Replacement"
       },
       "vehicle_count_raw": 120,
       "ebay_item_id": "398357215196",
@@ -81053,7 +81111,7 @@
     },
     {
       "id": "HU3VQMWTF6NOZZUNZT4K34LX",
-      "name": "LaSalle 780412 Spark Plug Wire Set 7mm NOS 4-Cyl VW Beetle Karmann Ghia 50-88",
+      "name": "LaSalle 780412 Spark Plug Wire Set 7mm NOS 4-Cyl 1950-1979 VW Beetle Karmann",
       "price": 31.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/45da22b9be2892f0ebc0afe42070fa74e894c027/original.jpeg",
       "url": "https://square.link/u/5s2mZmjt",
@@ -81067,9 +81125,10 @@
         "NAPA Belden BEL700176"
       ],
       "vehicles": [
+        "1950\u20131979 Volkswagen Beetle",
         "1955\u20131974 Volkswagen Karmann Ghia",
         "1971\u20131980 Volkswagen Super Beetle",
-        "1950\u20131972 Volkswagen Transporter"
+        "1950\u20131959 Volkswagen Transporter"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -81081,6 +81140,16 @@
           "NAPA Belden BEL700176"
         ],
         "vehicles": [
+          {
+            "year_from": 1950,
+            "year_to": 1979,
+            "make": "Volkswagen",
+            "model": "Beetle",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
           {
             "year_from": 1955,
             "year_to": 1974,
@@ -81103,7 +81172,7 @@
           },
           {
             "year_from": 1950,
-            "year_to": 1972,
+            "year_to": 1959,
             "make": "Volkswagen",
             "model": "Transporter",
             "notes": "",
@@ -81113,22 +81182,23 @@
           }
         ],
         "vehicle_labels": [
+          "1950\u20131979 Volkswagen Beetle",
           "1955\u20131974 Volkswagen Karmann Ghia",
           "1971\u20131980 Volkswagen Super Beetle",
-          "1950\u20131972 Volkswagen Transporter"
+          "1950\u20131959 Volkswagen Transporter"
         ],
-        "raw_compat_rows": 178,
+        "raw_compat_rows": 194,
         "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398305726150",
         "type": "Spark Plug Wire Set",
         "brand": "LaSalle",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Ignition Systems & Components:Ignition Wires & Coil Boots",
-        "ebay_category_id": "",
+        "ebay_category_id": "33692",
         "fetched": true,
-        "fetch_title": "LaSalle 780412 Spark Plug Wire Set 7mm NOS 4-Cyl VW Beetle Karmann Ghia 50-88"
+        "fetch_title": "LaSalle 780412 Spark Plug Wire Set 7mm NOS 4-Cyl 1950-1979 VW Beetle Karmann"
       },
-      "vehicle_count_raw": 178,
+      "vehicle_count_raw": 194,
       "ebay_item_id": "398305726150",
       "ebay_type": "Spark Plug Wire Set",
       "ebay_brand": "LaSalle",
@@ -103101,7 +103171,7 @@
     },
     {
       "id": "X2ZXO6DC76YGNBQ363L6I23S",
-      "name": "Gates T115 Neoprene Timing Belt NOS Engine 1985-1994 Subaru XT Loyale 1800",
+      "name": "Gates T115 Neoprene Timing Belt NOS Engine 1985-1994 Subaru XT Loyale 1.8L H4",
       "price": 24.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f32281fd3f7e761ec284962cd1b7e626518fb2f5/original.jpeg",
       "url": "https://square.link/u/zX8KAOaL",
@@ -103157,7 +103227,7 @@
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Timing Components & Kits:Timing Belts",
         "ebay_category_id": "262134",
         "fetched": true,
-        "fetch_title": "Gates T115 Neoprene Timing Belt NOS Engine 1985-1994 Subaru XT Loyale 1800"
+        "fetch_title": "Gates T115 Neoprene Timing Belt NOS Engine 1985-1994 Subaru XT Loyale 1.8L H4"
       },
       "vehicle_count_raw": 25,
       "ebay_item_id": "920080374548",
@@ -142725,7 +142795,7 @@
     },
     {
       "id": "BL7UZFKJJ2PYWEDB7VLCPW7X",
-      "name": "Fel-Pro TOS 18663 Trans Pan Gasket NOS GM 700-R4 5.0 5.7 V8 Truck Yukon 82-94",
+      "name": "Fel-Pro TOS 18663 Trans Pan Gasket NOS 700-R4 87-94 Chevrolet Suburban GMC Yukon",
       "price": 18.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8208054081f29603137f8a904364bb04d752990c/original.jpeg",
       "url": "https://square.link/u/sJU8jZsT",
@@ -142784,9 +142854,9 @@
         "type": "Transmission Pan Gasket",
         "brand": "Fel-Pro",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Transmission & Drivetrain:Transmission Gaskets & Seals",
-        "ebay_category_id": "",
+        "ebay_category_id": "262260",
         "fetched": true,
-        "fetch_title": "Fel-Pro TOS 18663 Trans Pan Gasket NOS GM 700-R4 5.0 5.7 V8 Truck Yukon 82-94"
+        "fetch_title": "Fel-Pro TOS 18663 Trans Pan Gasket NOS 700-R4 87-94 Chevrolet Suburban GMC Yukon"
       },
       "vehicle_count_raw": 17,
       "ebay_item_id": "398407722235",
@@ -144856,7 +144926,7 @@
     },
     {
       "id": "W3AZMNW4A6KI2LCHBUHDRIXU",
-      "name": "FRAM FV185 PCV Valve NOS Buick 3.0 3.8 Century Regal C10 Camaro Impala 74-88",
+      "name": "FRAM FV185 PCV Valve NOS Buick Century Regal 3.0 3.8 V6 CV781C PV781 FV185A",
       "price": 12.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/44e5fab989ff7dfcd62a11b8b2588e0ff7ebb98a/original.jpeg",
       "url": "https://square.link/u/x9hfDRBq",
@@ -144875,7 +144945,7 @@
       ],
       "vehicles": [
         "1982\u20131988 Buick Century",
-        "1978\u20131985 Buick Regal"
+        "1978\u20131982 Buick Regal"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -144903,7 +144973,7 @@
           },
           {
             "year_from": 1978,
-            "year_to": 1985,
+            "year_to": 1982,
             "make": "Buick",
             "model": "Regal",
             "notes": "",
@@ -144914,7 +144984,7 @@
         ],
         "vehicle_labels": [
           "1982\u20131988 Buick Century",
-          "1978\u20131985 Buick Regal"
+          "1978\u20131982 Buick Regal"
         ],
         "raw_compat_rows": 98,
         "source": "ebay_listing",
@@ -144923,9 +144993,9 @@
         "type": "PCV Valve",
         "brand": "FRAM",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Other Air & Fuel Delivery",
-        "ebay_category_id": "",
+        "ebay_category_id": "42604",
         "fetched": true,
-        "fetch_title": "FRAM FV185 PCV Valve NOS Buick 3.0 3.8 Century Regal C10 Camaro Impala 74-88"
+        "fetch_title": "FRAM FV185 PCV Valve NOS Buick Century Regal 3.0 3.8 V6 CV781C PV781 FV185A"
       },
       "vehicle_count_raw": 98,
       "ebay_item_id": "398315207896",
@@ -147251,7 +147321,6 @@
       "part_numbers": [
         "31108"
       ],
-      "interchange": [],
       "vehicles": [
         "1978\u20131987 Subaru Brat",
         "1985\u20131989 Subaru GL-10",
@@ -147455,7 +147524,8 @@
         "../assets/pdp-gallery/463K6SMU4MR2NDKD653QUZP7/04.webp"
       ],
       "condition_id": "1500",
-      "stock": 1
+      "stock": 1,
+      "interchange": []
     },
     {
       "id": "Q42RXAQITSRSO3JWUCCGGBII",
@@ -154090,6 +154160,38 @@
       "part_numbers": [
         "33148"
       ],
+      "vehicles": [
+        "1974 International Harvester 100",
+        "1967 International Harvester 1000B",
+        "1968 International Harvester 1000C",
+        "1969\u20131970 International Harvester 1000D",
+        "1971\u20131973 International Harvester 1010",
+        "1967 International Harvester 1100B",
+        "1968 International Harvester 1100C",
+        "1969\u20131970 International Harvester 1100D",
+        "1971\u20131973 International Harvester 1110",
+        "1967 International Harvester 1200B",
+        "1968 International Harvester 1200C",
+        "1969\u20131970 International Harvester 1200D",
+        "1971\u20131973 International Harvester 1210",
+        "1967 International Harvester 1300B",
+        "1968 International Harvester 1300C",
+        "1969\u20131970 International Harvester 1300D",
+        "1971\u20131973 International Harvester 1310",
+        "1975 International Harvester 150",
+        "1974\u20131975 International Harvester 200",
+        "1967 International Harvester 900A",
+        "1967 International Harvester 908B",
+        "1968 International Harvester 908C",
+        "1967\u20131969 International Harvester M1100",
+        "1967\u20131969 International Harvester M1200",
+        "1967\u20131969 International Harvester M1400",
+        "1967 International Harvester M700",
+        "1967\u20131969 International Harvester M800",
+        "1969 International Harvester M800 Navy",
+        "1969 International Harvester M800 Post Office",
+        "1967\u20131969 International Harvester MA1200"
+      ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
@@ -154454,39 +154556,7 @@
       ],
       "condition_id": "1500",
       "stock": 1,
-      "interchange": [],
-      "vehicles": [
-        "1974 International Harvester 100",
-        "1967 International Harvester 1000B",
-        "1968 International Harvester 1000C",
-        "1969\u20131970 International Harvester 1000D",
-        "1971\u20131973 International Harvester 1010",
-        "1967 International Harvester 1100B",
-        "1968 International Harvester 1100C",
-        "1969\u20131970 International Harvester 1100D",
-        "1971\u20131973 International Harvester 1110",
-        "1967 International Harvester 1200B",
-        "1968 International Harvester 1200C",
-        "1969\u20131970 International Harvester 1200D",
-        "1971\u20131973 International Harvester 1210",
-        "1967 International Harvester 1300B",
-        "1968 International Harvester 1300C",
-        "1969\u20131970 International Harvester 1300D",
-        "1971\u20131973 International Harvester 1310",
-        "1975 International Harvester 150",
-        "1974\u20131975 International Harvester 200",
-        "1967 International Harvester 900A",
-        "1967 International Harvester 908B",
-        "1968 International Harvester 908C",
-        "1967\u20131969 International Harvester M1100",
-        "1967\u20131969 International Harvester M1200",
-        "1967\u20131969 International Harvester M1400",
-        "1967 International Harvester M700",
-        "1967\u20131969 International Harvester M800",
-        "1969 International Harvester M800 Navy",
-        "1969 International Harvester M800 Post Office",
-        "1967\u20131969 International Harvester MA1200"
-      ]
+      "interchange": []
     },
     {
       "id": "H2KTSFW7IOZFKZ7KKIZ5XH5E",
@@ -155252,7 +155322,7 @@
     },
     {
       "id": "DP5UVELMRAQLBRRNSJS3XJGW",
-      "name": "Gates 33208 Thermostat 180 VW Beetle 1.9 98-06 Fox NOS 87-93 USA",
+      "name": "Gates 33208 Thermostat 180 NOS 1985-1999 Volkswagen Golf Cabriolet Cabrio Passat",
       "price": 14.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/69707c052c90695d56ec3935f5f50093a4991bfc/original.jpeg",
       "url": "https://square.link/u/j7CtuLqg",
@@ -155260,28 +155330,310 @@
       "checkout": true,
       "variation_id": "76J2HC6V5PJNOBS6MMYFTSSM",
       "part_numbers": [
-        "33208",
-        "13378",
-        "138"
+        "33208"
       ],
       "vehicles": [
-        "1998\u20132006 Volkswagen Beetle"
+        "1995\u20131999 Volkswagen Cabrio",
+        "1985\u20131993 Volkswagen Cabriolet",
+        "1990\u20131998 Volkswagen Golf",
+        "1990\u20131996 Volkswagen Passat",
+        "1971\u20131974 Audi 100 Series",
+        "1980 Audi 4000",
+        "1988\u20131990 Audi 80",
+        "1988 Audi 90",
+        "1973\u20131979 Audi Fox",
+        "1971\u20131972 Audi Super 90",
+        "1972\u20131973 Fiat 128",
+        "1986 Ford Aerostar",
+        "1984\u20131985 Ford Bronco II",
+        "1979 Ford Mustang",
+        "1974\u20131978 Ford Mustang II",
+        "1975\u20131979 Ford Pinto",
+        "1983\u20131985 Ford Ranger",
+        "1996 Jaguar XJ12",
+        "1975\u20131979 Mercury Bobcat",
+        "1972\u20131979 Mercury Capri",
+        "1977\u20131982 Porsche 924",
+        "1990\u20131991 Porsche 944",
+        "1992\u20131995 Porsche 968",
+        "1992\u20131994 Volkswagen Corrado",
+        "1974\u20131980 Volkswagen Dasher",
+        "1987\u20131993 Volkswagen Fox",
+        "1980\u20132000 Volkswagen Jetta"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
-          "33208",
-          "13378",
-          "138"
+          "33208"
         ],
         "interchange": [],
         "vehicles": [
           {
-            "year_from": 1998,
-            "year_to": 2006,
+            "year_from": 1971,
+            "year_to": 1974,
+            "make": "Audi",
+            "model": "100 Series",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1980,
+            "year_to": 1980,
+            "make": "Audi",
+            "model": "4000",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1988,
+            "year_to": 1990,
+            "make": "Audi",
+            "model": "80",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1988,
+            "year_to": 1988,
+            "make": "Audi",
+            "model": "90",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1973,
+            "year_to": 1979,
+            "make": "Audi",
+            "model": "Fox",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1971,
+            "year_to": 1972,
+            "make": "Audi",
+            "model": "Super 90",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1972,
+            "year_to": 1973,
+            "make": "Fiat",
+            "model": "128",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1986,
+            "year_to": 1986,
+            "make": "Ford",
+            "model": "Aerostar",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1984,
+            "year_to": 1985,
+            "make": "Ford",
+            "model": "Bronco II",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1979,
+            "year_to": 1979,
+            "make": "Ford",
+            "model": "Mustang",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1974,
+            "year_to": 1978,
+            "make": "Ford",
+            "model": "Mustang II",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1979,
+            "make": "Ford",
+            "model": "Pinto",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1983,
+            "year_to": 1985,
+            "make": "Ford",
+            "model": "Ranger",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1996,
+            "year_to": 1996,
+            "make": "Jaguar",
+            "model": "XJ12",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1975,
+            "year_to": 1979,
+            "make": "Mercury",
+            "model": "Bobcat",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1972,
+            "year_to": 1979,
+            "make": "Mercury",
+            "model": "Capri",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1977,
+            "year_to": 1982,
+            "make": "Porsche",
+            "model": "924",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1990,
+            "year_to": 1991,
+            "make": "Porsche",
+            "model": "944",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1992,
+            "year_to": 1995,
+            "make": "Porsche",
+            "model": "968",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1995,
+            "year_to": 1999,
             "make": "Volkswagen",
-            "model": "Beetle",
+            "model": "Cabrio",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1985,
+            "year_to": 1993,
+            "make": "Volkswagen",
+            "model": "Cabriolet",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1992,
+            "year_to": 1994,
+            "make": "Volkswagen",
+            "model": "Corrado",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1974,
+            "year_to": 1980,
+            "make": "Volkswagen",
+            "model": "Dasher",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1987,
+            "year_to": 1993,
+            "make": "Volkswagen",
+            "model": "Fox",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1990,
+            "year_to": 1998,
+            "make": "Volkswagen",
+            "model": "Golf",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1980,
+            "year_to": 2000,
+            "make": "Volkswagen",
+            "model": "Jetta",
+            "notes": "",
+            "source": "ebay_compat",
+            "confidence": "high",
+            "trim_count": null
+          },
+          {
+            "year_from": 1990,
+            "year_to": 1996,
+            "make": "Volkswagen",
+            "model": "Passat",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
@@ -155289,20 +155641,46 @@
           }
         ],
         "vehicle_labels": [
-          "1998\u20132006 Volkswagen Beetle"
+          "1995\u20131999 Volkswagen Cabrio",
+          "1985\u20131993 Volkswagen Cabriolet",
+          "1990\u20131998 Volkswagen Golf",
+          "1990\u20131996 Volkswagen Passat",
+          "1971\u20131974 Audi 100 Series",
+          "1980 Audi 4000",
+          "1988\u20131990 Audi 80",
+          "1988 Audi 90",
+          "1973\u20131979 Audi Fox",
+          "1971\u20131972 Audi Super 90",
+          "1972\u20131973 Fiat 128",
+          "1986 Ford Aerostar",
+          "1984\u20131985 Ford Bronco II",
+          "1979 Ford Mustang",
+          "1974\u20131978 Ford Mustang II",
+          "1975\u20131979 Ford Pinto",
+          "1983\u20131985 Ford Ranger",
+          "1996 Jaguar XJ12",
+          "1975\u20131979 Mercury Bobcat",
+          "1972\u20131979 Mercury Capri",
+          "1977\u20131982 Porsche 924",
+          "1990\u20131991 Porsche 944",
+          "1992\u20131995 Porsche 968",
+          "1992\u20131994 Volkswagen Corrado",
+          "1974\u20131980 Volkswagen Dasher",
+          "1987\u20131993 Volkswagen Fox",
+          "1980\u20132000 Volkswagen Jetta"
         ],
-        "raw_compat_rows": 21,
+        "raw_compat_rows": 555,
         "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398297583247",
         "type": "Thermostat",
         "brand": "Gates",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engine Cooling Components:Thermostats & Housings",
-        "ebay_category_id": "",
+        "ebay_category_id": "33603",
         "fetched": true,
-        "fetch_title": "Gates 33208 Thermostat 180 VW Beetle 1.9 98-06 Fox NOS 87-93 USA"
+        "fetch_title": "Gates 33208 Thermostat 180 NOS 1985-1999 Volkswagen Golf Cabriolet Cabrio Passat"
       },
-      "vehicle_count_raw": 21,
+      "vehicle_count_raw": 555,
       "ebay_item_id": "398297583247",
       "ebay_type": "Thermostat",
       "ebay_brand": "Gates",
@@ -156793,7 +157171,7 @@
     },
     {
       "id": "L2WKO2ULQ7O5QGGG5EUEGBUS",
-      "name": "Gates 33299 Thermostat 192 NOS 2.3 5.0 79-97 Ford Ranger Mustang Mercury Capri",
+      "name": "Gates 33299 Thermostat 192 NOS 2.3 5.0 1979-1997 Ford Mustang Ranger Mazda B2300",
       "price": 17.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/69707c052c90695d56ec3935f5f50093a4991bfc/original.jpeg",
       "url": "https://square.link/u/MamLlbaJ",
@@ -156806,10 +157184,9 @@
       "vehicles": [
         "1979\u20131993 Ford Mustang",
         "1983\u20131997 Ford Ranger",
-        "1979\u20131994 Mercury Capri",
         "1994\u20131997 Mazda B2300"
       ],
-      "fitment_source": "ebay_listing+title",
+      "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -156846,26 +157223,15 @@
             "source": "ebay_compat",
             "confidence": "high",
             "trim_count": null
-          },
-          {
-            "year_from": 1979,
-            "year_to": 1994,
-            "make": "Mercury",
-            "model": "Capri",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
           }
         ],
         "vehicle_labels": [
           "1979\u20131993 Ford Mustang",
           "1983\u20131997 Ford Ranger",
-          "1979\u20131994 Mercury Capri",
           "1994\u20131997 Mazda B2300"
         ],
         "raw_compat_rows": 371,
-        "source": "ebay_listing+title",
+        "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398297611397",
         "type": "Thermostat",
@@ -156873,7 +157239,7 @@
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engine Cooling Components:Thermostats & Housings",
         "ebay_category_id": "33603",
         "fetched": true,
-        "fetch_title": "Gates 33299 Thermostat 192 NOS 2.3 5.0 79-97 Ford Ranger Mustang Mercury Capri"
+        "fetch_title": "Gates 33299 Thermostat 192 NOS 2.3 5.0 1979-1997 Ford Mustang Ranger Mazda B2300"
       },
       "vehicle_count_raw": 371,
       "ebay_item_id": "398297611397",
@@ -157075,7 +157441,7 @@
     },
     {
       "id": "MNUO7MWI7RQZIE3WHIEV6CKP",
-      "name": "Gates 33478 Thermostat 180\u00b0F NOS 1996-2008 Ford Ranger Mustang Mazda B3000",
+      "name": "Gates 33478 Thermostat 180\u00b0F NOS 1981-1997 Isuzu Pickup Rodeo Trooper Amigo",
       "price": 14.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/6176be10097ca6f7571ebe5f425d5ed1b3b6bac6/original.jpeg",
       "url": "https://square.link/u/o3zfgpve",
@@ -157086,29 +157452,22 @@
         "33478"
       ],
       "vehicles": [
-        "1999\u20132004 Ford Mustang",
-        "1996\u20132008 Ford Ranger",
-        "1999\u20132008 Mazda B3000",
-        "1996\u20132001 Ford F-100 Ranger",
-        "1998\u20131999 Ford Taurus",
-        "1997 Ford Thunderbird",
-        "1999 Ford Windstar",
-        "1994\u20131996 Honda Passport",
         "1989\u20131994 Isuzu Amigo",
-        "1981\u20131989 Isuzu I-Mark",
-        "1983\u20131992 Isuzu Impulse",
         "1981\u20131995 Isuzu Pickup",
         "1991\u20131997 Isuzu Rodeo",
-        "1991\u20131993 Isuzu Stylus",
         "1984\u20131991 Isuzu Trooper",
+        "2000 Ford Mustang",
+        "1994\u20131996 Honda Passport",
+        "1981\u20131989 Isuzu I-Mark",
+        "1983\u20131992 Isuzu Impulse",
+        "1991\u20131993 Isuzu Stylus",
         "1984\u20131985 Mazda 626",
-        "1997 Mercury Cougar",
-        "1999 Mercury Sable",
+        "2008 Mazda B3000",
         "1984\u20131988 Nissan 200SX",
         "1983\u20131986 Nissan 720",
         "1986\u20131989 Nissan D21",
         "1984 Nissan Maxima",
-        "1987\u20131988 Nissan Pathfinder",
+        "1987 Nissan Pathfinder",
         "1983 Nissan Pulsar",
         "1983\u20131989 Nissan Pulsar NX",
         "1982\u20131988 Nissan Sentra",
@@ -157138,60 +157497,10 @@
         "interchange": [],
         "vehicles": [
           {
-            "year_from": 1996,
-            "year_to": 2001,
-            "make": "Ford",
-            "model": "F-100 Ranger",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1999,
-            "year_to": 2004,
+            "year_from": 2000,
+            "year_to": 2000,
             "make": "Ford",
             "model": "Mustang",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1996,
-            "year_to": 2008,
-            "make": "Ford",
-            "model": "Ranger",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1998,
-            "year_to": 1999,
-            "make": "Ford",
-            "model": "Taurus",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1997,
-            "year_to": 1997,
-            "make": "Ford",
-            "model": "Thunderbird",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1999,
-            "year_to": 1999,
-            "make": "Ford",
-            "model": "Windstar",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
@@ -157288,30 +157597,10 @@
             "trim_count": null
           },
           {
-            "year_from": 1999,
+            "year_from": 2008,
             "year_to": 2008,
             "make": "Mazda",
             "model": "B3000",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1997,
-            "year_to": 1997,
-            "make": "Mercury",
-            "model": "Cougar",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1999,
-            "year_to": 1999,
-            "make": "Mercury",
-            "model": "Sable",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
@@ -157359,7 +157648,7 @@
           },
           {
             "year_from": 1987,
-            "year_to": 1988,
+            "year_to": 1987,
             "make": "Nissan",
             "model": "Pathfinder",
             "notes": "",
@@ -157559,29 +157848,22 @@
           }
         ],
         "vehicle_labels": [
-          "1999\u20132004 Ford Mustang",
-          "1996\u20132008 Ford Ranger",
-          "1999\u20132008 Mazda B3000",
-          "1996\u20132001 Ford F-100 Ranger",
-          "1998\u20131999 Ford Taurus",
-          "1997 Ford Thunderbird",
-          "1999 Ford Windstar",
-          "1994\u20131996 Honda Passport",
           "1989\u20131994 Isuzu Amigo",
-          "1981\u20131989 Isuzu I-Mark",
-          "1983\u20131992 Isuzu Impulse",
           "1981\u20131995 Isuzu Pickup",
           "1991\u20131997 Isuzu Rodeo",
-          "1991\u20131993 Isuzu Stylus",
           "1984\u20131991 Isuzu Trooper",
+          "2000 Ford Mustang",
+          "1994\u20131996 Honda Passport",
+          "1981\u20131989 Isuzu I-Mark",
+          "1983\u20131992 Isuzu Impulse",
+          "1991\u20131993 Isuzu Stylus",
           "1984\u20131985 Mazda 626",
-          "1997 Mercury Cougar",
-          "1999 Mercury Sable",
+          "2008 Mazda B3000",
           "1984\u20131988 Nissan 200SX",
           "1983\u20131986 Nissan 720",
           "1986\u20131989 Nissan D21",
           "1984 Nissan Maxima",
-          "1987\u20131988 Nissan Pathfinder",
+          "1987 Nissan Pathfinder",
           "1983 Nissan Pulsar",
           "1983\u20131989 Nissan Pulsar NX",
           "1982\u20131988 Nissan Sentra",
@@ -157609,9 +157891,9 @@
         "type": "Thermostat",
         "brand": "Gates",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engine Cooling Components:Thermostats & Housings",
-        "ebay_category_id": "",
+        "ebay_category_id": "33603",
         "fetched": true,
-        "fetch_title": "Gates 33478 Thermostat 180\u00b0F NOS 1996-2008 Ford Ranger Mustang Mazda B3000"
+        "fetch_title": "Gates 33478 Thermostat 180\u00b0F NOS 1981-1997 Isuzu Pickup Rodeo Trooper Amigo"
       },
       "vehicle_count_raw": 1479,
       "ebay_item_id": "398313329089",
@@ -169760,20 +170042,10 @@
       "category": "other",
       "checkout": true,
       "variation_id": "U7POH7CIV2MBS7465IQ7F7TB",
-      "ebay_item_id": "920248833422",
-      "condition_id": "3000",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "AM134770",
         "4360-212 CH"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Transaxle",
-      "ebay_brand": "John Deere",
-      "ebay_category": "Home & Garden:Yard, Garden & Outdoor Living:Lawn Mowers, Parts & Accessories:Lawn Mower Parts",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
@@ -169795,6 +170067,11 @@
         "fetched": true,
         "fetch_title": "John Deere AM134770 Spicer 4360-212 5 Speed Transaxle LA100 LA105 D100 L100"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920248833422",
+      "ebay_type": "Transaxle",
+      "ebay_brand": "John Deere",
+      "ebay_category": "Home & Garden:Yard, Garden & Outdoor Living:Lawn Mowers, Parts & Accessories:Lawn Mower Parts",
       "images": [
         "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/02.webp",
         "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/03.webp",
@@ -169802,7 +170079,12 @@
         "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/05.webp",
         "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/06.webp",
         "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/07.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "DH5EMRQAC65KWELKEBABDZAM",
@@ -175155,6 +175437,57 @@
       ],
       "condition_id": "1500",
       "stock": 1
+    },
+    {
+      "id": "LJPFMBUDEDDSQWW3CN5LX2KP",
+      "name": "Keurig B60 Single Cup K-Cup Pod Coffee Maker Brewing System 1500W For Parts",
+      "price": 34.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/03ec6bdb086a092645f69b1d1ca437b58959c4b5/original.jpeg",
+      "url": "https://square.link/u/N5LJkqiS",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "DQRAFJCXXW2U3UTVB6TYAHYH",
+      "ebay_item_id": "920248978279",
+      "condition_id": "7000",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "B60"
+      ],
+      "interchange": [],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Coffee Maker",
+      "ebay_brand": "Keurig",
+      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Coffee, Tea & Espresso Makers:Pod & Capsule Coffee Machines",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [
+          "B60"
+        ],
+        "interchange": [],
+        "vehicles": [],
+        "vehicle_labels": [],
+        "raw_compat_rows": 0,
+        "source": "ebay_listing",
+        "confidence": "medium",
+        "ebay_item_id": "920248978279",
+        "type": "Coffee Maker",
+        "brand": "Keurig",
+        "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Coffee, Tea & Espresso Makers:Pod & Capsule Coffee Machines",
+        "ebay_category_id": "156775",
+        "fetched": true,
+        "fetch_title": "Keurig B60 Single Cup K-Cup Pod Coffee Maker Brewing System 1500W For Parts"
+      },
+      "images": [
+        "../assets/pdp-gallery/LJPFMBUDEDDSQWW3CN5LX2KP/02.webp",
+        "../assets/pdp-gallery/LJPFMBUDEDDSQWW3CN5LX2KP/03.webp",
+        "../assets/pdp-gallery/LJPFMBUDEDDSQWW3CN5LX2KP/04.webp",
+        "../assets/pdp-gallery/LJPFMBUDEDDSQWW3CN5LX2KP/05.webp",
+        "../assets/pdp-gallery/LJPFMBUDEDDSQWW3CN5LX2KP/06.webp",
+        "../assets/pdp-gallery/LJPFMBUDEDDSQWW3CN5LX2KP/07.webp"
+      ]
     },
     {
       "id": "SG6D3VIVGBD6OKKKXM677IGS",
@@ -190728,7 +191061,7 @@
     },
     {
       "id": "I3BJZWD43Y57WZAK7NS5BM7Z",
-      "name": "Sealed Power CB-78P Rod Bearing Pair Case VA VAC Massey-Harris 22 23 Mustang 2.3",
+      "name": "Sealed Power CB-78P Rod Bearing Pair NOS 1948-1956 Massey-Harris 22 23 Mustang",
       "price": 49.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5e75c5945f6011496c4fbdac59583bee13d93be2/original.jpeg",
       "url": "https://square.link/u/1vdKZxhd",
@@ -190761,9 +191094,9 @@
         "type": "Connecting Rod Bearing",
         "brand": "Sealed Power",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Engine Bearings",
-        "ebay_category_id": "",
+        "ebay_category_id": "33619",
         "fetched": true,
-        "fetch_title": "Sealed Power CB-78P Rod Bearing Pair Case VA VAC Massey-Harris 22 23 Mustang 2.3"
+        "fetch_title": "Sealed Power CB-78P Rod Bearing Pair NOS 1948-1956 Massey-Harris 22 23 Mustang"
       },
       "vehicle_count_raw": 0,
       "ebay_item_id": "920077098858",
@@ -193376,7 +193709,7 @@
     },
     {
       "id": "2GDSHONU473LO4VNJAQU6CFI",
-      "name": "Standard Motor Products AS5 MAP Sensor NOS 5.0 5.7 7.4 82-97 Chevrolet Camaro",
+      "name": "Standard Motor Products AS5 MAP Sensor NOS Chevrolet Camaro Buick LeSabre Regal",
       "price": 53.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/3f07cb4dc00bc7fd5f1a1892de8348a0c36423c7/original.jpeg",
       "url": "https://square.link/u/YdH5xiu9",
@@ -193392,20 +193725,12 @@
         "EC1602"
       ],
       "vehicles": [
-        "1982\u20131997 Chevrolet Camaro",
-        "1996\u20131997 Acura SLX",
-        "1982\u20132004 Buick Century",
         "1985\u20131990 Buick LeSabre",
-        "1985\u20131996 Buick Regal",
-        "2002\u20132003 Buick Rendezvous",
-        "1985 Buick Riviera",
-        "1991\u20131996 Buick Roadmaster",
-        "1982\u20131989 Buick Skyhawk",
-        "1982\u20131998 Buick Skylark",
-        "1986\u20131987 Buick Somerset",
-        "1985 Buick Somerset Regal"
+        "1985 Buick Regal",
+        "1982\u20131997 Chevrolet Camaro",
+        "1985 Buick Riviera"
       ],
-      "fitment_source": "ebay_listing+title",
+      "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -193418,26 +193743,6 @@
         ],
         "vehicles": [
           {
-            "year_from": 1996,
-            "year_to": 1997,
-            "make": "Acura",
-            "model": "SLX",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1982,
-            "year_to": 2004,
-            "make": "Buick",
-            "model": "Century",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
             "year_from": 1985,
             "year_to": 1990,
             "make": "Buick",
@@ -193449,19 +193754,9 @@
           },
           {
             "year_from": 1985,
-            "year_to": 1996,
+            "year_to": 1985,
             "make": "Buick",
             "model": "Regal",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2002,
-            "year_to": 2003,
-            "make": "Buick",
-            "model": "Rendezvous",
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
@@ -193478,90 +193773,32 @@
             "trim_count": null
           },
           {
-            "year_from": 1991,
-            "year_to": 1996,
-            "make": "Buick",
-            "model": "Roadmaster",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1982,
-            "year_to": 1989,
-            "make": "Buick",
-            "model": "Skyhawk",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1982,
-            "year_to": 1998,
-            "make": "Buick",
-            "model": "Skylark",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1986,
-            "year_to": 1987,
-            "make": "Buick",
-            "model": "Somerset",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1985,
-            "year_to": 1985,
-            "make": "Buick",
-            "model": "Somerset Regal",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
             "year_from": 1982,
             "year_to": 1997,
             "make": "Chevrolet",
             "model": "Camaro",
             "notes": "",
-            "source": "title",
-            "confidence": "low",
+            "source": "ebay_compat",
+            "confidence": "high",
             "trim_count": null
           }
         ],
         "vehicle_labels": [
-          "1982\u20131997 Chevrolet Camaro",
-          "1996\u20131997 Acura SLX",
-          "1982\u20132004 Buick Century",
           "1985\u20131990 Buick LeSabre",
-          "1985\u20131996 Buick Regal",
-          "2002\u20132003 Buick Rendezvous",
-          "1985 Buick Riviera",
-          "1991\u20131996 Buick Roadmaster",
-          "1982\u20131989 Buick Skyhawk",
-          "1982\u20131998 Buick Skylark",
-          "1986\u20131987 Buick Somerset",
-          "1985 Buick Somerset Regal"
+          "1985 Buick Regal",
+          "1982\u20131997 Chevrolet Camaro",
+          "1985 Buick Riviera"
         ],
         "raw_compat_rows": 706,
-        "source": "ebay_listing+title",
+        "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398352122954",
         "type": "Manifold Absolute Pressure (MAP) Sensor",
         "brand": "Standard Motor Products",
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Air Intake & Fuel Sensors",
-        "ebay_category_id": "",
+        "ebay_category_id": "33557",
         "fetched": true,
-        "fetch_title": "Standard Motor Products AS5 MAP Sensor NOS 5.0 5.7 7.4 82-97 Chevrolet Camaro"
+        "fetch_title": "Standard Motor Products AS5 MAP Sensor NOS Chevrolet Camaro Buick LeSabre Regal"
       },
       "vehicle_count_raw": 706,
       "ebay_item_id": "398352122954",
@@ -209716,5 +209953,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-13T01:02:38Z"
+  "fitment_built": "2026-12-13T02:02:30Z"
 }
