@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-13T23:01:24Z",
+  "updated": "2026-12-14T00:00:57Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1273,
+  "count": 1272,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -136946,19 +136946,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "CFZYXYUC7QB5FTDJ63RSJBIS",
-      "ebay_item_id": "920251617911",
-      "condition_id": "3000",
-      "stock": 1,
-      "pickup_only": true,
       "part_numbers": [
         "CH85"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Microwave HV Capacitor",
-      "ebay_brand": "BiCai",
-      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Microwave Parts",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -136979,10 +136969,20 @@
         "fetched": true,
         "fetch_title": "BiCai CH85 Microwave HV Capacitor High Voltage Oven Magnetron Replacement Parts"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920251617911",
+      "ebay_type": "Microwave HV Capacitor",
+      "ebay_brand": "BiCai",
+      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Microwave Parts",
       "images": [
         "../assets/pdp-gallery/JIDNQQY4F2FAEKE6ENHNQ2R3/02.webp",
         "../assets/pdp-gallery/JIDNQQY4F2FAEKE6ENHNQ2R3/03.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "NT44FRZPPSSAJBGAT5GZPAPI",
@@ -163206,55 +163206,6 @@
       ],
       "condition_id": "1500",
       "stock": 8,
-      "interchange": [],
-      "vehicles": []
-    },
-    {
-      "id": "KEM5ETHCXNUJBBC6YYVRGTO6",
-      "name": "General Motors 9655646 Front Side Door Upper Hinge Bushing NOS Driver Side OEM",
-      "price": 24.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d01d545509d8aa10fd2deeffd40feefea3f7ea33/original.jpeg",
-      "url": "https://square.link/u/P5fW56RF",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "ZCFXY3AGTBBQCWTICRGEK4UG",
-      "part_numbers": [
-        "9655646"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "medium",
-      "fitment": {
-        "part_numbers": [
-          "9655646"
-        ],
-        "interchange": [],
-        "vehicles": [],
-        "vehicle_labels": [],
-        "raw_compat_rows": 0,
-        "source": "ebay_listing",
-        "confidence": "medium",
-        "ebay_item_id": "920248520793",
-        "type": "Front Side Door Upper Hinge Bushing",
-        "brand": "General Motors",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Exterior Locks & Lock Hardware",
-        "ebay_category_id": "33648",
-        "fetched": true,
-        "fetch_title": "General Motors 9655646 Front Side Door Upper Hinge Bushing NOS Driver Side OEM"
-      },
-      "vehicle_count_raw": 0,
-      "ebay_item_id": "920248520793",
-      "ebay_type": "Front Side Door Upper Hinge Bushing",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exterior Parts & Accessories:Exterior Locks & Lock Hardware",
-      "images": [
-        "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/02.webp",
-        "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/03.webp",
-        "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/04.webp",
-        "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/05.webp",
-        "../assets/pdp-gallery/KEM5ETHCXNUJBBC6YYVRGTO6/06.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
       "interchange": [],
       "vehicles": []
     },
@@ -211006,5 +210957,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-13T23:01:24Z"
+  "fitment_built": "2026-12-14T00:00:57Z"
 }
