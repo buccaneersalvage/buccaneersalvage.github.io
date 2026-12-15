@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14T14:34:48Z",
+  "updated": "2026-12-15T14:34:18Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1279,
+  "count": 1275,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -289,7 +289,7 @@
     },
     {
       "id": "5JADFNOGZU4ORSIITZGU6T3I",
-      "name": "Automann AB1DK23K-9194 Rolling Lobe Air Spring Replaces W01-358-9194",
+      "name": "Automann AB1DK23K-9194 Rolling Lobe Air Spring Replaces W01-358-9194 1R12-356",
       "price": 203.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0dbdcb8efda9f33cb83177c5ae305f9f80468464/original.jpeg",
       "url": "https://square.link/u/SzDOeMe7",
@@ -382,7 +382,7 @@
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398114354977",
+        "ebay_item_id": "920255407972",
         "type": "Rolling Lobe",
         "brand": "Automann",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -391,7 +391,7 @@
         "fetch_title": "Automann AB1DK23L-9130 Rolling Lobe Air Spring W01-358-9130 Goodyear 1R12-281"
       },
       "vehicle_count_raw": 0,
-      "ebay_item_id": "398114354977",
+      "ebay_item_id": "920255407972",
       "ebay_type": "Rolling Lobe",
       "ebay_brand": "Automann",
       "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -655,7 +655,7 @@
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398217620405",
+        "ebay_item_id": "920255451445",
         "type": "Rolling Lobe Air Spring",
         "brand": "Automann",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -664,7 +664,7 @@
         "fetch_title": "Automann AB1DK28F-9891 Rolling Lobe Air Spring Replaces W01-358-9891 DK28F"
       },
       "vehicle_count_raw": 0,
-      "ebay_item_id": "398217620405",
+      "ebay_item_id": "920255451445",
       "ebay_type": "Rolling Lobe Air Spring",
       "ebay_brand": "Automann",
       "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -762,7 +762,7 @@
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "medium",
-        "ebay_item_id": "398114465784",
+        "ebay_item_id": "920255533877",
         "type": "Air Spring Rolling Lobe (Double Convoluted)",
         "brand": "Automann",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -771,7 +771,7 @@
         "fetch_title": "Automann ABSP2B12R-6884 Double Convolute Air Spring W01-358-6884 New Air Ride"
       },
       "vehicle_count_raw": 0,
-      "ebay_item_id": "398114465784",
+      "ebay_item_id": "920255533877",
       "ebay_type": "Air Spring Rolling Lobe (Double Convoluted)",
       "ebay_brand": "Automann",
       "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -788,7 +788,7 @@
     },
     {
       "id": "AEMLPQMKGGVAO6IAQXSCM2S5",
-      "name": "Automann ABSP2B12RA-6947 Double Convolute Air Spring W01-358-6947",
+      "name": "Automann ABSP2B12RA-6947 Double Convolute Air Spring W01-358-6947 2B9-255",
       "price": 102.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b7e1b2fcab85c7eea454e2c8d39523d7a0343d09/original.jpeg",
       "url": "https://square.link/u/T4khtTUB",
@@ -796,46 +796,52 @@
       "checkout": true,
       "variation_id": "ZCLYWC35D7GKYTLLJSWAQP2F",
       "part_numbers": [
-        "ABSP2B12RA-6947"
+        "ABSP2B12RA-6947",
+        "W01-358-6947",
+        "64551",
+        "200-25",
+        "428",
+        "S-8701"
       ],
       "interchange": [
-        "W01-358-6947",
-        "W013586947",
-        "2B9-255",
-        "AS-4428",
-        "74053",
-        "354-6947"
+        "Goodyear 2B9-255",
+        "ContiTech 64551",
+        "FD 200-25 428",
+        "Hendrickson S-8701"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
-          "ABSP2B12RA-6947"
+          "ABSP2B12RA-6947",
+          "W01-358-6947",
+          "64551",
+          "200-25",
+          "428",
+          "S-8701"
         ],
         "interchange": [
-          "W01-358-6947",
-          "W013586947",
-          "2B9-255",
-          "AS-4428",
-          "74053",
-          "354-6947"
+          "Goodyear 2B9-255",
+          "ContiTech 64551",
+          "FD 200-25 428",
+          "Hendrickson S-8701"
         ],
         "vehicles": [],
         "vehicle_labels": [],
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398114355174",
-        "type": "Rolling Lobe",
+        "ebay_item_id": "920255576476",
+        "type": "Double Convoluted",
         "brand": "Automann",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-        "ebay_category_id": "",
+        "ebay_category_id": "184893",
         "fetched": true,
-        "fetch_title": "Automann ABSP2B12RA-6947 Double Convolute Air Spring W01-358-6947"
+        "fetch_title": "Automann ABSP2B12RA-6947 Double Convolute Air Spring W01-358-6947 2B9-255"
       },
       "vehicle_count_raw": 0,
-      "ebay_item_id": "398114355174",
-      "ebay_type": "Rolling Lobe",
+      "ebay_item_id": "920255576476",
+      "ebay_type": "Double Convoluted",
       "ebay_brand": "Automann",
       "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
       "images": [
@@ -930,7 +936,7 @@
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "medium",
-        "ebay_item_id": "398233368743",
+        "ebay_item_id": "920255476299",
         "type": "Air Spring - Triple Convoluted",
         "brand": "Automann",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -939,7 +945,7 @@
         "fetch_title": "Automann ABSP3B22R-7990 Triple Convoluted Air Spring Replaces W01-358-7990 New"
       },
       "vehicle_count_raw": 0,
-      "ebay_item_id": "398233368743",
+      "ebay_item_id": "920255476299",
       "ebay_type": "Air Spring - Triple Convoluted",
       "ebay_brand": "Automann",
       "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -1008,60 +1014,78 @@
       "vehicles": []
     },
     {
-      "id": "3DRPCFU5TODRHPH6LA6JYJVE",
+      "id": "JDUEMWAWQQ4UPQYJSEUOHJB3",
       "name": "Automann ABSP3B32RA-7847 Triple Convolute Air Spring New W01-358-7847 Air Ride",
       "price": 174.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/76c6e8847ba3f070c2364333f3b8eccc2d2497cc/original.jpeg",
-      "url": "https://square.link/u/xrfkI67K",
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4f2fbcdc6faf06ebf3294a503a91aaf5f39fea4e/original.jpeg",
+      "url": "https://square.link/u/qiM2iR4T",
       "category": "air-spring",
       "checkout": true,
-      "variation_id": "NAAV57IH4MTU4MBMJ6PLHAA4",
+      "variation_id": "74EHCHUXPQHR3BRSHL2G4DMD",
+      "images": [
+        "../assets/pdp-gallery/JDUEMWAWQQ4UPQYJSEUOHJB3/02.webp",
+        "../assets/pdp-gallery/JDUEMWAWQQ4UPQYJSEUOHJB3/03.webp",
+        "../assets/pdp-gallery/JDUEMWAWQQ4UPQYJSEUOHJB3/04.webp",
+        "../assets/pdp-gallery/JDUEMWAWQQ4UPQYJSEUOHJB3/05.webp",
+        "../assets/pdp-gallery/JDUEMWAWQQ4UPQYJSEUOHJB3/06.webp",
+        "../assets/pdp-gallery/JDUEMWAWQQ4UPQYJSEUOHJB3/07.webp"
+      ],
+      "ebay_item_id": "920255079493",
+      "condition_id": "1000",
+      "stock": 1,
       "part_numbers": [
         "ABSP3B32RA-7847",
-        "W01-358-7847"
+        "W01-358-7847",
+        "64583",
+        "FT 530-35 457",
+        "S-8874",
+        "4457"
       ],
+      "interchange": [
+        "Goodyear 3B14-367",
+        "ContiTech 64583",
+        "Hendrickson S-8874",
+        "Triangle 4457"
+      ],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Triple Convoluted",
+      "ebay_brand": "Automann",
+      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
           "ABSP3B32RA-7847",
-          "W01-358-7847"
+          "W01-358-7847",
+          "64583",
+          "FT 530-35 457",
+          "S-8874",
+          "4457"
         ],
-        "interchange": [],
+        "interchange": [
+          "Goodyear 3B14-367",
+          "ContiTech 64583",
+          "Hendrickson S-8874",
+          "Triangle 4457"
+        ],
         "vehicles": [],
         "vehicle_labels": [],
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398385277717",
+        "ebay_item_id": "920255079493",
         "type": "Triple Convoluted",
         "brand": "Automann",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-        "ebay_category_id": "",
+        "ebay_category_id": "184893",
         "fetched": true,
         "fetch_title": "Automann ABSP3B32RA-7847 Triple Convolute Air Spring New W01-358-7847 Air Ride"
-      },
-      "vehicle_count_raw": 0,
-      "ebay_item_id": "398385277717",
-      "ebay_type": "Triple Convoluted",
-      "ebay_brand": "Automann",
-      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-      "images": [
-        "../assets/pdp-gallery/3DRPCFU5TODRHPH6LA6JYJVE/02.webp",
-        "../assets/pdp-gallery/3DRPCFU5TODRHPH6LA6JYJVE/03.webp",
-        "../assets/pdp-gallery/3DRPCFU5TODRHPH6LA6JYJVE/04.webp",
-        "../assets/pdp-gallery/3DRPCFU5TODRHPH6LA6JYJVE/05.webp",
-        "../assets/pdp-gallery/3DRPCFU5TODRHPH6LA6JYJVE/06.webp",
-        "../assets/pdp-gallery/3DRPCFU5TODRHPH6LA6JYJVE/07.webp"
-      ],
-      "condition_id": "1000",
-      "stock": 1,
-      "interchange": [],
-      "vehicles": []
+      }
     },
     {
       "id": "MJAQDKIB2WT55I26Q552PZXS",
-      "name": "Automann ABSP3B32RA-7859 Triple Convoluted Air Spring W01-358-7859",
+      "name": "Automann ABSP3B32RA-7859 Triple Convoluted Air Spring W01-358-7859 3B14-463",
       "price": 183.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d70f41fd6fcd237ed1c4695506ba6531827c5e3a/original.jpeg",
       "url": "https://square.link/u/oVixxoCc",
@@ -1070,34 +1094,42 @@
       "variation_id": "7VDZG35VVPI73CIBRNKLAO43",
       "part_numbers": [
         "ABSP3B32RA-7859",
+        "W01-358-7859",
         "FT 530-35 523",
-        "W01-358-7859"
+        "3B14-463",
+        "1285"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
           "ABSP3B32RA-7859",
+          "W01-358-7859",
           "FT 530-35 523",
-          "W01-358-7859"
+          "3B14-463",
+          "1285"
         ],
-        "interchange": [],
+        "interchange": [
+          "ContiTech 64586",
+          "Goodyear 3B14-463",
+          "Hendrickson 1285"
+        ],
         "vehicles": [],
         "vehicle_labels": [],
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398186061994",
-        "type": "Rolling Lobe Air Spring",
+        "ebay_item_id": "920255477138",
+        "type": "Triple Convoluted",
         "brand": "Automann",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-        "ebay_category_id": "",
+        "ebay_category_id": "184893",
         "fetched": true,
-        "fetch_title": "Automann ABSP3B32RA-7859 Triple Convoluted Air Spring W01-358-7859"
+        "fetch_title": "Automann ABSP3B32RA-7859 Triple Convoluted Air Spring W01-358-7859 3B14-463"
       },
       "vehicle_count_raw": 0,
-      "ebay_item_id": "398186061994",
-      "ebay_type": "Rolling Lobe Air Spring",
+      "ebay_item_id": "920255477138",
+      "ebay_type": "Triple Convoluted",
       "ebay_brand": "Automann",
       "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
       "images": [
@@ -1108,7 +1140,11 @@
       ],
       "condition_id": "1000",
       "stock": 1,
-      "interchange": [],
+      "interchange": [
+        "ContiTech 64586",
+        "Goodyear 3B14-463",
+        "Hendrickson 1285"
+      ],
       "vehicles": []
     },
     {
@@ -1207,7 +1243,7 @@
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398104797418",
+        "ebay_item_id": "920255478506",
         "type": "Rolling Lobe Air Spring",
         "brand": "Continental",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -1216,7 +1252,7 @@
         "fetch_title": "Continental ContiTech 64278 P429 Rolling Lobe Air Spring W01-358-9923 New"
       },
       "vehicle_count_raw": 0,
-      "ebay_item_id": "398104797418",
+      "ebay_item_id": "920255478506",
       "ebay_type": "Rolling Lobe Air Spring",
       "ebay_brand": "Continental",
       "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -1232,7 +1268,7 @@
     },
     {
       "id": "JOKFCJA262HASHZA22GRSWJN",
-      "name": "Continental ContiTech 64325 Rolling Lobe Air Spring W01-358-9238 2024",
+      "name": "Continental ContiTech 64325 Rolling Lobe Air Spring W01-358-9238 1R12-145",
       "price": 179.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5fbd0563fe8f883e7afc2b82c6b3af0620c90747/original.jpeg",
       "url": "https://square.link/u/g1r3v6HJ",
@@ -1240,43 +1276,49 @@
       "checkout": true,
       "variation_id": "RWWSKN4RZ4V3TG4N6AXB57DY",
       "part_numbers": [
-        "64325"
+        "64325",
+        "W01-358-9238",
+        "1R12-145",
+        "S-5060",
+        "352-9238"
       ],
       "interchange": [
-        "W01-358-9238",
-        "W013589238",
-        "1R12-145",
         "AS 9 10-19 P356 C",
-        "352-9238"
+        "Goodyear 1R12-145",
+        "Hendrickson S-5060",
+        "Dayton 352-9238"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
-          "64325"
+          "64325",
+          "W01-358-9238",
+          "1R12-145",
+          "S-5060",
+          "352-9238"
         ],
         "interchange": [
-          "W01-358-9238",
-          "W013589238",
-          "1R12-145",
           "AS 9 10-19 P356 C",
-          "352-9238"
+          "Goodyear 1R12-145",
+          "Hendrickson S-5060",
+          "Dayton 352-9238"
         ],
         "vehicles": [],
         "vehicle_labels": [],
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398114355562",
+        "ebay_item_id": "920255479938",
         "type": "Rolling Lobe",
         "brand": "Continental (ContiTech)",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-        "ebay_category_id": "",
+        "ebay_category_id": "184893",
         "fetched": true,
-        "fetch_title": "Continental ContiTech 64325 Rolling Lobe Air Spring W01-358-9238 2024"
+        "fetch_title": "Continental ContiTech 64325 Rolling Lobe Air Spring W01-358-9238 1R12-145"
       },
       "vehicle_count_raw": 0,
-      "ebay_item_id": "398114355562",
+      "ebay_item_id": "920255479938",
       "ebay_type": "Rolling Lobe",
       "ebay_brand": "Continental (ContiTech)",
       "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -1318,7 +1360,7 @@
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398186048137",
+        "ebay_item_id": "920255481139",
         "type": "Triple Convoluted",
         "brand": "Continental",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -1327,7 +1369,7 @@
         "fetch_title": "Continental ContiTech FT 530-32 329 CT Air Spring Convoluted New W01-358-7798"
       },
       "vehicle_count_raw": 0,
-      "ebay_item_id": "398186048137",
+      "ebay_item_id": "920255481139",
       "ebay_type": "Triple Convoluted",
       "ebay_brand": "Continental",
       "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -1400,342 +1442,390 @@
       "vehicles": []
     },
     {
-      "id": "D4ZN6XUVYQDDEAEE7WMZBY37",
+      "id": "MS5ER6DOUH3QME2J3AFJSDO5",
       "name": "Goodyear 1R12-103 Rolling Lobe Air Spring Replaces W01-358-9101 OEM New Air Ride",
       "price": 220.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d863e750fb8727aa4906b42f1a0ace0edbb36582/original.jpeg",
-      "url": "https://square.link/u/npQL5XkO",
+      "url": "https://square.link/u/VQp14bgA",
       "category": "air-spring",
       "checkout": true,
-      "variation_id": "UB2GVUMW2DCOLCTX7KWJJV4D",
+      "variation_id": "SIKC3JRRQDTPT6N4PZI3PCRJ",
+      "images": [
+        "../assets/pdp-gallery/MS5ER6DOUH3QME2J3AFJSDO5/02.webp",
+        "../assets/pdp-gallery/MS5ER6DOUH3QME2J3AFJSDO5/03.webp",
+        "../assets/pdp-gallery/MS5ER6DOUH3QME2J3AFJSDO5/04.webp",
+        "../assets/pdp-gallery/MS5ER6DOUH3QME2J3AFJSDO5/05.webp",
+        "../assets/pdp-gallery/MS5ER6DOUH3QME2J3AFJSDO5/06.webp"
+      ],
+      "ebay_item_id": "920255109027",
+      "condition_id": "1500",
+      "stock": 1,
       "part_numbers": [
-        "1R12-103"
+        "1R12-103",
+        "9 10-19 P 315",
+        "AB1DK23L-9101",
+        "352-9101"
       ],
       "interchange": [
-        "W01-358-9101"
+        "W01-358-9101",
+        "ContiTech 64279",
+        "Automann AB1DK23L-9101",
+        "Dayton 352-9101"
       ],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Rolling Lobe Air Spring",
+      "ebay_brand": "Goodyear",
+      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
-          "1R12-103"
+          "1R12-103",
+          "9 10-19 P 315",
+          "AB1DK23L-9101",
+          "352-9101"
         ],
         "interchange": [
-          "W01-358-9101"
+          "W01-358-9101",
+          "ContiTech 64279",
+          "Automann AB1DK23L-9101",
+          "Dayton 352-9101"
         ],
         "vehicles": [],
         "vehicle_labels": [],
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398114466191",
+        "ebay_item_id": "920255109027",
         "type": "Rolling Lobe Air Spring",
         "brand": "Goodyear",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-        "ebay_category_id": "",
+        "ebay_category_id": "184893",
         "fetched": true,
         "fetch_title": "Goodyear 1R12-103 Rolling Lobe Air Spring Replaces W01-358-9101 OEM New Air Ride"
-      },
-      "vehicle_count_raw": 0,
-      "ebay_item_id": "398114466191",
-      "ebay_type": "Rolling Lobe Air Spring",
-      "ebay_brand": "Goodyear",
-      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-      "images": [
-        "../assets/pdp-gallery/D4ZN6XUVYQDDEAEE7WMZBY37/02.webp",
-        "../assets/pdp-gallery/D4ZN6XUVYQDDEAEE7WMZBY37/03.webp",
-        "../assets/pdp-gallery/D4ZN6XUVYQDDEAEE7WMZBY37/04.webp",
-        "../assets/pdp-gallery/D4ZN6XUVYQDDEAEE7WMZBY37/05.webp",
-        "../assets/pdp-gallery/D4ZN6XUVYQDDEAEE7WMZBY37/06.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "vehicles": []
+      }
     },
     {
-      "id": "EDGQUKVAWVX7M537BWG4FDPA",
+      "id": "5ZX4VYB6C7ADOC56OOUHFDA7",
       "name": "Goodyear 1R12-363 Rolling Lobe Air Spring Replaces W01-358-9320 New Air Ride",
       "price": 278.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b0853e35eead4f1b43056750b2fc0342c8cba17f/original.jpeg",
-      "url": "https://square.link/u/u9S4avw6",
+      "url": "https://square.link/u/gp0Om4U0",
       "category": "air-spring",
       "checkout": true,
-      "variation_id": "VOUO7XEXETF37JTVBG5T46DZ",
+      "variation_id": "BP3R36JPEG73C7ULBLWBMEDK",
+      "images": [
+        "../assets/pdp-gallery/5ZX4VYB6C7ADOC56OOUHFDA7/02.webp",
+        "../assets/pdp-gallery/5ZX4VYB6C7ADOC56OOUHFDA7/03.webp",
+        "../assets/pdp-gallery/5ZX4VYB6C7ADOC56OOUHFDA7/04.webp",
+        "../assets/pdp-gallery/5ZX4VYB6C7ADOC56OOUHFDA7/05.webp",
+        "../assets/pdp-gallery/5ZX4VYB6C7ADOC56OOUHFDA7/06.webp"
+      ],
+      "ebay_item_id": "920255114402",
+      "condition_id": "1500",
+      "stock": 2,
       "part_numbers": [
-        "1R12-363"
+        "1R12-363",
+        "9 10-21 P 360",
+        "AB1DK23N-9320",
+        "24520-01"
       ],
       "interchange": [
-        "W01-358-9320"
+        "W01-358-9320",
+        "ContiTech 64382",
+        "Automann AB1DK23N-9320",
+        "Reyco 24520-01"
       ],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Rolling Lobe Air Spring",
+      "ebay_brand": "Goodyear",
+      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
-          "1R12-363"
+          "1R12-363",
+          "9 10-21 P 360",
+          "AB1DK23N-9320",
+          "24520-01"
         ],
         "interchange": [
-          "W01-358-9320"
+          "W01-358-9320",
+          "ContiTech 64382",
+          "Automann AB1DK23N-9320",
+          "Reyco 24520-01"
         ],
         "vehicles": [],
         "vehicle_labels": [],
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398051021929",
+        "ebay_item_id": "920255114402",
         "type": "Rolling Lobe Air Spring",
         "brand": "Goodyear",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-        "ebay_category_id": "",
+        "ebay_category_id": "184893",
         "fetched": true,
         "fetch_title": "Goodyear 1R12-363 Rolling Lobe Air Spring Replaces W01-358-9320 New Air Ride"
-      },
-      "vehicle_count_raw": 0,
-      "ebay_item_id": "398051021929",
-      "ebay_type": "Rolling Lobe Air Spring",
-      "ebay_brand": "Goodyear",
-      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-      "images": [
-        "../assets/pdp-gallery/EDGQUKVAWVX7M537BWG4FDPA/02.webp",
-        "../assets/pdp-gallery/EDGQUKVAWVX7M537BWG4FDPA/03.webp",
-        "../assets/pdp-gallery/EDGQUKVAWVX7M537BWG4FDPA/04.webp",
-        "../assets/pdp-gallery/EDGQUKVAWVX7M537BWG4FDPA/05.webp",
-        "../assets/pdp-gallery/EDGQUKVAWVX7M537BWG4FDPA/06.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 2,
-      "vehicles": []
+      }
     },
     {
-      "id": "S4BE3QQTDYS7EDGCVVYMROID",
-      "name": "Goodyear 1R12-502 Rolling Lobe Air Spring Replaces W01-358-9921",
+      "id": "CMGLSZRUXRNMNVCMNZKXDPDP",
+      "name": "Goodyear 1R12-502 Rolling Lobe Air Spring Replaces W01-358-9921 ContiTech 64402",
       "price": 155.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/211a105fbc2571fc50cef4ae25c32d54b491c6a9/original.jpeg",
-      "url": "https://square.link/u/By2kB4ur",
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/36b4821707b7316bb50f38f5489b2fd652f2877c/original.jpeg",
+      "url": "https://square.link/u/j3YlLB2g",
       "category": "air-spring",
       "checkout": true,
-      "variation_id": "YVTCHGBRHE5UD7NAQMBD3FGD",
+      "variation_id": "E7G2DIODNIMBWFMDOIHAS6T7",
+      "images": [
+        "../assets/pdp-gallery/CMGLSZRUXRNMNVCMNZKXDPDP/02.webp",
+        "../assets/pdp-gallery/CMGLSZRUXRNMNVCMNZKXDPDP/03.webp",
+        "../assets/pdp-gallery/CMGLSZRUXRNMNVCMNZKXDPDP/04.webp",
+        "../assets/pdp-gallery/CMGLSZRUXRNMNVCMNZKXDPDP/05.webp"
+      ],
+      "ebay_item_id": "920255132977",
+      "condition_id": "1000",
+      "stock": 1,
       "part_numbers": [
         "1R12-502",
-        "9921"
+        "9 10-17.5 P 443",
+        "AB1DK23P-9921",
+        "90557117"
       ],
       "interchange": [
-        "W01-358-9921"
+        "W01-358-9921",
+        "Automann AB1DK23P-9921",
+        "SAF Holland 90557117",
+        "64402"
       ],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Rolling Lobe",
+      "ebay_brand": "Goodyear",
+      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
           "1R12-502",
-          "9921"
+          "9 10-17.5 P 443",
+          "AB1DK23P-9921",
+          "90557117"
         ],
         "interchange": [
-          "W01-358-9921"
+          "W01-358-9921",
+          "Automann AB1DK23P-9921",
+          "SAF Holland 90557117",
+          "64402"
         ],
         "vehicles": [],
         "vehicle_labels": [],
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398104793577",
-        "type": "Rolling Lobe Air Spring",
+        "ebay_item_id": "920255132977",
+        "type": "Rolling Lobe",
         "brand": "Goodyear",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-        "ebay_category_id": "",
+        "ebay_category_id": "184893",
         "fetched": true,
-        "fetch_title": "Goodyear 1R12-502 Rolling Lobe Air Spring Replaces W01-358-9921"
-      },
-      "vehicle_count_raw": 0,
-      "ebay_item_id": "398104793577",
-      "ebay_type": "Rolling Lobe Air Spring",
-      "ebay_brand": "Goodyear",
-      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-      "images": [
-        "../assets/pdp-gallery/S4BE3QQTDYS7EDGCVVYMROID/02.webp",
-        "../assets/pdp-gallery/S4BE3QQTDYS7EDGCVVYMROID/03.webp",
-        "../assets/pdp-gallery/S4BE3QQTDYS7EDGCVVYMROID/04.webp",
-        "../assets/pdp-gallery/S4BE3QQTDYS7EDGCVVYMROID/05.webp"
-      ],
-      "condition_id": "1000",
-      "stock": 1,
-      "vehicles": []
+        "fetch_title": "Goodyear 1R12-502 Rolling Lobe Air Spring Replaces W01-358-9921 ContiTech 64402"
+      }
     },
     {
-      "id": "M3Z2BJDH5EPFYABLLZPDUTWJ",
-      "name": "Goodyear 1R12-562 Rolling Lobe Air Spring Replaces W01-358-8197",
+      "id": "UUJIVXF7YHZPMSZ57RKFUNLX",
+      "name": "Goodyear 1R12-562 Rolling Lobe Air Spring Replaces W01-358-8197 ContiTech 68009",
       "price": 149.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4e6062b98898f70db38c9b64885ebbf97e8bab59/original.jpeg",
-      "url": "https://square.link/u/nFhv6qep",
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ba72a5ec6ebbdce654b741bf1bfe4e4f93ae0fee/original.jpeg",
+      "url": "https://square.link/u/zehNkFcN",
       "category": "air-spring",
       "checkout": true,
-      "variation_id": "YLBMDH4GQX5B5ZNC3SRTLAWJ",
+      "variation_id": "AIEM3P6ABVL7SDRKZEB3Q4QR",
+      "images": [
+        "../assets/pdp-gallery/UUJIVXF7YHZPMSZ57RKFUNLX/02.webp",
+        "../assets/pdp-gallery/UUJIVXF7YHZPMSZ57RKFUNLX/03.webp",
+        "../assets/pdp-gallery/UUJIVXF7YHZPMSZ57RKFUNLX/04.webp",
+        "../assets/pdp-gallery/UUJIVXF7YHZPMSZ57RKFUNLX/05.webp"
+      ],
+      "ebay_item_id": "920255144379",
+      "condition_id": "1000",
+      "stock": 1,
       "part_numbers": [
         "1R12-562",
-        "8197",
-        "90557230",
-        "3889-90557230"
+        "9 10-12 P 024",
+        "AB1DK23H-8197",
+        "90557230"
       ],
       "interchange": [
-        "W01-358-8197"
+        "W01-358-8197",
+        "Automann AB1DK23H-8197",
+        "SAF Holland 90557230",
+        "68009"
       ],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Rolling Lobe",
+      "ebay_brand": "Goodyear",
+      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
           "1R12-562",
-          "8197",
-          "90557230",
-          "3889-90557230"
+          "9 10-12 P 024",
+          "AB1DK23H-8197",
+          "90557230"
         ],
         "interchange": [
-          "W01-358-8197"
+          "W01-358-8197",
+          "Automann AB1DK23H-8197",
+          "SAF Holland 90557230",
+          "68009"
         ],
         "vehicles": [],
         "vehicle_labels": [],
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398104794071",
-        "type": "Rolling Lobe Air Spring",
+        "ebay_item_id": "920255144379",
+        "type": "Rolling Lobe",
         "brand": "Goodyear",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-        "ebay_category_id": "",
+        "ebay_category_id": "184893",
         "fetched": true,
-        "fetch_title": "Goodyear 1R12-562 Rolling Lobe Air Spring Replaces W01-358-8197"
-      },
-      "vehicle_count_raw": 0,
-      "ebay_item_id": "398104794071",
-      "ebay_type": "Rolling Lobe Air Spring",
-      "ebay_brand": "Goodyear",
-      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-      "images": [
-        "../assets/pdp-gallery/M3Z2BJDH5EPFYABLLZPDUTWJ/02.webp",
-        "../assets/pdp-gallery/M3Z2BJDH5EPFYABLLZPDUTWJ/03.webp",
-        "../assets/pdp-gallery/M3Z2BJDH5EPFYABLLZPDUTWJ/04.webp",
-        "../assets/pdp-gallery/M3Z2BJDH5EPFYABLLZPDUTWJ/05.webp"
-      ],
-      "condition_id": "1000",
-      "stock": 1,
-      "vehicles": []
+        "fetch_title": "Goodyear 1R12-562 Rolling Lobe Air Spring Replaces W01-358-8197 ContiTech 68009"
+      }
     },
     {
-      "id": "VT32GAYJXZR7RYOQVHVZHKS2",
+      "id": "YXZS76SIAX5WDF5OGHZUCL4N",
       "name": "Goodyear 1R13-152 Rolling Lobe Air Spring Replaces W01-358-8748 Air Spring",
       "price": 208.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dc3318246bbfb7a082ab3e97a8bc04cf5faf94f3/original.jpeg",
-      "url": "https://square.link/u/oy8TygJD",
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f16cea8f7fc408ec61c9eea0e8eb2ae8015ea7e5/original.jpeg",
+      "url": "https://square.link/u/qN2em0X2",
       "category": "air-spring",
       "checkout": true,
-      "variation_id": "HSLIKU6K4FKMLKL2MBPRODOE",
+      "variation_id": "XOIVGGAFE56WFM2NBBVQJIQX",
+      "images": [
+        "../assets/pdp-gallery/YXZS76SIAX5WDF5OGHZUCL4N/02.webp",
+        "../assets/pdp-gallery/YXZS76SIAX5WDF5OGHZUCL4N/03.webp",
+        "../assets/pdp-gallery/YXZS76SIAX5WDF5OGHZUCL4N/04.webp",
+        "../assets/pdp-gallery/YXZS76SIAX5WDF5OGHZUCL4N/05.webp"
+      ],
+      "ebay_item_id": "920255159676",
+      "condition_id": "1000",
+      "stock": 1,
       "part_numbers": [
         "1R13-152",
-        "8748",
-        "90557167",
-        "10 10-21 P570"
+        "10 10-21 P 570",
+        "AB1DK25C-8748",
+        "90557167"
       ],
       "interchange": [
         "W01-358-8748",
-        "W01-358-9241"
+        "ContiTech 64252",
+        "Automann AB1DK25C-8748",
+        "SAF Holland 90557167"
       ],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Rolling Lobe Air Spring",
+      "ebay_brand": "Goodyear",
+      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
           "1R13-152",
-          "8748",
-          "90557167",
-          "10 10-21 P570"
+          "10 10-21 P 570",
+          "AB1DK25C-8748",
+          "90557167"
         ],
         "interchange": [
           "W01-358-8748",
-          "W01-358-9241"
+          "ContiTech 64252",
+          "Automann AB1DK25C-8748",
+          "SAF Holland 90557167"
         ],
         "vehicles": [],
         "vehicle_labels": [],
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398104793065",
+        "ebay_item_id": "920255159676",
         "type": "Rolling Lobe Air Spring",
         "brand": "Goodyear",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-        "ebay_category_id": "",
+        "ebay_category_id": "184893",
         "fetched": true,
         "fetch_title": "Goodyear 1R13-152 Rolling Lobe Air Spring Replaces W01-358-8748 Air Spring"
-      },
-      "vehicle_count_raw": 0,
-      "ebay_item_id": "398104793065",
-      "ebay_type": "Rolling Lobe Air Spring",
-      "ebay_brand": "Goodyear",
-      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-      "images": [
-        "../assets/pdp-gallery/VT32GAYJXZR7RYOQVHVZHKS2/02.webp",
-        "../assets/pdp-gallery/VT32GAYJXZR7RYOQVHVZHKS2/03.webp",
-        "../assets/pdp-gallery/VT32GAYJXZR7RYOQVHVZHKS2/04.webp",
-        "../assets/pdp-gallery/VT32GAYJXZR7RYOQVHVZHKS2/05.webp"
-      ],
-      "condition_id": "1000",
-      "stock": 1,
-      "vehicles": []
+      }
     },
     {
-      "id": "V5NGDEKHEKPFMAHEISR3EENN",
-      "name": "Goodyear 1R14-030 Rolling Lobe Air Spring Firestone W01-358-9158",
+      "id": "HJ6AGXXGSMQZKDC3G656SLTS",
+      "name": "Goodyear 1R14-030 Rolling Lobe Air Spring Firestone W01-358-9158 ContiTech 64352",
       "price": 155.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f028f645ff1d2d7db2719d7b2d09d0a1e3585f5b/original.jpeg",
-      "url": "https://square.link/u/J1RXuYu1",
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8e13a84ff4374dee5abfb5cde28fd5b91d16c910/original.jpeg",
+      "url": "https://square.link/u/6xsBIOBI",
       "category": "air-spring",
       "checkout": true,
-      "variation_id": "Q4HN6GGFXDSHSCOQRYRS6JDJ",
+      "variation_id": "TAZHCFKX2ZP37P4JSODYPAH7",
+      "images": [
+        "../assets/pdp-gallery/HJ6AGXXGSMQZKDC3G656SLTS/02.webp",
+        "../assets/pdp-gallery/HJ6AGXXGSMQZKDC3G656SLTS/03.webp",
+        "../assets/pdp-gallery/HJ6AGXXGSMQZKDC3G656SLTS/04.webp",
+        "../assets/pdp-gallery/HJ6AGXXGSMQZKDC3G656SLTS/05.webp"
+      ],
+      "ebay_item_id": "920255170087",
+      "condition_id": "1000",
+      "stock": 1,
       "part_numbers": [
-        "1R14-030"
+        "1R14-030",
+        "11 10.5-21 A 318",
+        "AB1D28C-9158",
+        "S-2063"
       ],
       "interchange": [
         "W01-358-9158",
-        "W013589158",
-        "FIRESTONE 9158",
-        "64352",
-        "4811NP04"
+        "ContiTech 64352",
+        "Automann AB1D28C-9158",
+        "Hendrickson S-2063"
       ],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Rolling Lobe",
+      "ebay_brand": "Goodyear",
+      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
-          "1R14-030"
+          "1R14-030",
+          "11 10.5-21 A 318",
+          "AB1D28C-9158",
+          "S-2063"
         ],
         "interchange": [
           "W01-358-9158",
-          "W013589158",
-          "FIRESTONE 9158",
-          "64352",
-          "4811NP04"
+          "ContiTech 64352",
+          "Automann AB1D28C-9158",
+          "Hendrickson S-2063"
         ],
         "vehicles": [],
         "vehicle_labels": [],
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398114176521",
+        "ebay_item_id": "920255170087",
         "type": "Rolling Lobe",
         "brand": "Goodyear",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-        "ebay_category_id": "",
+        "ebay_category_id": "184893",
         "fetched": true,
-        "fetch_title": "Goodyear 1R14-030 Rolling Lobe Air Spring Firestone W01-358-9158"
-      },
-      "vehicle_count_raw": 0,
-      "ebay_item_id": "398114176521",
-      "ebay_type": "Rolling Lobe",
-      "ebay_brand": "Goodyear",
-      "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
-      "images": [
-        "../assets/pdp-gallery/V5NGDEKHEKPFMAHEISR3EENN/02.webp",
-        "../assets/pdp-gallery/V5NGDEKHEKPFMAHEISR3EENN/03.webp",
-        "../assets/pdp-gallery/V5NGDEKHEKPFMAHEISR3EENN/04.webp",
-        "../assets/pdp-gallery/V5NGDEKHEKPFMAHEISR3EENN/05.webp"
-      ],
-      "condition_id": "1000",
-      "stock": 1,
-      "vehicles": []
+        "fetch_title": "Goodyear 1R14-030 Rolling Lobe Air Spring Firestone W01-358-9158 ContiTech 64352"
+      }
     },
     {
       "id": "LNLXWYITGZSNJI77RVDIUSN3",
@@ -1819,7 +1909,7 @@
         "raw_compat_rows": 0,
         "source": "ebay_listing",
         "confidence": "high",
-        "ebay_item_id": "398186065292",
+        "ebay_item_id": "920255579379",
         "type": "Double Convoluted Air Spring",
         "brand": "Goodyear",
         "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -1828,7 +1918,7 @@
         "fetch_title": "Goodyear 2B9-229 Super-Cushion Air Spring Replaces W01-358-6897 New Air Ride"
       },
       "vehicle_count_raw": 0,
-      "ebay_item_id": "398186065292",
+      "ebay_item_id": "920255579379",
       "ebay_type": "Double Convoluted Air Spring",
       "ebay_brand": "Goodyear",
       "ebay_category": "eBay Motors:Parts & Accessories:Commercial Truck Parts:Suspension & Steering:Air Ride Suspension",
@@ -9548,127 +9638,6 @@
       ],
       "condition_id": "1000",
       "stock": 1
-    },
-    {
-      "id": "C3OSDGKYXCPLO6KFWBVDLNED",
-      "name": "Carlson H2118-2 Rear Drum Brake Self Adjuster Cable Ranger Mazda B4000 95-09",
-      "price": 12.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/37d643de42c000a3d325212b4df478297fea3f6c/original.jpeg",
-      "url": "https://square.link/u/YrkGi2i1",
-      "category": "brake",
-      "checkout": true,
-      "variation_id": "772NKSNGL36E4W6YERDDJRJO",
-      "part_numbers": [
-        "H2118-2"
-      ],
-      "vehicles": [
-        "1995\u20132009 Mazda B4000",
-        "2001 Ford F-100 Ranger",
-        "1995\u20132009 Ford Ranger",
-        "1995\u20132009 Mazda B2300",
-        "1998\u20132001 Mazda B2500",
-        "1995\u20132008 Mazda B3000"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "H2118-2"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 2001,
-            "year_to": 2001,
-            "make": "Ford",
-            "model": "F-100 Ranger",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1995,
-            "year_to": 2009,
-            "make": "Ford",
-            "model": "Ranger",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1995,
-            "year_to": 2009,
-            "make": "Mazda",
-            "model": "B2300",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1998,
-            "year_to": 2001,
-            "make": "Mazda",
-            "model": "B2500",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1995,
-            "year_to": 2008,
-            "make": "Mazda",
-            "model": "B3000",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1995,
-            "year_to": 2009,
-            "make": "Mazda",
-            "model": "B4000",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1995\u20132009 Mazda B4000",
-          "2001 Ford F-100 Ranger",
-          "1995\u20132009 Ford Ranger",
-          "1995\u20132009 Mazda B2300",
-          "1998\u20132001 Mazda B2500",
-          "1995\u20132008 Mazda B3000"
-        ],
-        "raw_compat_rows": 585,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "398095724726",
-        "type": "Drum Brake Self-Adjuster Cable",
-        "brand": "Carlson",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Carlson H2118-2 Rear Drum Brake Self Adjuster Cable Ranger Mazda B4000 95-09"
-      },
-      "vehicle_count_raw": 585,
-      "ebay_item_id": "398095724726",
-      "ebay_type": "Drum Brake Self-Adjuster Cable",
-      "ebay_brand": "Carlson",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
-      "images": [
-        "../assets/pdp-gallery/C3OSDGKYXCPLO6KFWBVDLNED/02.webp",
-        "../assets/pdp-gallery/C3OSDGKYXCPLO6KFWBVDLNED/03.webp"
-      ],
-      "condition_id": "1000",
-      "stock": 1,
-      "interchange": []
     },
     {
       "id": "EQC2EJRDXS3RBURQNXTELGBF",
@@ -29961,16 +29930,6 @@
       "category": "brake",
       "checkout": true,
       "variation_id": "46UFNR5ANUHN3WMJZEXWQROK",
-      "ebay_item_id": "920252266700",
-      "condition_id": "3000",
-      "stock": 1,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Microwave Control Panel Keypad Board",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Microwave Parts",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -29989,11 +29948,21 @@
         "fetched": true,
         "fetch_title": "Microwave Control Panel Keypad Board Assembly Stainless Steel Midea Replacement"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920252266700",
+      "ebay_type": "Microwave Control Panel Keypad Board",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Microwave Parts",
       "images": [
         "../assets/pdp-gallery/PHTWBLXK6UOCZA52WRL6QV46/02.webp",
         "../assets/pdp-gallery/PHTWBLXK6UOCZA52WRL6QV46/03.webp",
         "../assets/pdp-gallery/PHTWBLXK6UOCZA52WRL6QV46/04.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "XG2R5XT27N2LRQK74SBM2ROL",
@@ -37557,81 +37526,6 @@
       "condition_id": "1500",
       "stock": 1,
       "interchange": []
-    },
-    {
-      "id": "RQZ33TSVIESHZ5ZH2SF34Z4A",
-      "name": "FRAM FT1020 Transmission Filter Kit GM TH400 TH375 3L80 Turbo 400 Cork Gasket",
-      "price": 16.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d83f41a1ffe223d6e14b303638dd2d178393fe4d/original.jpeg",
-      "url": "https://square.link/u/njgiEAYR",
-      "category": "filters",
-      "checkout": true,
-      "variation_id": "HEONOVKXWJHUFBIIV67U57OG",
-      "part_numbers": [
-        "FT1020",
-        "M36031",
-        "FT1020A"
-      ],
-      "interchange": [
-        "6439022",
-        "6837428",
-        "6884270"
-      ],
-      "vehicles": [
-        "GM"
-      ],
-      "fitment_source": "ebay_listing+title",
-      "fitment_confidence": "medium",
-      "fitment": {
-        "part_numbers": [
-          "FT1020",
-          "M36031",
-          "FT1020A"
-        ],
-        "interchange": [
-          "6439022",
-          "6837428",
-          "6884270"
-        ],
-        "vehicles": [
-          {
-            "year_from": null,
-            "year_to": null,
-            "make": "GM",
-            "model": "",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "GM"
-        ],
-        "raw_compat_rows": 1,
-        "source": "ebay_listing+title",
-        "confidence": "medium",
-        "ebay_item_id": "920161194346",
-        "type": "Transmission Filter Kit",
-        "brand": "FRAM",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Transmission & Drivetrain:Transmission Filters",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "FRAM FT1020 Transmission Filter Kit GM TH400 TH375 3L80 Turbo 400 Cork Gasket"
-      },
-      "vehicle_count_raw": 1,
-      "ebay_item_id": "920161194346",
-      "ebay_type": "Transmission Filter Kit",
-      "ebay_brand": "FRAM",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Transmission & Drivetrain:Transmission Filters",
-      "images": [
-        "../assets/pdp-gallery/RQZ33TSVIESHZ5ZH2SF34Z4A/02.webp",
-        "../assets/pdp-gallery/RQZ33TSVIESHZ5ZH2SF34Z4A/03.webp",
-        "../assets/pdp-gallery/RQZ33TSVIESHZ5ZH2SF34Z4A/04.webp",
-        "../assets/pdp-gallery/RQZ33TSVIESHZ5ZH2SF34Z4A/05.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1
     },
     {
       "id": "AVEXS2GMD44CNQFQ3TXKIYNV",
@@ -138674,16 +138568,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "25425L2BF4LCF7OG7P6S3QIS",
-      "ebay_item_id": "920252303050",
-      "condition_id": "3000",
-      "stock": 3,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Circular Saw Blade",
-      "ebay_brand": "A-Blade",
-      "ebay_category": "Home & Garden:Tools & Workshop Equipment:Power Tool & Air Tool Accessories:Saw Blades:Circular Saw Blades",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -138702,11 +138586,21 @@
         "fetched": true,
         "fetch_title": "Carbide Saw Blade Steel Blank Knife Making Viking Axe Forge Project Scrap Art"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920252303050",
+      "ebay_type": "Circular Saw Blade",
+      "ebay_brand": "A-Blade",
+      "ebay_category": "Home & Garden:Tools & Workshop Equipment:Power Tool & Air Tool Accessories:Saw Blades:Circular Saw Blades",
       "images": [
         "../assets/pdp-gallery/3B5IQ3KT5A3GK7SWK2TJGGXB/02.webp",
         "../assets/pdp-gallery/3B5IQ3KT5A3GK7SWK2TJGGXB/03.webp",
         "../assets/pdp-gallery/3B5IQ3KT5A3GK7SWK2TJGGXB/04.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 3,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "2LN22LKUSIWBSLJZ44RSVLNY",
@@ -142536,18 +142430,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "COKJAHUUOU2NZT4GI5FDQ6OX",
-      "ebay_item_id": "920252246880",
-      "condition_id": "7000",
-      "stock": 1,
       "part_numbers": [
         "PS2"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Keyboard",
-      "ebay_brand": "Dell",
-      "ebay_category": "Computers/Tablets & Networking:Keyboards, Mice & Pointers:Keyboards & Keypads",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -142568,13 +142453,22 @@
         "fetched": true,
         "fetch_title": "Dell SK-6000 Ergonomic PS/2 Computer Keyboard Dirty Needs Cleaning For Parts"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920252246880",
+      "ebay_type": "Keyboard",
+      "ebay_brand": "Dell",
+      "ebay_category": "Computers/Tablets & Networking:Keyboards, Mice & Pointers:Keyboards & Keypads",
       "images": [
         "../assets/pdp-gallery/64R6MLGQAJA6AZALDEI6H22M/02.webp",
         "../assets/pdp-gallery/64R6MLGQAJA6AZALDEI6H22M/03.webp",
         "../assets/pdp-gallery/64R6MLGQAJA6AZALDEI6H22M/04.webp",
         "../assets/pdp-gallery/64R6MLGQAJA6AZALDEI6H22M/05.webp",
         "../assets/pdp-gallery/64R6MLGQAJA6AZALDEI6H22M/06.webp"
-      ]
+      ],
+      "condition_id": "7000",
+      "stock": 1,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "ZQRXEUPUTPUX5JK75WDYFFTO",
@@ -170759,58 +170653,6 @@
       "vehicles": []
     },
     {
-      "id": "2SPAX2XY7CUMJG63VFTZRCKL",
-      "name": "John Deere AM134770 Spicer 4360-212 5 Speed Transaxle LA100 LA105 D100 L100",
-      "price": 294.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8710c6cd39e3aeb2dec13fd45ee94e6d79fc130b/original.jpeg",
-      "url": "https://square.link/u/PNDeYBBw",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "U7POH7CIV2MBS7465IQ7F7TB",
-      "part_numbers": [
-        "AM134770",
-        "4360-212 CH"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "AM134770",
-          "4360-212 CH"
-        ],
-        "interchange": [],
-        "vehicles": [],
-        "vehicle_labels": [],
-        "raw_compat_rows": 0,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "920248833422",
-        "type": "Transaxle",
-        "brand": "John Deere",
-        "ebay_category": "Home & Garden:Yard, Garden & Outdoor Living:Lawn Mowers, Parts & Accessories:Lawn Mower Parts",
-        "ebay_category_id": "260923",
-        "fetched": true,
-        "fetch_title": "John Deere AM134770 Spicer 4360-212 5 Speed Transaxle LA100 LA105 D100 L100"
-      },
-      "vehicle_count_raw": 0,
-      "ebay_item_id": "920248833422",
-      "ebay_type": "Transaxle",
-      "ebay_brand": "John Deere",
-      "ebay_category": "Home & Garden:Yard, Garden & Outdoor Living:Lawn Mowers, Parts & Accessories:Lawn Mower Parts",
-      "images": [
-        "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/02.webp",
-        "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/03.webp",
-        "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/04.webp",
-        "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/05.webp",
-        "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/06.webp",
-        "../assets/pdp-gallery/2SPAX2XY7CUMJG63VFTZRCKL/07.webp"
-      ],
-      "condition_id": "3000",
-      "stock": 1,
-      "interchange": [],
-      "vehicles": []
-    },
-    {
       "id": "DH5EMRQAC65KWELKEBABDZAM",
       "name": "John Deere GX21577 Deck Belt Guide Rods Set 0100A L100 LA100 GX20212 Used",
       "price": 17.99,
@@ -177737,18 +177579,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "UWLJKXE4QR5URSXQZJEY6Z36",
-      "ebay_item_id": "920252316247",
-      "condition_id": "3000",
-      "stock": 1,
       "part_numbers": [
         "25092285221"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Microwave Door Latch / Interlock Switch Assembly",
-      "ebay_brand": "Does Not Apply",
-      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Microwave Parts",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -177769,11 +177602,20 @@
         "fetched": true,
         "fetch_title": "Microwave Door Latch Interlock Switch Assembly 25092285221 A28L Replacement Part"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920252316247",
+      "ebay_type": "Microwave Door Latch / Interlock Switch Assembly",
+      "ebay_brand": "Does Not Apply",
+      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Microwave Parts",
       "images": [
         "../assets/pdp-gallery/BJ6HUE5YTS5WOA7TW46CLUU4/02.webp",
         "../assets/pdp-gallery/BJ6HUE5YTS5WOA7TW46CLUU4/03.webp",
         "../assets/pdp-gallery/BJ6HUE5YTS5WOA7TW46CLUU4/04.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "MIFB56DLYBOKQSVCPZC6E5DD",
@@ -187347,16 +187189,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "JR3QFR34Y5IZFNTEZDLGOQMO",
-      "ebay_item_id": "920252158695",
-      "condition_id": "3000",
-      "stock": 1,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Motorcycle License Plate",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Collectibles:Transportation:Automobilia:License Plates:US: Pennsylvania",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -187375,11 +187207,21 @@
         "fetched": true,
         "fetch_title": "Pennsylvania Motorcycle License Plate 1LG50 PA MC Tag Collector Display Decor"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920252158695",
+      "ebay_type": "Motorcycle License Plate",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Collectibles:Transportation:Automobilia:License Plates:US: Pennsylvania",
       "images": [
         "../assets/pdp-gallery/FBY465SJLJWHEABCINAJNG7U/02.webp",
         "../assets/pdp-gallery/FBY465SJLJWHEABCINAJNG7U/03.webp",
         "../assets/pdp-gallery/FBY465SJLJWHEABCINAJNG7U/04.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "U2GH7LFOMJ2TE5P3DFMR62CS",
@@ -190696,16 +190538,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "FYSL4CRQEN3FA4KKPQWCT6LG",
-      "ebay_item_id": "920252283805",
-      "condition_id": "5000",
-      "stock": 1,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Software CD-ROM",
-      "ebay_brand": "Ray Dream",
-      "ebay_category": "Computers/Tablets & Networking:Software:Other Computer Software",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -190724,10 +190556,20 @@
         "fetched": true,
         "fetch_title": "Ray Dream Studio Macintosh Version CD-ROM 1995 3D Graphics Software Disc CDRAYD1"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920252283805",
+      "ebay_type": "Software CD-ROM",
+      "ebay_brand": "Ray Dream",
+      "ebay_category": "Computers/Tablets & Networking:Software:Other Computer Software",
       "images": [
         "../assets/pdp-gallery/7KRWOPYLC4JQDEV3NI7X7EFX/02.webp",
         "../assets/pdp-gallery/7KRWOPYLC4JQDEV3NI7X7EFX/03.webp"
-      ]
+      ],
+      "condition_id": "5000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "R66AU7TEHXJK6T7KRNML6HUM",
@@ -198170,369 +198012,6 @@
       "interchange": []
     },
     {
-      "id": "TABW3P75HRH3BGL2RG24N4CR",
-      "name": "Standard PS-241 Oil Pressure Sender 85-88 Buick Century Skyhawk Pontiac 6000 GM",
-      "price": 49.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/57e0073da96f563d2682df3764a69d4eb7ab9243/original.jpeg",
-      "url": "https://square.link/u/FpF1cFj5",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "3UNURRYWIZLH2KZ5Z3LMZH7T",
-      "part_numbers": [
-        "PS-241"
-      ],
-      "vehicles": [
-        "1985\u20131988 Buick Century",
-        "1982\u20131986 Buick Skyhawk",
-        "1982\u20131991 Pontiac 6000",
-        "1986 Buick Electra",
-        "1986 Buick LeSabre",
-        "1984\u20131986 Buick Skylark",
-        "1986 Buick Somerset",
-        "1985 Buick Somerset Regal",
-        "1985\u20131988 Chevrolet Astro",
-        "1984\u20131986 Chevrolet Camaro",
-        "1988 Chevrolet Celebrity",
-        "1983 Chevrolet Citation",
-        "1984\u20131985 Chevrolet Citation II",
-        "1985 Chevrolet S10",
-        "1985\u20131988 GMC Safari",
-        "1986 Oldsmobile 98",
-        "1985\u20131986 Oldsmobile Calais",
-        "1984\u20131990 Oldsmobile Cutlass Ciera",
-        "1986 Oldsmobile Delta 88",
-        "1982\u20131986 Oldsmobile Firenza",
-        "1984 Oldsmobile Omega",
-        "1985\u20131988 Pontiac Fiero",
-        "1985\u20131986 Pontiac Grand Am",
-        "1982\u20131983 Pontiac J2000",
-        "1983\u20131984 Pontiac Phoenix",
-        "1986 Pontiac Sunbird"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "PS-241"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 1985,
-            "year_to": 1988,
-            "make": "Buick",
-            "model": "Century",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1986,
-            "year_to": 1986,
-            "make": "Buick",
-            "model": "Electra",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1986,
-            "year_to": 1986,
-            "make": "Buick",
-            "model": "LeSabre",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1982,
-            "year_to": 1986,
-            "make": "Buick",
-            "model": "Skyhawk",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1984,
-            "year_to": 1986,
-            "make": "Buick",
-            "model": "Skylark",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1986,
-            "year_to": 1986,
-            "make": "Buick",
-            "model": "Somerset",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1985,
-            "year_to": 1985,
-            "make": "Buick",
-            "model": "Somerset Regal",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1985,
-            "year_to": 1988,
-            "make": "Chevrolet",
-            "model": "Astro",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1984,
-            "year_to": 1986,
-            "make": "Chevrolet",
-            "model": "Camaro",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1988,
-            "year_to": 1988,
-            "make": "Chevrolet",
-            "model": "Celebrity",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1983,
-            "year_to": 1983,
-            "make": "Chevrolet",
-            "model": "Citation",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1984,
-            "year_to": 1985,
-            "make": "Chevrolet",
-            "model": "Citation II",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1985,
-            "year_to": 1985,
-            "make": "Chevrolet",
-            "model": "S10",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1985,
-            "year_to": 1988,
-            "make": "GMC",
-            "model": "Safari",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1986,
-            "year_to": 1986,
-            "make": "Oldsmobile",
-            "model": "98",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1985,
-            "year_to": 1986,
-            "make": "Oldsmobile",
-            "model": "Calais",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1984,
-            "year_to": 1990,
-            "make": "Oldsmobile",
-            "model": "Cutlass Ciera",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1986,
-            "year_to": 1986,
-            "make": "Oldsmobile",
-            "model": "Delta 88",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1982,
-            "year_to": 1986,
-            "make": "Oldsmobile",
-            "model": "Firenza",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1984,
-            "year_to": 1984,
-            "make": "Oldsmobile",
-            "model": "Omega",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1982,
-            "year_to": 1991,
-            "make": "Pontiac",
-            "model": "6000",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1985,
-            "year_to": 1988,
-            "make": "Pontiac",
-            "model": "Fiero",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1985,
-            "year_to": 1986,
-            "make": "Pontiac",
-            "model": "Grand Am",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1982,
-            "year_to": 1983,
-            "make": "Pontiac",
-            "model": "J2000",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1983,
-            "year_to": 1984,
-            "make": "Pontiac",
-            "model": "Phoenix",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1986,
-            "year_to": 1986,
-            "make": "Pontiac",
-            "model": "Sunbird",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1985\u20131988 Buick Century",
-          "1982\u20131986 Buick Skyhawk",
-          "1982\u20131991 Pontiac 6000",
-          "1986 Buick Electra",
-          "1986 Buick LeSabre",
-          "1984\u20131986 Buick Skylark",
-          "1986 Buick Somerset",
-          "1985 Buick Somerset Regal",
-          "1985\u20131988 Chevrolet Astro",
-          "1984\u20131986 Chevrolet Camaro",
-          "1988 Chevrolet Celebrity",
-          "1983 Chevrolet Citation",
-          "1984\u20131985 Chevrolet Citation II",
-          "1985 Chevrolet S10",
-          "1985\u20131988 GMC Safari",
-          "1986 Oldsmobile 98",
-          "1985\u20131986 Oldsmobile Calais",
-          "1984\u20131990 Oldsmobile Cutlass Ciera",
-          "1986 Oldsmobile Delta 88",
-          "1982\u20131986 Oldsmobile Firenza",
-          "1984 Oldsmobile Omega",
-          "1985\u20131988 Pontiac Fiero",
-          "1985\u20131986 Pontiac Grand Am",
-          "1982\u20131983 Pontiac J2000",
-          "1983\u20131984 Pontiac Phoenix",
-          "1986 Pontiac Sunbird"
-        ],
-        "raw_compat_rows": 857,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "398347611174",
-        "type": "Oil Pressure Sender",
-        "brand": "Standard",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Engine Sensors & Switches",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Standard PS-241 Oil Pressure Sender 85-88 Buick Century Skyhawk Pontiac 6000 GM"
-      },
-      "vehicle_count_raw": 857,
-      "ebay_item_id": "398347611174",
-      "ebay_type": "Oil Pressure Sender",
-      "ebay_brand": "Standard",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Engine Sensors & Switches",
-      "images": [
-        "../assets/pdp-gallery/TABW3P75HRH3BGL2RG24N4CR/02.webp",
-        "../assets/pdp-gallery/TABW3P75HRH3BGL2RG24N4CR/03.webp",
-        "../assets/pdp-gallery/TABW3P75HRH3BGL2RG24N4CR/04.webp",
-        "../assets/pdp-gallery/TABW3P75HRH3BGL2RG24N4CR/05.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
-    },
-    {
       "id": "JUNEZU226QQCQRO6DAAWK2AQ",
       "name": "Standard PS-245 Oil Pressure Sender 89-90 Buick LeSabre Electra Chevy 1500",
       "price": 36.99,
@@ -204831,6 +204310,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "HRNVWTMQ6HK7GGZ3WRSDQMGZ",
+      "vehicles": [
+        "Subaru"
+      ],
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
       "fitment": {
@@ -204875,10 +204357,7 @@
       "condition_id": "1500",
       "stock": 1,
       "part_numbers": [],
-      "interchange": [],
-      "vehicles": [
-        "Subaru"
-      ]
+      "interchange": []
     },
     {
       "id": "DWS3RDJ7XVKWRKBHES4Z2CJE",
@@ -204986,16 +204465,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "RCFOSSTKMVVSVQOSGRGWS2HC",
-      "ebay_item_id": "920252236507",
-      "condition_id": "5000",
-      "stock": 1,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "PC Game",
-      "ebay_brand": "Square Enix",
-      "ebay_category": "Video Games & Consoles:Video Games",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -205014,13 +204483,23 @@
         "fetched": true,
         "fetch_title": "Supreme Commander 2 PC Game Square Enix 2010 DVD-ROM Real-Time Strategy RTS"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920252236507",
+      "ebay_type": "PC Game",
+      "ebay_brand": "Square Enix",
+      "ebay_category": "Video Games & Consoles:Video Games",
       "images": [
         "../assets/pdp-gallery/QYOQSSBHBIELD2HN75YVDRZW/02.webp",
         "../assets/pdp-gallery/QYOQSSBHBIELD2HN75YVDRZW/03.webp",
         "../assets/pdp-gallery/QYOQSSBHBIELD2HN75YVDRZW/04.webp",
         "../assets/pdp-gallery/QYOQSSBHBIELD2HN75YVDRZW/05.webp",
         "../assets/pdp-gallery/QYOQSSBHBIELD2HN75YVDRZW/06.webp"
-      ]
+      ],
+      "condition_id": "5000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "FDTFBE5XNBXOZAYMWWTYKZAH",
@@ -211032,18 +210511,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "JTZ6WUO46A2AHRYQUN4RHMMT",
-      "ebay_item_id": "920252170019",
-      "condition_id": "3000",
-      "stock": 1,
       "part_numbers": [
         "2M392J"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Microwave Magnetron",
-      "ebay_brand": "Witol",
-      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Microwave Parts",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -211064,13 +210534,22 @@
         "fetched": true,
         "fetch_title": "Witol 2M392J Microwave Oven Magnetron 1100W 120V Magic Chef HMM1611ST Part"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920252170019",
+      "ebay_type": "Microwave Magnetron",
+      "ebay_brand": "Witol",
+      "ebay_category": "Home & Garden:Kitchen, Dining & Bar:Small Kitchen Appliances:Microwave Parts",
       "images": [
         "../assets/pdp-gallery/K4NK4E4UDFG2JX7XZ4M7DBHM/02.webp",
         "../assets/pdp-gallery/K4NK4E4UDFG2JX7XZ4M7DBHM/03.webp",
         "../assets/pdp-gallery/K4NK4E4UDFG2JX7XZ4M7DBHM/04.webp",
         "../assets/pdp-gallery/K4NK4E4UDFG2JX7XZ4M7DBHM/05.webp",
         "../assets/pdp-gallery/K4NK4E4UDFG2JX7XZ4M7DBHM/06.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "7KSG56AFIXHN5EVGZKK2RSVB",
@@ -211115,5 +210594,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-14T14:34:48Z"
+  "fitment_built": "2026-12-15T14:34:18Z"
 }
