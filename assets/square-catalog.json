@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-19T14:34:55Z",
+  "updated": "2026-12-20T14:34:10Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1308,
+  "count": 1305,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -3691,8 +3691,8 @@
         "MKD510"
       ],
       "vehicles": [
-        "1991\u20131993 Nissan NX",
-        "1991\u20131994 Nissan Sentra"
+        "1991\u20131994 Nissan Sentra",
+        "1991\u20131993 Nissan NX"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -3727,8 +3727,8 @@
           }
         ],
         "vehicle_labels": [
-          "1991\u20131993 Nissan NX",
-          "1991\u20131994 Nissan Sentra"
+          "1991\u20131994 Nissan Sentra",
+          "1991\u20131993 Nissan NX"
         ],
         "raw_compat_rows": 47,
         "source": "ebay_listing",
@@ -3769,9 +3769,9 @@
       ],
       "vehicles": [
         "1991\u20132003 Ford Escort",
-        "1992\u20131995 Mazda MX-3",
         "1990\u20131997 Mazda Protege",
-        "1991\u20131999 Mercury Tracer"
+        "1991\u20131999 Mercury Tracer",
+        "1992\u20131995 Mazda MX-3"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -3824,9 +3824,9 @@
         ],
         "vehicle_labels": [
           "1991\u20132003 Ford Escort",
-          "1992\u20131995 Mazda MX-3",
           "1990\u20131997 Mazda Protege",
-          "1991\u20131999 Mercury Tracer"
+          "1991\u20131999 Mercury Tracer",
+          "1992\u20131995 Mazda MX-3"
         ],
         "raw_compat_rows": 185,
         "source": "ebay_listing",
@@ -4674,9 +4674,9 @@
         "13364"
       ],
       "vehicles": [
-        "2007\u20132012 Hyundai Elantra",
         "1999\u20132008 Hyundai Sonata",
         "2006\u20132009 Hyundai Azera",
+        "2007\u20132012 Hyundai Elantra",
         "2001\u20132006 Hyundai Santa Fe",
         "2005\u20132009 Hyundai Tucson",
         "2001 Hyundai XG300",
@@ -4795,9 +4795,9 @@
           }
         ],
         "vehicle_labels": [
-          "2007\u20132012 Hyundai Elantra",
           "1999\u20132008 Hyundai Sonata",
           "2006\u20132009 Hyundai Azera",
+          "2007\u20132012 Hyundai Elantra",
           "2001\u20132006 Hyundai Santa Fe",
           "2005\u20132009 Hyundai Tucson",
           "2001 Hyundai XG300",
@@ -5912,144 +5912,6 @@
       "stock": 1
     },
     {
-      "id": "KN7R2NFJUHA6U6BNO2WTN7EU",
-      "name": "Carlson 14133 Rear Disc Brake Caliper Guide Pin Kit Toyota Camry 2000-2006",
-      "price": 12.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/1c8cc734222b5dcfbb3a464d214f76f68ab82365/original.jpeg",
-      "url": "https://square.link/u/09M9ArKU",
-      "category": "brake",
-      "checkout": true,
-      "variation_id": "KB25SKFSCY3Y6IH43QPEJ35R",
-      "part_numbers": [
-        "14133"
-      ],
-      "interchange": [
-        "H14977"
-      ],
-      "vehicles": [
-        "2000\u20132008 Toyota Camry",
-        "2004\u20132006 Lexus RX330",
-        "2007\u20132009 Lexus RX350",
-        "2006\u20132008 Lexus RX400h",
-        "2000\u20132007 Toyota Avalon",
-        "2004\u20132008 Toyota Highlander",
-        "2001\u20132008 Toyota Solara"
-      ],
-      "fitment_source": "ebay_listing+carlson_specs",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "14133"
-        ],
-        "interchange": [
-          "H14977"
-        ],
-        "vehicles": [
-          {
-            "year_from": 2004,
-            "year_to": 2006,
-            "make": "Lexus",
-            "model": "RX330",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2007,
-            "year_to": 2009,
-            "make": "Lexus",
-            "model": "RX350",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2006,
-            "year_to": 2008,
-            "make": "Lexus",
-            "model": "RX400h",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2000,
-            "year_to": 2007,
-            "make": "Toyota",
-            "model": "Avalon",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2000,
-            "year_to": 2008,
-            "make": "Toyota",
-            "model": "Camry",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2004,
-            "year_to": 2008,
-            "make": "Toyota",
-            "model": "Highlander",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2001,
-            "year_to": 2008,
-            "make": "Toyota",
-            "model": "Solara",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "2000\u20132008 Toyota Camry",
-          "2004\u20132006 Lexus RX330",
-          "2007\u20132009 Lexus RX350",
-          "2006\u20132008 Lexus RX400h",
-          "2000\u20132007 Toyota Avalon",
-          "2004\u20132008 Toyota Highlander",
-          "2001\u20132008 Toyota Solara"
-        ],
-        "raw_compat_rows": 14,
-        "source": "ebay_listing+carlson_specs",
-        "confidence": "high",
-        "ebay_item_id": "920263569182",
-        "type": "Caliper Guide Pin",
-        "brand": "Carlson",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Carlson 14133 Rear Disc Brake Caliper Guide Pin Kit Toyota Camry 2000-2006"
-      },
-      "vehicle_count_raw": 14,
-      "ebay_item_id": "920263569182",
-      "ebay_type": "Caliper Guide Pin",
-      "ebay_brand": "Carlson",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
-      "images": [
-        "../assets/pdp-gallery/KN7R2NFJUHA6U6BNO2WTN7EU/02.webp",
-        "../assets/pdp-gallery/KN7R2NFJUHA6U6BNO2WTN7EU/03.webp",
-        "../assets/pdp-gallery/KN7R2NFJUHA6U6BNO2WTN7EU/04.webp"
-      ],
-      "condition_id": "1000",
-      "stock": 1
-    },
-    {
       "id": "DZNQEVC74YL2E6SWJ3FYFLFL",
       "name": "Carlson 14142 Disc Brake Caliper Guide Pin Kit Kia Sportage 1998-2002 Hardware",
       "price": 19.99,
@@ -6587,10 +6449,10 @@
         "HW17354"
       ],
       "vehicles": [
-        "1992\u20132008 Hyundai Elantra",
         "2007\u20132009 Kia Spectra",
         "2004\u20132006 Dodge Verna",
         "2003\u20132005 Hyundai Accent",
+        "1992\u20132008 Hyundai Elantra",
         "1997\u20131999 Hyundai Tiburon",
         "2008 Kia Spectra5"
       ],
@@ -6666,10 +6528,10 @@
           }
         ],
         "vehicle_labels": [
-          "1992\u20132008 Hyundai Elantra",
           "2007\u20132009 Kia Spectra",
           "2004\u20132006 Dodge Verna",
           "2003\u20132005 Hyundai Accent",
+          "1992\u20132008 Hyundai Elantra",
           "1997\u20131999 Hyundai Tiburon",
           "2008 Kia Spectra5"
         ],
@@ -8343,7 +8205,6 @@
       ],
       "vehicles": [
         "1964\u20131970 Dodge A100",
-        "1980\u20131989 Plymouth Gran Fury",
         "1975\u20131983 Chrysler Cordoba",
         "1983\u20131989 Chrysler Fifth Avenue",
         "1981\u20131983 Chrysler Imperial",
@@ -8380,6 +8241,7 @@
         "1970\u20131974 Plymouth Cuda",
         "1970\u20131976 Plymouth Duster",
         "1975\u20131978 Plymouth Fury",
+        "1980\u20131989 Plymouth Gran Fury",
         "1975 Plymouth PB100",
         "1974 Plymouth PB100 Van",
         "1975\u20131980 Plymouth PB200",
@@ -8838,7 +8700,6 @@
         ],
         "vehicle_labels": [
           "1964\u20131970 Dodge A100",
-          "1980\u20131989 Plymouth Gran Fury",
           "1975\u20131983 Chrysler Cordoba",
           "1983\u20131989 Chrysler Fifth Avenue",
           "1981\u20131983 Chrysler Imperial",
@@ -8875,6 +8736,7 @@
           "1970\u20131974 Plymouth Cuda",
           "1970\u20131976 Plymouth Duster",
           "1975\u20131978 Plymouth Fury",
+          "1980\u20131989 Plymouth Gran Fury",
           "1975 Plymouth PB100",
           "1974 Plymouth PB100 Van",
           "1975\u20131980 Plymouth PB200",
@@ -9205,8 +9067,6 @@
         "HW2114"
       ],
       "vehicles": [
-        "1970\u20131976 Dodge Coronet",
-        "1970\u20131978 Dodge Monaco",
         "1970\u20131971 Chrysler 300",
         "1975\u20131980 Chrysler Cordoba",
         "1983\u20131989 Chrysler Fifth Avenue",
@@ -9225,6 +9085,7 @@
         "1991\u20131994 Dodge Caravan",
         "1970\u20131972 Dodge Challenger",
         "1969\u20131978 Dodge Charger",
+        "1970\u20131976 Dodge Coronet",
         "1969\u20131974 Dodge D100 Pickup",
         "2000\u20132004 Dodge Dakota",
         "1977\u20131989 Dodge Diplomat",
@@ -9232,6 +9093,7 @@
         "1992\u20131995 Dodge Grand Caravan",
         "1978\u20131979 Dodge Magnum",
         "1980\u20131982 Dodge Mirada",
+        "1970\u20131978 Dodge Monaco",
         "1969\u20131973 Dodge Polara"
       ],
       "fitment_source": "ebay_listing+carlson_specs",
@@ -9526,8 +9388,6 @@
           }
         ],
         "vehicle_labels": [
-          "1970\u20131976 Dodge Coronet",
-          "1970\u20131978 Dodge Monaco",
           "1970\u20131971 Chrysler 300",
           "1975\u20131980 Chrysler Cordoba",
           "1983\u20131989 Chrysler Fifth Avenue",
@@ -9546,6 +9406,7 @@
           "1991\u20131994 Dodge Caravan",
           "1970\u20131972 Dodge Challenger",
           "1969\u20131978 Dodge Charger",
+          "1970\u20131976 Dodge Coronet",
           "1969\u20131974 Dodge D100 Pickup",
           "2000\u20132004 Dodge Dakota",
           "1977\u20131989 Dodge Diplomat",
@@ -9553,6 +9414,7 @@
           "1992\u20131995 Dodge Grand Caravan",
           "1978\u20131979 Dodge Magnum",
           "1980\u20131982 Dodge Mirada",
+          "1970\u20131978 Dodge Monaco",
           "1969\u20131973 Dodge Polara"
         ],
         "raw_compat_rows": 3001,
@@ -11489,7 +11351,6 @@
       "vehicles": [
         "1992\u20131994 Chevrolet Blazer",
         "1988\u20131999 Chevrolet C1500",
-        "1992\u20131994 Chevrolet K1500 Suburban",
         "1992\u20131999 Chevrolet C1500 Suburban",
         "1988\u20131999 Chevrolet K1500",
         "1996\u20131999 Chevrolet Suburban 1500",
@@ -11501,7 +11362,7 @@
         "1992\u20131999 GMC K1500 Suburban",
         "1992\u20131999 GMC Yukon"
       ],
-      "fitment_source": "ebay_listing+carlson_specs+title",
+      "fitment_source": "ebay_listing+carlson_specs",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -11549,16 +11410,6 @@
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1992,
-            "year_to": 1994,
-            "make": "Chevrolet",
-            "model": "K1500 Suburban",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
             "trim_count": null
           },
           {
@@ -11645,7 +11496,6 @@
         "vehicle_labels": [
           "1992\u20131994 Chevrolet Blazer",
           "1988\u20131999 Chevrolet C1500",
-          "1992\u20131994 Chevrolet K1500 Suburban",
           "1992\u20131999 Chevrolet C1500 Suburban",
           "1988\u20131999 Chevrolet K1500",
           "1996\u20131999 Chevrolet Suburban 1500",
@@ -11658,7 +11508,7 @@
           "1992\u20131999 GMC Yukon"
         ],
         "raw_compat_rows": 25,
-        "source": "ebay_listing+carlson_specs+title",
+        "source": "ebay_listing+carlson_specs",
         "confidence": "high",
         "ebay_item_id": "920263706210",
         "type": "Brake Hardware",
@@ -12256,10 +12106,10 @@
       ],
       "vehicles": [
         "1996\u20132007 Dodge Caravan",
-        "1996\u20132006 Dodge Grand Caravan",
         "1996\u20132000 Chrysler Grand Voyager",
         "1996\u20132007 Chrysler Town & Country",
         "1996\u20132007 Chrysler Voyager",
+        "1996\u20132006 Dodge Grand Caravan",
         "1996\u20132000 Plymouth Grand Voyager",
         "1996\u20132000 Plymouth Voyager"
       ],
@@ -12346,10 +12196,10 @@
         ],
         "vehicle_labels": [
           "1996\u20132007 Dodge Caravan",
-          "1996\u20132006 Dodge Grand Caravan",
           "1996\u20132000 Chrysler Grand Voyager",
           "1996\u20132007 Chrysler Town & Country",
           "1996\u20132007 Chrysler Voyager",
+          "1996\u20132006 Dodge Grand Caravan",
           "1996\u20132000 Plymouth Grand Voyager",
           "1996\u20132000 Plymouth Voyager"
         ],
@@ -14711,7 +14561,6 @@
       "vehicles": [
         "1988\u20132002 Chevrolet Astro",
         "1988\u20132002 Chevrolet C1500",
-        "1992\u20131999 Chevrolet K1500 Suburban",
         "1995\u20132000 Chevrolet C35",
         "2000 Chevrolet C3500HD",
         "1995\u20131999 Chevrolet Silverado",
@@ -14784,16 +14633,6 @@
             "notes": "",
             "source": "ebay_compat",
             "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1992,
-            "year_to": 1999,
-            "make": "Chevrolet",
-            "model": "K1500 Suburban",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
             "trim_count": null
           },
           {
@@ -15010,7 +14849,6 @@
         "vehicle_labels": [
           "1988\u20132002 Chevrolet Astro",
           "1988\u20132002 Chevrolet C1500",
-          "1992\u20131999 Chevrolet K1500 Suburban",
           "1995\u20132000 Chevrolet C35",
           "2000 Chevrolet C3500HD",
           "1995\u20131999 Chevrolet Silverado",
@@ -16873,8 +16711,8 @@
         "118.61017"
       ],
       "vehicles": [
-        "2011\u20132017 Chevrolet Caprice",
         "1998\u20132002 Chevrolet Camaro",
+        "2011\u20132017 Chevrolet Caprice",
         "1998\u20132003 Chevrolet Malibu",
         "2014 Chevrolet SS",
         "1999\u20132004 Ford Mustang",
@@ -16996,8 +16834,8 @@
           }
         ],
         "vehicle_labels": [
-          "2011\u20132017 Chevrolet Caprice",
           "1998\u20132002 Chevrolet Camaro",
+          "2011\u20132017 Chevrolet Caprice",
           "1998\u20132003 Chevrolet Malibu",
           "2014 Chevrolet SS",
           "1999\u20132004 Ford Mustang",
@@ -17711,8 +17549,8 @@
       ],
       "vehicles": [
         "1969\u20131977 Chevrolet Camaro",
-        "1969\u20131977 Chevrolet El Camino",
         "1969\u20131973 Chevrolet Chevelle",
+        "1969\u20131977 Chevrolet El Camino",
         "1975\u20131988 Jeep J10",
         "1974\u20131988 Jeep J20",
         "1968\u20131971 Oldsmobile 442",
@@ -17811,8 +17649,8 @@
         ],
         "vehicle_labels": [
           "1969\u20131977 Chevrolet Camaro",
-          "1969\u20131977 Chevrolet El Camino",
           "1969\u20131973 Chevrolet Chevelle",
+          "1969\u20131977 Chevrolet El Camino",
           "1975\u20131988 Jeep J10",
           "1974\u20131988 Jeep J20",
           "1968\u20131971 Oldsmobile 442",
@@ -23010,9 +22848,9 @@
         "HW5825"
       ],
       "vehicles": [
-        "2008\u20132012 Dodge Grand Caravan",
         "2008\u20132012 Chrysler Town & Country",
         "2008 Chrysler Voyager",
+        "2008\u20132012 Dodge Grand Caravan",
         "2009\u20132012 Dodge Journey",
         "2011\u20132014 Ford Edge",
         "2011\u20132016 Ford Explorer",
@@ -23166,9 +23004,9 @@
           }
         ],
         "vehicle_labels": [
-          "2008\u20132012 Dodge Grand Caravan",
           "2008\u20132012 Chrysler Town & Country",
           "2008 Chrysler Voyager",
+          "2008\u20132012 Dodge Grand Caravan",
           "2009\u20132012 Dodge Journey",
           "2011\u20132014 Ford Edge",
           "2011\u20132016 Ford Explorer",
@@ -23436,8 +23274,8 @@
         "118.63009"
       ],
       "vehicles": [
-        "1983\u20131989 Chrysler Fifth Avenue",
         "1976\u20131983 Chrysler Cordoba",
+        "1983\u20131989 Chrysler Fifth Avenue",
         "1981\u20131983 Chrysler Imperial",
         "1977\u20131981 Chrysler LeBaron",
         "1979\u20131982 Chrysler New Yorker",
@@ -23878,8 +23716,8 @@
           }
         ],
         "vehicle_labels": [
-          "1983\u20131989 Chrysler Fifth Avenue",
           "1976\u20131983 Chrysler Cordoba",
+          "1983\u20131989 Chrysler Fifth Avenue",
           "1981\u20131983 Chrysler Imperial",
           "1977\u20131981 Chrysler LeBaron",
           "1979\u20131982 Chrysler New Yorker",
@@ -24121,8 +23959,8 @@
         "118.63013"
       ],
       "vehicles": [
-        "1997 Chrysler Concorde",
         "1991\u20131993 Chrysler Dynasty",
+        "1997 Chrysler Concorde",
         "1993\u20131997 Chrysler Intrepid",
         "1990\u20131995 Chrysler LeBaron",
         "1990\u20131993 Chrysler New Yorker",
@@ -24256,8 +24094,8 @@
           }
         ],
         "vehicle_labels": [
-          "1997 Chrysler Concorde",
           "1991\u20131993 Chrysler Dynasty",
+          "1997 Chrysler Concorde",
           "1993\u20131997 Chrysler Intrepid",
           "1990\u20131995 Chrysler LeBaron",
           "1990\u20131993 Chrysler New Yorker",
@@ -25490,8 +25328,8 @@
         "118.64003"
       ],
       "vehicles": [
-        "2005\u20132006 Chevrolet Equinox",
         "2001\u20132005 Pontiac Aztek",
+        "2005\u20132006 Chevrolet Equinox",
         "2006 Pontiac Torrent",
         "2002\u20132007 Saturn Vue"
       ],
@@ -25547,8 +25385,8 @@
           }
         ],
         "vehicle_labels": [
-          "2005\u20132006 Chevrolet Equinox",
           "2001\u20132005 Pontiac Aztek",
+          "2005\u20132006 Chevrolet Equinox",
           "2006 Pontiac Torrent",
           "2002\u20132007 Saturn Vue"
         ],
@@ -29242,11 +29080,11 @@
         "Bendix 140385"
       ],
       "vehicles": [
+        "1987\u20131996 Chevrolet Beretta",
         "1984\u20132002 Chevrolet Cavalier",
+        "1987\u20131996 Chevrolet Corsica",
         "1995\u20132002 Pontiac Sunfire",
         "1986\u20131998 Buick Skylark",
-        "1987\u20131996 Chevrolet Beretta",
-        "1987\u20131996 Chevrolet Corsica",
         "1992\u20131998 Oldsmobile Achieva",
         "1985\u20131998 Pontiac Grand Am"
       ],
@@ -29338,11 +29176,11 @@
           }
         ],
         "vehicle_labels": [
+          "1987\u20131996 Chevrolet Beretta",
           "1984\u20132002 Chevrolet Cavalier",
+          "1987\u20131996 Chevrolet Corsica",
           "1995\u20132002 Pontiac Sunfire",
           "1986\u20131998 Buick Skylark",
-          "1987\u20131996 Chevrolet Beretta",
-          "1987\u20131996 Chevrolet Corsica",
           "1992\u20131998 Oldsmobile Achieva",
           "1985\u20131998 Pontiac Grand Am"
         ],
@@ -29642,8 +29480,8 @@
       ],
       "vehicles": [
         "1995\u20131996 Ford Escort",
-        "1995 Mazda MX-3",
-        "1995\u20131996 Mercury Tracer"
+        "1995\u20131996 Mercury Tracer",
+        "1995 Mazda MX-3"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -29691,8 +29529,8 @@
         ],
         "vehicle_labels": [
           "1995\u20131996 Ford Escort",
-          "1995 Mazda MX-3",
-          "1995\u20131996 Mercury Tracer"
+          "1995\u20131996 Mercury Tracer",
+          "1995 Mazda MX-3"
         ],
         "raw_compat_rows": 7,
         "source": "ebay_listing",
@@ -30742,8 +30580,8 @@
         "Wagner BH109138"
       ],
       "vehicles": [
-        "1983\u20131984 GMC C6000",
-        "1983\u20131984 Chevrolet C50"
+        "1983\u20131984 Chevrolet C50",
+        "1983\u20131984 GMC C6000"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -30777,8 +30615,8 @@
           }
         ],
         "vehicle_labels": [
-          "1983\u20131984 GMC C6000",
-          "1983\u20131984 Chevrolet C50"
+          "1983\u20131984 Chevrolet C50",
+          "1983\u20131984 GMC C6000"
         ],
         "raw_compat_rows": 34,
         "source": "ebay_listing",
@@ -31404,8 +31242,8 @@
         "BH120516"
       ],
       "vehicles": [
-        "1990 Chrysler Imperial",
         "1988\u20131990 Chrysler Dynasty",
+        "1990 Chrysler Imperial",
         "1988\u20131990 Chrysler New Yorker",
         "1988\u20131990 Dodge Dynasty"
       ],
@@ -31460,8 +31298,8 @@
           }
         ],
         "vehicle_labels": [
-          "1990 Chrysler Imperial",
           "1988\u20131990 Chrysler Dynasty",
+          "1990 Chrysler Imperial",
           "1988\u20131990 Chrysler New Yorker",
           "1988\u20131990 Dodge Dynasty"
         ],
@@ -36330,9 +36168,9 @@
         "WIX 51191"
       ],
       "vehicles": [
+        "2007\u20132009 Volkswagen Pointer",
         "2005\u20132006 Audi A4",
-        "2005 Audi A4 Quattro",
-        "2007\u20132009 Volkswagen Pointer"
+        "2005 Audi A4 Quattro"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -36375,9 +36213,9 @@
           }
         ],
         "vehicle_labels": [
+          "2007\u20132009 Volkswagen Pointer",
           "2005\u20132006 Audi A4",
-          "2005 Audi A4 Quattro",
-          "2007\u20132009 Volkswagen Pointer"
+          "2005 Audi A4 Quattro"
         ],
         "raw_compat_rows": 30,
         "source": "ebay_listing",
@@ -37814,9 +37652,9 @@
         "WIX 46153"
       ],
       "vehicles": [
+        "2005\u20132009 Buick LaCrosse",
         "2005\u20132009 Buick Allure",
         "2004\u20132005 Buick Century",
-        "2005\u20132009 Buick LaCrosse",
         "2004\u20132005 Buick LeSabre",
         "2004\u20132005 Buick Park Avenue",
         "2004 Buick Regal",
@@ -37937,9 +37775,9 @@
           }
         ],
         "vehicle_labels": [
+          "2005\u20132009 Buick LaCrosse",
           "2005\u20132009 Buick Allure",
           "2004\u20132005 Buick Century",
-          "2005\u20132009 Buick LaCrosse",
           "2004\u20132005 Buick LeSabre",
           "2004\u20132005 Buick Park Avenue",
           "2004 Buick Regal",
@@ -44521,8 +44359,6 @@
         "25055048"
       ],
       "vehicles": [
-        "1979\u20131989 Dodge Diplomat",
-        "1980\u20131989 Plymouth Gran Fury",
         "1975\u20131983 Chrysler Cordoba",
         "1983\u20131989 Chrysler Fifth Avenue",
         "1983 Chrysler Imperial",
@@ -44536,6 +44372,7 @@
         "1981 Dodge D250",
         "1987 Dodge Dakota",
         "1982\u20131989 Dodge Dart",
+        "1979\u20131989 Dodge Diplomat",
         "1979 Dodge Magnum",
         "1980\u20131983 Dodge Mirada",
         "1984\u20131987 Dodge Omni",
@@ -44545,6 +44382,7 @@
         "1981 Dodge W150",
         "1978\u20131988 Plymouth Caravelle",
         "1978 Plymouth Fury",
+        "1980\u20131989 Plymouth Gran Fury",
         "1986\u20131987 Plymouth Horizon",
         "1978\u20131980 Plymouth PB100",
         "1981\u20131983 Plymouth PB150",
@@ -44898,8 +44736,6 @@
           }
         ],
         "vehicle_labels": [
-          "1979\u20131989 Dodge Diplomat",
-          "1980\u20131989 Plymouth Gran Fury",
           "1975\u20131983 Chrysler Cordoba",
           "1983\u20131989 Chrysler Fifth Avenue",
           "1983 Chrysler Imperial",
@@ -44913,6 +44749,7 @@
           "1981 Dodge D250",
           "1987 Dodge Dakota",
           "1982\u20131989 Dodge Dart",
+          "1979\u20131989 Dodge Diplomat",
           "1979 Dodge Magnum",
           "1980\u20131983 Dodge Mirada",
           "1984\u20131987 Dodge Omni",
@@ -44922,6 +44759,7 @@
           "1981 Dodge W150",
           "1978\u20131988 Plymouth Caravelle",
           "1978 Plymouth Fury",
+          "1980\u20131989 Plymouth Gran Fury",
           "1986\u20131987 Plymouth Horizon",
           "1978\u20131980 Plymouth PB100",
           "1981\u20131983 Plymouth PB150",
@@ -45678,17 +45516,17 @@
       ],
       "vehicles": [
         "1988\u20131990 Dodge Daytona",
-        "1988\u20131990 Dodge Dynasty",
         "1988\u20131990 Dodge Shadow",
-        "1989\u20131990 Plymouth Acclaim",
         "1990 Chrysler Imperial",
         "1987\u20131990 Chrysler LeBaron",
         "1988\u20131990 Chrysler New Yorker",
         "1988 Dodge 600",
         "1988\u20131989 Dodge Aries",
+        "1988\u20131990 Dodge Dynasty",
         "1988\u20131989 Dodge Lancer",
         "1990 Dodge Omni",
         "1989\u20131990 Dodge Spirit",
+        "1989\u20131990 Plymouth Acclaim",
         "1988 Plymouth Caravelle",
         "1990 Plymouth Horizon",
         "1988\u20131989 Plymouth Reliant",
@@ -45865,17 +45703,17 @@
         ],
         "vehicle_labels": [
           "1988\u20131990 Dodge Daytona",
-          "1988\u20131990 Dodge Dynasty",
           "1988\u20131990 Dodge Shadow",
-          "1989\u20131990 Plymouth Acclaim",
           "1990 Chrysler Imperial",
           "1987\u20131990 Chrysler LeBaron",
           "1988\u20131990 Chrysler New Yorker",
           "1988 Dodge 600",
           "1988\u20131989 Dodge Aries",
+          "1988\u20131990 Dodge Dynasty",
           "1988\u20131989 Dodge Lancer",
           "1990 Dodge Omni",
           "1989\u20131990 Dodge Spirit",
+          "1989\u20131990 Plymouth Acclaim",
           "1988 Plymouth Caravelle",
           "1990 Plymouth Horizon",
           "1988\u20131989 Plymouth Reliant",
@@ -47064,11 +46902,11 @@
         "WIX-42136"
       ],
       "vehicles": [
-        "1984\u20131988 Nissan 200SX",
-        "1984\u20131990 Nissan 300ZX",
         "1983\u20131989 Subaru GL",
         "1985\u20131989 Subaru GL-10",
         "1985\u20131991 Subaru XT",
+        "1984\u20131988 Nissan 200SX",
+        "1984\u20131990 Nissan 300ZX",
         "1985\u20131988 Nissan Maxima",
         "1983\u20131984 Nissan Pulsar NX",
         "1984\u20131989 Nissan Stanza",
@@ -47211,11 +47049,11 @@
           }
         ],
         "vehicle_labels": [
-          "1984\u20131988 Nissan 200SX",
-          "1984\u20131990 Nissan 300ZX",
           "1983\u20131989 Subaru GL",
           "1985\u20131989 Subaru GL-10",
           "1985\u20131991 Subaru XT",
+          "1984\u20131988 Nissan 200SX",
+          "1984\u20131990 Nissan 300ZX",
           "1985\u20131988 Nissan Maxima",
           "1983\u20131984 Nissan Pulsar NX",
           "1984\u20131989 Nissan Stanza",
@@ -48622,11 +48460,9 @@
         "NAPA 6027"
       ],
       "vehicles": [
-        "1998\u20132004 Nissan Frontier",
-        "2000\u20132004 Nissan Xterra",
         "1990\u20132004 Nissan"
       ],
-      "fitment_source": "ebay_listing+title",
+      "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -48645,35 +48481,13 @@
             "source": "ebay_compat",
             "confidence": "high",
             "trim_count": null
-          },
-          {
-            "year_from": 1998,
-            "year_to": 2004,
-            "make": "Nissan",
-            "model": "Frontier",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 2000,
-            "year_to": 2004,
-            "make": "Nissan",
-            "model": "Xterra",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
           }
         ],
         "vehicle_labels": [
-          "1998\u20132004 Nissan Frontier",
-          "2000\u20132004 Nissan Xterra",
           "1990\u20132004 Nissan"
         ],
         "raw_compat_rows": 4,
-        "source": "ebay_listing+title",
+        "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "920262840337",
         "type": "Air Filter",
@@ -49266,8 +49080,8 @@
         "1975 Volvo 242",
         "1975 Volvo 244",
         "1975 Volvo 245",
-        "1990\u20131993 Volvo 240",
         "1980\u20131981 Volvo 264",
+        "1990\u20131993 Volvo 240",
         "1984 Volvo DL"
       ],
       "fitment_source": "ebay_listing",
@@ -49351,8 +49165,8 @@
           "1975 Volvo 242",
           "1975 Volvo 244",
           "1975 Volvo 245",
-          "1990\u20131993 Volvo 240",
           "1980\u20131981 Volvo 264",
+          "1990\u20131993 Volvo 240",
           "1984 Volvo DL"
         ],
         "raw_compat_rows": 122,
@@ -51070,7 +50884,6 @@
         "P141"
       ],
       "vehicles": [
-        "1964\u20131967 Chevrolet Chevelle",
         "1957\u20131967 Chevrolet Corvette",
         "1958\u20131964 Chevrolet Impala",
         "1958\u20131964 Chevrolet Bel Air",
@@ -51079,6 +50892,7 @@
         "1958\u20131960 Chevrolet Brookwood",
         "1962 Chevrolet C40",
         "1967 Chevrolet Camaro",
+        "1964\u20131967 Chevrolet Chevelle",
         "1959\u20131960 Chevrolet Kingswood",
         "1958\u20131960 Chevrolet Nomad",
         "1959\u20131960 Chevrolet Parkwood"
@@ -51222,7 +51036,6 @@
           }
         ],
         "vehicle_labels": [
-          "1964\u20131967 Chevrolet Chevelle",
           "1957\u20131967 Chevrolet Corvette",
           "1958\u20131964 Chevrolet Impala",
           "1958\u20131964 Chevrolet Bel Air",
@@ -51231,6 +51044,7 @@
           "1958\u20131960 Chevrolet Brookwood",
           "1962 Chevrolet C40",
           "1967 Chevrolet Camaro",
+          "1964\u20131967 Chevrolet Chevelle",
           "1959\u20131960 Chevrolet Kingswood",
           "1958\u20131960 Chevrolet Nomad",
           "1959\u20131960 Chevrolet Parkwood"
@@ -55493,8 +55307,6 @@
       "vehicles": [
         "1977\u20131989 Dodge D150",
         "1960\u20131982 Dodge Dart",
-        "1977\u20131989 Dodge Diplomat",
-        "1959\u20131978 Plymouth Fury",
         "1961\u20131971 Chrysler 300",
         "1975\u20131983 Chrysler Cordoba",
         "1983\u20131989 Chrysler Fifth Avenue",
@@ -55535,6 +55347,7 @@
         "1961\u20131967 Dodge D300 Series",
         "1981\u20131989 Dodge D350",
         "1987\u20131989 Dodge Dakota",
+        "1977\u20131989 Dodge Diplomat",
         "1961\u20131962 Dodge Lancer",
         "1978\u20131982 Dodge Magnum",
         "1960 Dodge Matador",
@@ -55569,6 +55382,7 @@
         "1959\u20131961 Plymouth Custom",
         "1970\u20131976 Plymouth Duster",
         "1960\u20131963 Plymouth Fleet Special",
+        "1959\u20131978 Plymouth Fury",
         "1968\u20131974 Plymouth Fury I",
         "1965\u20131974 Plymouth Fury II",
         "1965\u20131974 Plymouth Fury III",
@@ -56638,8 +56452,6 @@
         "vehicle_labels": [
           "1977\u20131989 Dodge D150",
           "1960\u20131982 Dodge Dart",
-          "1977\u20131989 Dodge Diplomat",
-          "1959\u20131978 Plymouth Fury",
           "1961\u20131971 Chrysler 300",
           "1975\u20131983 Chrysler Cordoba",
           "1983\u20131989 Chrysler Fifth Avenue",
@@ -56680,6 +56492,7 @@
           "1961\u20131967 Dodge D300 Series",
           "1981\u20131989 Dodge D350",
           "1987\u20131989 Dodge Dakota",
+          "1977\u20131989 Dodge Diplomat",
           "1961\u20131962 Dodge Lancer",
           "1978\u20131982 Dodge Magnum",
           "1960 Dodge Matador",
@@ -56714,6 +56527,7 @@
           "1959\u20131961 Plymouth Custom",
           "1970\u20131976 Plymouth Duster",
           "1960\u20131963 Plymouth Fleet Special",
+          "1959\u20131978 Plymouth Fury",
           "1968\u20131974 Plymouth Fury I",
           "1965\u20131974 Plymouth Fury II",
           "1965\u20131974 Plymouth Fury III",
@@ -56781,8 +56595,6 @@
       ],
       "vehicles": [
         "1974\u20131995 Dodge Ramcharger",
-        "1963\u20131970 Plymouth Belvedere",
-        "1959\u20131978 Plymouth Fury",
         "1962\u20131971 Chrysler 300",
         "1983\u20131989 Chrysler Fifth Avenue",
         "1966\u20131982 Chrysler New Yorker",
@@ -56794,12 +56606,13 @@
         "1968\u20131976 Dodge Dart",
         "1966\u20131973 Dodge Polara",
         "1968\u20131974 Plymouth Barracuda",
+        "1963\u20131970 Plymouth Belvedere",
         "1970\u20131976 Plymouth Duster",
         "1967\u20131971 Plymouth GTX",
         "1965\u20131974 Plymouth Satellite",
         "1971\u20131976 Plymouth Valiant"
       ],
-      "fitment_source": "ebay_listing+title",
+      "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -56948,16 +56761,6 @@
             "trim_count": null
           },
           {
-            "year_from": 1959,
-            "year_to": 1978,
-            "make": "Plymouth",
-            "model": "Fury",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
             "year_from": 1967,
             "year_to": 1971,
             "make": "Plymouth",
@@ -56990,8 +56793,6 @@
         ],
         "vehicle_labels": [
           "1974\u20131995 Dodge Ramcharger",
-          "1963\u20131970 Plymouth Belvedere",
-          "1959\u20131978 Plymouth Fury",
           "1962\u20131971 Chrysler 300",
           "1983\u20131989 Chrysler Fifth Avenue",
           "1966\u20131982 Chrysler New Yorker",
@@ -57003,13 +56804,14 @@
           "1968\u20131976 Dodge Dart",
           "1966\u20131973 Dodge Polara",
           "1968\u20131974 Plymouth Barracuda",
+          "1963\u20131970 Plymouth Belvedere",
           "1970\u20131976 Plymouth Duster",
           "1967\u20131971 Plymouth GTX",
           "1965\u20131974 Plymouth Satellite",
           "1971\u20131976 Plymouth Valiant"
         ],
         "raw_compat_rows": 1876,
-        "source": "ebay_listing+title",
+        "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "920140524690",
         "type": "Distributor Cap",
@@ -57049,7 +56851,6 @@
         "Standard CH-410"
       ],
       "vehicles": [
-        "1966\u20131976 Dodge Coronet",
         "1960\u20131979 Dodge Dart",
         "1980\u20131983 Chrysler Cordoba",
         "1983 Chrysler Fifth Avenue",
@@ -57061,6 +56862,7 @@
         "1976\u20131980 Dodge Aspen",
         "1970\u20131972 Dodge Challenger",
         "1968\u20131976 Dodge Charger",
+        "1966\u20131976 Dodge Coronet",
         "1963\u20131973 Dodge Polara",
         "1960\u20131970 Plymouth Belvedere",
         "1960\u20131978 Plymouth Fury",
@@ -57237,7 +57039,6 @@
           }
         ],
         "vehicle_labels": [
-          "1966\u20131976 Dodge Coronet",
           "1960\u20131979 Dodge Dart",
           "1980\u20131983 Chrysler Cordoba",
           "1983 Chrysler Fifth Avenue",
@@ -57249,6 +57050,7 @@
           "1976\u20131980 Dodge Aspen",
           "1970\u20131972 Dodge Challenger",
           "1968\u20131976 Dodge Charger",
+          "1966\u20131976 Dodge Coronet",
           "1963\u20131973 Dodge Polara",
           "1960\u20131970 Plymouth Belvedere",
           "1960\u20131978 Plymouth Fury",
@@ -59202,9 +59004,9 @@
         "Standard UC-16"
       ],
       "vehicles": [
+        "1979\u20131990 Chrysler LeBaron",
         "1979\u20131983 Chrysler Cordoba",
         "1983\u20131989 Chrysler Fifth Avenue",
-        "1979\u20131990 Chrysler LeBaron",
         "1981\u20131983 Chrysler Imperial",
         "1984\u20131986 Chrysler Laser",
         "1979\u20131989 Chrysler New Yorker",
@@ -59291,9 +59093,9 @@
           }
         ],
         "vehicle_labels": [
+          "1979\u20131990 Chrysler LeBaron",
           "1979\u20131983 Chrysler Cordoba",
           "1983\u20131989 Chrysler Fifth Avenue",
-          "1979\u20131990 Chrysler LeBaron",
           "1981\u20131983 Chrysler Imperial",
           "1984\u20131986 Chrysler Laser",
           "1979\u20131989 Chrysler New Yorker",
@@ -59808,8 +59610,8 @@
         "Standard JR-114"
       ],
       "vehicles": [
-        "1984\u20131986 Nissan 200SX",
         "1982\u20131986 Nissan Stanza",
+        "1984\u20131986 Nissan 200SX",
         "1983\u20131985 Nissan 720"
       ],
       "fitment_source": "ebay_listing",
@@ -59853,8 +59655,8 @@
           }
         ],
         "vehicle_labels": [
-          "1984\u20131986 Nissan 200SX",
           "1982\u20131986 Nissan Stanza",
+          "1984\u20131986 Nissan 200SX",
           "1983\u20131985 Nissan 720"
         ],
         "raw_compat_rows": 27,
@@ -59897,9 +59699,9 @@
         "Standard JH-129"
       ],
       "vehicles": [
-        "1984\u20131988 Nissan 200SX",
         "1986\u20131989 Nissan D21",
         "1984\u20131989 Nissan Pickup",
+        "1984\u20131988 Nissan 200SX",
         "1987 Nissan Pathfinder",
         "1987\u20131988 Nissan Van"
       ],
@@ -59964,9 +59766,9 @@
           }
         ],
         "vehicle_labels": [
-          "1984\u20131988 Nissan 200SX",
           "1986\u20131989 Nissan D21",
           "1984\u20131989 Nissan Pickup",
+          "1984\u20131988 Nissan 200SX",
           "1987 Nissan Pathfinder",
           "1987\u20131988 Nissan Van"
         ],
@@ -62055,10 +61857,10 @@
         "Standard JR-108"
       ],
       "vehicles": [
-        "1989\u20131992 Ford Probe",
         "1988\u20131989 Mazda 323",
         "1986\u20131992 Mazda 626",
         "1988\u20131992 Mazda MX-6",
+        "1989\u20131992 Ford Probe",
         "1991\u20131994 Mercury Capri"
       ],
       "fitment_source": "ebay_listing",
@@ -62124,10 +61926,10 @@
           }
         ],
         "vehicle_labels": [
-          "1989\u20131992 Ford Probe",
           "1988\u20131989 Mazda 323",
           "1986\u20131992 Mazda 626",
           "1988\u20131992 Mazda MX-6",
+          "1989\u20131992 Ford Probe",
           "1991\u20131994 Mercury Capri"
         ],
         "raw_compat_rows": 98,
@@ -62273,7 +62075,7 @@
         "Standard JH-146"
       ],
       "vehicles": [
-        "1987\u20131990 Toyota Tercel"
+        "1987\u20131990 Toyota"
       ],
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "medium",
@@ -62290,7 +62092,7 @@
             "year_from": 1987,
             "year_to": 1990,
             "make": "Toyota",
-            "model": "Tercel",
+            "model": "",
             "notes": "",
             "source": "title",
             "confidence": "low",
@@ -62298,7 +62100,7 @@
           }
         ],
         "vehicle_labels": [
-          "1987\u20131990 Toyota Tercel"
+          "1987\u20131990 Toyota"
         ],
         "raw_compat_rows": 1,
         "source": "ebay_listing+title",
@@ -67130,14 +66932,14 @@
       ],
       "vehicles": [
         "1981\u20131982 Isuzu I-Mark",
-        "1980\u20131986 Toyota Tercel",
         "1981\u20131982 Chevrolet LUV",
         "1981\u20131982 Isuzu Pickup",
         "1984 Toyota 4Runner",
         "1981\u20131984 Toyota Celica",
         "1980\u20131982 Toyota Corolla",
         "1981\u20131982 Toyota Corona",
-        "1981\u20131988 Toyota Pickup"
+        "1981\u20131988 Toyota Pickup",
+        "1980\u20131986 Toyota Tercel"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -67241,14 +67043,14 @@
         ],
         "vehicle_labels": [
           "1981\u20131982 Isuzu I-Mark",
-          "1980\u20131986 Toyota Tercel",
           "1981\u20131982 Chevrolet LUV",
           "1981\u20131982 Isuzu Pickup",
           "1984 Toyota 4Runner",
           "1981\u20131984 Toyota Celica",
           "1980\u20131982 Toyota Corolla",
           "1981\u20131982 Toyota Corona",
-          "1981\u20131988 Toyota Pickup"
+          "1981\u20131988 Toyota Pickup",
+          "1980\u20131986 Toyota Tercel"
         ],
         "raw_compat_rows": 179,
         "source": "ebay_listing",
@@ -67808,8 +67610,8 @@
         "Standard JH-150"
       ],
       "vehicles": [
-        "1985\u20131988 Chevrolet Sprint",
-        "1985\u20131988 Pontiac Firefly"
+        "1985\u20131988 Pontiac Firefly",
+        "1985\u20131988 Chevrolet Sprint"
       ],
       "fitment_source": "ebay_listing+title",
       "fitment_confidence": "high",
@@ -67843,8 +67645,8 @@
           }
         ],
         "vehicle_labels": [
-          "1985\u20131988 Chevrolet Sprint",
-          "1985\u20131988 Pontiac Firefly"
+          "1985\u20131988 Pontiac Firefly",
+          "1985\u20131988 Chevrolet Sprint"
         ],
         "raw_compat_rows": 21,
         "source": "ebay_listing+title",
@@ -68498,9 +68300,9 @@
         "Standard JR-163"
       ],
       "vehicles": [
-        "1988\u20131989 Ford Festiva",
         "1991\u20131993 Mazda B2200",
         "1989 Mazda B2600",
+        "1988\u20131989 Ford Festiva",
         "1989\u20131990 Mazda MPV",
         "1991\u20131994 Mercury Capri",
         "1987\u20131988 Pontiac Firefly",
@@ -68587,9 +68389,9 @@
           }
         ],
         "vehicle_labels": [
-          "1988\u20131989 Ford Festiva",
           "1991\u20131993 Mazda B2200",
           "1989 Mazda B2600",
+          "1988\u20131989 Ford Festiva",
           "1989\u20131990 Mazda MPV",
           "1991\u20131994 Mercury Capri",
           "1987\u20131988 Pontiac Firefly",
@@ -68639,9 +68441,9 @@
       ],
       "vehicles": [
         "1991\u20131996 Ford Escort",
+        "1995\u20131997 Kia Sephia",
         "1990\u20131993 Ford Festiva",
         "1989\u20131992 Ford Probe",
-        "1995\u20131997 Kia Sephia",
         "1992\u20131994 Mazda 323",
         "1988\u20131991 Mazda 626",
         "1990\u20131993 Mazda B2200",
@@ -68796,9 +68598,9 @@
         ],
         "vehicle_labels": [
           "1991\u20131996 Ford Escort",
+          "1995\u20131997 Kia Sephia",
           "1990\u20131993 Ford Festiva",
           "1989\u20131992 Ford Probe",
-          "1995\u20131997 Kia Sephia",
           "1992\u20131994 Mazda 323",
           "1988\u20131991 Mazda 626",
           "1990\u20131993 Mazda B2200",
@@ -70720,11 +70522,11 @@
       "vehicles": [
         "1966\u20131978 Dodge Charger",
         "1960\u20131976 Dodge Dart",
-        "1970\u20131976 Plymouth Duster",
         "1975\u20131983 Chrysler Cordoba",
         "1983\u20131989 Chrysler Fifth Avenue",
         "1974\u20131989 Dodge Ramcharger",
         "1964\u20131974 Plymouth Barracuda",
+        "1970\u20131976 Plymouth Duster",
         "1968\u20131976 Plymouth Valiant"
       ],
       "fitment_source": "ebay_listing",
@@ -70829,11 +70631,11 @@
         "vehicle_labels": [
           "1966\u20131978 Dodge Charger",
           "1960\u20131976 Dodge Dart",
-          "1970\u20131976 Plymouth Duster",
           "1975\u20131983 Chrysler Cordoba",
           "1983\u20131989 Chrysler Fifth Avenue",
           "1974\u20131989 Dodge Ramcharger",
           "1964\u20131974 Plymouth Barracuda",
+          "1970\u20131976 Plymouth Duster",
           "1968\u20131976 Plymouth Valiant"
         ],
         "raw_compat_rows": 410,
@@ -71389,12 +71191,11 @@
       ],
       "vehicles": [
         "1975\u20131981 Chevrolet Camaro",
-        "1987\u20131992 Chevrolet Caprice",
         "1988\u20131995 Chevrolet C1500",
         "1988\u20131995 Chevrolet K1500",
         "1992\u20131994 Chevrolet Suburban"
       ],
-      "fitment_source": "ebay_listing+title",
+      "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -71427,16 +71228,6 @@
             "trim_count": null
           },
           {
-            "year_from": 1987,
-            "year_to": 1992,
-            "make": "Chevrolet",
-            "model": "Caprice",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
             "year_from": 1988,
             "year_to": 1995,
             "make": "Chevrolet",
@@ -71459,13 +71250,12 @@
         ],
         "vehicle_labels": [
           "1975\u20131981 Chevrolet Camaro",
-          "1987\u20131992 Chevrolet Caprice",
           "1988\u20131995 Chevrolet C1500",
           "1988\u20131995 Chevrolet K1500",
           "1992\u20131994 Chevrolet Suburban"
         ],
         "raw_compat_rows": 591,
-        "source": "ebay_listing+title",
+        "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398357247954",
         "type": "Distributor Cap",
@@ -78028,8 +77818,8 @@
       ],
       "vehicles": [
         "1985\u20131988 Toyota Corolla",
-        "1983\u20131988 Toyota Tercel",
-        "1985\u20131988 Chevrolet Nova"
+        "1985\u20131988 Chevrolet Nova",
+        "1983\u20131988 Toyota Tercel"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -78076,8 +77866,8 @@
         ],
         "vehicle_labels": [
           "1985\u20131988 Toyota Corolla",
-          "1983\u20131988 Toyota Tercel",
-          "1985\u20131988 Chevrolet Nova"
+          "1985\u20131988 Chevrolet Nova",
+          "1983\u20131988 Toyota Tercel"
         ],
         "raw_compat_rows": 72,
         "source": "ebay_listing",
@@ -80387,8 +80177,8 @@
       ],
       "vehicles": [
         "1988\u20131992 Buick LeSabre",
-        "1988\u20131990 Buick Electra",
         "1991\u20131992 Buick Park Avenue",
+        "1988\u20131990 Buick Electra",
         "1988\u20131991 Buick Reatta",
         "1992 Buick Regal",
         "1988\u20131992 Buick Riviera",
@@ -80521,8 +80311,8 @@
         ],
         "vehicle_labels": [
           "1988\u20131992 Buick LeSabre",
-          "1988\u20131990 Buick Electra",
           "1991\u20131992 Buick Park Avenue",
+          "1988\u20131990 Buick Electra",
           "1988\u20131991 Buick Reatta",
           "1992 Buick Regal",
           "1988\u20131992 Buick Riviera",
@@ -86224,7 +86014,6 @@
         "RR250"
       ],
       "vehicles": [
-        "1986\u20131993 Chevrolet Caprice",
         "1995\u20131996 AM General Hummer",
         "1991\u20131993 Buick Commercial Chassis",
         "1991\u20131993 Buick Roadmaster",
@@ -86244,6 +86033,7 @@
         "1988\u20131990 Chevrolet C70",
         "1991 Chevrolet C70 Kodiak",
         "1987\u20131992 Chevrolet Camaro",
+        "1986\u20131993 Chevrolet Caprice",
         "1991\u20131994 Chevrolet Commercial Chassis",
         "1987 Chevrolet El Camino",
         "1996 Chevrolet Express 3500",
@@ -86628,7 +86418,6 @@
           }
         ],
         "vehicle_labels": [
-          "1986\u20131993 Chevrolet Caprice",
           "1995\u20131996 AM General Hummer",
           "1991\u20131993 Buick Commercial Chassis",
           "1991\u20131993 Buick Roadmaster",
@@ -86648,6 +86437,7 @@
           "1988\u20131990 Chevrolet C70",
           "1991 Chevrolet C70 Kodiak",
           "1987\u20131992 Chevrolet Camaro",
+          "1986\u20131993 Chevrolet Caprice",
           "1991\u20131994 Chevrolet Commercial Chassis",
           "1987 Chevrolet El Camino",
           "1996 Chevrolet Express 3500",
@@ -90218,8 +90008,8 @@
       ],
       "vehicles": [
         "1983\u20131988 Toyota Corolla",
-        "1983\u20131988 Toyota Tercel",
-        "1985\u20131988 Chevrolet Nova"
+        "1985\u20131988 Chevrolet Nova",
+        "1983\u20131988 Toyota Tercel"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -90262,8 +90052,8 @@
         ],
         "vehicle_labels": [
           "1983\u20131988 Toyota Corolla",
-          "1983\u20131988 Toyota Tercel",
-          "1985\u20131988 Chevrolet Nova"
+          "1985\u20131988 Chevrolet Nova",
+          "1983\u20131988 Toyota Tercel"
         ],
         "raw_compat_rows": 129,
         "source": "ebay_listing",
@@ -90940,8 +90730,8 @@
         "22157-18F00"
       ],
       "vehicles": [
-        "1984\u20131988 Nissan 200SX",
         "1987\u20131989 Nissan Stanza",
+        "1984\u20131988 Nissan 200SX",
         "1986 Nissan 720",
         "1986\u20131988 Nissan Multi",
         "1987\u20131988 Nissan Pathfinder",
@@ -91021,8 +90811,8 @@
           }
         ],
         "vehicle_labels": [
-          "1984\u20131988 Nissan 200SX",
           "1987\u20131989 Nissan Stanza",
+          "1984\u20131988 Nissan 200SX",
           "1986 Nissan 720",
           "1986\u20131988 Nissan Multi",
           "1987\u20131988 Nissan Pathfinder",
@@ -96006,7 +95796,6 @@
         "RR250"
       ],
       "vehicles": [
-        "1986\u20131993 Chevrolet Caprice",
         "1987\u20131997 Chevrolet P30",
         "1995\u20131996 AM General Hummer",
         "1991\u20131993 Buick Commercial Chassis",
@@ -96022,6 +95811,7 @@
         "1988\u20131995 Chevrolet C3500",
         "1991\u20131995 Chevrolet C3500HD",
         "1987\u20131992 Chevrolet Camaro",
+        "1986\u20131993 Chevrolet Caprice",
         "1991\u20131994 Chevrolet Commercial Chassis",
         "1987 Chevrolet El Camino",
         "1996 Chevrolet Express 3500",
@@ -96371,7 +96161,6 @@
           }
         ],
         "vehicle_labels": [
-          "1986\u20131993 Chevrolet Caprice",
           "1987\u20131997 Chevrolet P30",
           "1995\u20131996 AM General Hummer",
           "1991\u20131993 Buick Commercial Chassis",
@@ -96387,6 +96176,7 @@
           "1988\u20131995 Chevrolet C3500",
           "1991\u20131995 Chevrolet C3500HD",
           "1987\u20131992 Chevrolet Camaro",
+          "1986\u20131993 Chevrolet Caprice",
           "1991\u20131994 Chevrolet Commercial Chassis",
           "1987 Chevrolet El Camino",
           "1996 Chevrolet Express 3500",
@@ -97724,7 +97514,6 @@
       ],
       "vehicles": [
         "1981\u20131989 Dodge Aries",
-        "1978\u20131990 Dodge Omni",
         "1981\u20131989 Plymouth Reliant",
         "1984\u20131987 AMC Eagle",
         "1984\u20131987 Chrysler Daytona",
@@ -97736,6 +97525,7 @@
         "1983\u20131987 Dodge Charger",
         "1984\u20131987 Dodge Daytona",
         "1985\u20131987 Dodge Lancer",
+        "1978\u20131990 Dodge Omni",
         "1982\u20131984 Dodge Rampage",
         "1987\u20131990 Dodge Shadow",
         "1983\u20131987 Plymouth Caravelle",
@@ -97956,7 +97746,6 @@
         ],
         "vehicle_labels": [
           "1981\u20131989 Dodge Aries",
-          "1978\u20131990 Dodge Omni",
           "1981\u20131989 Plymouth Reliant",
           "1984\u20131987 AMC Eagle",
           "1984\u20131987 Chrysler Daytona",
@@ -97968,6 +97757,7 @@
           "1983\u20131987 Dodge Charger",
           "1984\u20131987 Dodge Daytona",
           "1985\u20131987 Dodge Lancer",
+          "1978\u20131990 Dodge Omni",
           "1982\u20131984 Dodge Rampage",
           "1987\u20131990 Dodge Shadow",
           "1983\u20131987 Plymouth Caravelle",
@@ -105238,9 +105028,9 @@
         "Precision 8415"
       ],
       "vehicles": [
-        "1989\u20131992 Ford Probe",
         "1988\u20131992 Mazda 626",
-        "1988\u20131992 Mazda MX-6"
+        "1988\u20131992 Mazda MX-6",
+        "1989\u20131992 Ford Probe"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -105288,9 +105078,9 @@
           }
         ],
         "vehicle_labels": [
-          "1989\u20131992 Ford Probe",
           "1988\u20131992 Mazda 626",
-          "1988\u20131992 Mazda MX-6"
+          "1988\u20131992 Mazda MX-6",
+          "1989\u20131992 Ford Probe"
         ],
         "raw_compat_rows": 41,
         "source": "ebay_listing",
@@ -107110,7 +106900,6 @@
       "vehicles": [
         "1975\u20131983 Chevrolet C10",
         "1975\u20131979 Chevrolet C20",
-        "1964\u20131976 Chevrolet Chevelle",
         "1964\u20131978 Buick LeSabre",
         "1961\u20131974 Chevrolet C10 Pickup",
         "1967\u20131983 Chevrolet C10 Suburban",
@@ -107118,7 +106907,8 @@
         "1967\u20131983 Chevrolet C20 Suburban",
         "1961\u20131974 Chevrolet C30 Pickup",
         "1967\u20131981 Chevrolet Camaro",
-        "1966\u20131977 Chevrolet Caprice"
+        "1966\u20131977 Chevrolet Caprice",
+        "1964\u20131976 Chevrolet Chevelle"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -107243,7 +107033,6 @@
         "vehicle_labels": [
           "1975\u20131983 Chevrolet C10",
           "1975\u20131979 Chevrolet C20",
-          "1964\u20131976 Chevrolet Chevelle",
           "1964\u20131978 Buick LeSabre",
           "1961\u20131974 Chevrolet C10 Pickup",
           "1967\u20131983 Chevrolet C10 Suburban",
@@ -107251,7 +107040,8 @@
           "1967\u20131983 Chevrolet C20 Suburban",
           "1961\u20131974 Chevrolet C30 Pickup",
           "1967\u20131981 Chevrolet Camaro",
-          "1966\u20131977 Chevrolet Caprice"
+          "1966\u20131977 Chevrolet Caprice",
+          "1964\u20131976 Chevrolet Chevelle"
         ],
         "raw_compat_rows": 3000,
         "source": "ebay_listing",
@@ -107297,13 +107087,13 @@
         "1978\u20131985 Buick LeSabre",
         "1978\u20131987 Buick Regal",
         "1982\u20132002 Chevrolet Camaro",
-        "1978\u20131996 Chevrolet Caprice",
         "1978\u20131983 Buick Century",
         "1978\u20131989 Buick Electra",
         "1978\u20131986 Buick Riviera",
         "1978\u20131984 Buick Skylark",
         "1977\u20131986 Cadillac Eldorado",
         "1977\u20131992 Cadillac Fleetwood",
+        "1978\u20131996 Chevrolet Caprice",
         "1978\u20131987 Chevrolet El Camino",
         "1983\u20131991 Chevrolet G10",
         "1983\u20131991 Chevrolet G20",
@@ -107584,13 +107374,13 @@
           "1978\u20131985 Buick LeSabre",
           "1978\u20131987 Buick Regal",
           "1982\u20132002 Chevrolet Camaro",
-          "1978\u20131996 Chevrolet Caprice",
           "1978\u20131983 Buick Century",
           "1978\u20131989 Buick Electra",
           "1978\u20131986 Buick Riviera",
           "1978\u20131984 Buick Skylark",
           "1977\u20131986 Cadillac Eldorado",
           "1977\u20131992 Cadillac Fleetwood",
+          "1978\u20131996 Chevrolet Caprice",
           "1978\u20131987 Chevrolet El Camino",
           "1983\u20131991 Chevrolet G10",
           "1983\u20131991 Chevrolet G20",
@@ -107656,10 +107446,10 @@
       ],
       "vehicles": [
         "1988\u20132002 Mazda 626",
-        "1990\u20131997 Mazda Miata",
         "1991\u20131996 Ford Escort",
         "1989\u20131997 Ford Probe",
         "1989\u20131998 Mazda MPV",
+        "1990\u20131997 Mazda Miata",
         "2004\u20132011 Mitsubishi Endeavor"
       ],
       "fitment_source": "ebay_listing",
@@ -107739,10 +107529,10 @@
         ],
         "vehicle_labels": [
           "1988\u20132002 Mazda 626",
-          "1990\u20131997 Mazda Miata",
           "1991\u20131996 Ford Escort",
           "1989\u20131997 Ford Probe",
           "1989\u20131998 Mazda MPV",
+          "1990\u20131997 Mazda Miata",
           "2004\u20132011 Mitsubishi Endeavor"
         ],
         "raw_compat_rows": 229,
@@ -107951,11 +107741,11 @@
         "085337038148"
       ],
       "vehicles": [
-        "1993\u20131998 Nissan Quest",
         "1993\u20131996 Mercury Villager",
         "1990\u20131996 Nissan 300ZX",
         "1986\u20131994 Nissan D21",
-        "1987\u20131995 Nissan Pathfinder"
+        "1987\u20131995 Nissan Pathfinder",
+        "1993\u20131998 Nissan Quest"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -108022,11 +107812,11 @@
           }
         ],
         "vehicle_labels": [
-          "1993\u20131998 Nissan Quest",
           "1993\u20131996 Mercury Villager",
           "1990\u20131996 Nissan 300ZX",
           "1986\u20131994 Nissan D21",
-          "1987\u20131995 Nissan Pathfinder"
+          "1987\u20131995 Nissan Pathfinder",
+          "1993\u20131998 Nissan Quest"
         ],
         "raw_compat_rows": 113,
         "source": "ebay_listing",
@@ -109750,9 +109540,9 @@
         "3768711"
       ],
       "vehicles": [
-        "1990 GMC C6000",
         "1990 Chevrolet C60",
-        "1990 Chevrolet C70"
+        "1990 Chevrolet C70",
+        "1990 GMC C6000"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -109801,9 +109591,9 @@
           }
         ],
         "vehicle_labels": [
-          "1990 GMC C6000",
           "1990 Chevrolet C60",
-          "1990 Chevrolet C70"
+          "1990 Chevrolet C70",
+          "1990 GMC C6000"
         ],
         "raw_compat_rows": 5,
         "source": "ebay_listing",
@@ -111949,7 +111739,6 @@
       ],
       "vehicles": [
         "1967\u20131974 Chevrolet Camaro",
-        "1964\u20131975 Chevrolet Chevelle",
         "1956\u20131974 Chevrolet Corvette",
         "1958\u20131974 AMC Ambassador",
         "1970\u20131974 AMC Hornet",
@@ -111976,6 +111765,7 @@
         "1967\u20131972 Chevrolet C20 Suburban",
         "1960\u20131970 Chevrolet C30 Pickup",
         "1966\u20131975 Chevrolet Caprice",
+        "1964\u20131975 Chevrolet Chevelle",
         "1963\u20131968 Chevrolet Chevy II",
         "1959\u20131974 Chevrolet El Camino",
         "1968\u20131974 Chevrolet G10 Van",
@@ -112401,7 +112191,6 @@
         ],
         "vehicle_labels": [
           "1967\u20131974 Chevrolet Camaro",
-          "1964\u20131975 Chevrolet Chevelle",
           "1956\u20131974 Chevrolet Corvette",
           "1958\u20131974 AMC Ambassador",
           "1970\u20131974 AMC Hornet",
@@ -112428,6 +112217,7 @@
           "1967\u20131972 Chevrolet C20 Suburban",
           "1960\u20131970 Chevrolet C30 Pickup",
           "1966\u20131975 Chevrolet Caprice",
+          "1964\u20131975 Chevrolet Chevelle",
           "1963\u20131968 Chevrolet Chevy II",
           "1959\u20131974 Chevrolet El Camino",
           "1968\u20131974 Chevrolet G10 Van",
@@ -113500,7 +113290,6 @@
       ],
       "vehicles": [
         "1975\u20131976 Chevrolet C10",
-        "1964\u20131973 Chevrolet Chevelle",
         "1965\u20131971 AMC Ambassador",
         "1963\u20131968 AMC American",
         "1963\u20131966 AMC Classic",
@@ -113512,6 +113301,7 @@
         "1963\u20131974 Chevrolet C20 Pickup",
         "1967\u20131976 Chevrolet C20 Suburban",
         "1963\u20131974 Chevrolet C30 Pickup",
+        "1964\u20131973 Chevrolet Chevelle",
         "1962\u20131968 Chevrolet Chevy II",
         "1960\u20131969 Chevrolet Corvair",
         "1964\u20131976 Chevrolet El Camino",
@@ -113842,7 +113632,6 @@
         ],
         "vehicle_labels": [
           "1975\u20131976 Chevrolet C10",
-          "1964\u20131973 Chevrolet Chevelle",
           "1965\u20131971 AMC Ambassador",
           "1963\u20131968 AMC American",
           "1963\u20131966 AMC Classic",
@@ -113854,6 +113643,7 @@
           "1963\u20131974 Chevrolet C20 Pickup",
           "1967\u20131976 Chevrolet C20 Suburban",
           "1963\u20131974 Chevrolet C30 Pickup",
+          "1964\u20131973 Chevrolet Chevelle",
           "1962\u20131968 Chevrolet Chevy II",
           "1960\u20131969 Chevrolet Corvair",
           "1964\u20131976 Chevrolet El Camino",
@@ -113915,7 +113705,6 @@
         "1237013142"
       ],
       "vehicles": [
-        "1971\u20131979 Volkswagen Beetle",
         "1975 Volvo 244",
         "1978\u20131979 AMC Concord",
         "1977\u20131978 AMC Gremlin",
@@ -113995,6 +113784,7 @@
         "1968\u20131974 Saab Sonett",
         "1971\u20131972 Volkswagen 411",
         "1973\u20131974 Volkswagen 412",
+        "1971\u20131979 Volkswagen Beetle",
         "1969\u20131974 Volkswagen Campmobile",
         "1974\u20131980 Volkswagen Dasher",
         "1966\u20131973 Volkswagen Fastback",
@@ -115008,7 +114798,6 @@
           }
         ],
         "vehicle_labels": [
-          "1971\u20131979 Volkswagen Beetle",
           "1975 Volvo 244",
           "1978\u20131979 AMC Concord",
           "1977\u20131978 AMC Gremlin",
@@ -115088,6 +114877,7 @@
           "1968\u20131974 Saab Sonett",
           "1971\u20131972 Volkswagen 411",
           "1973\u20131974 Volkswagen 412",
+          "1971\u20131979 Volkswagen Beetle",
           "1969\u20131974 Volkswagen Campmobile",
           "1974\u20131980 Volkswagen Dasher",
           "1966\u20131973 Volkswagen Fastback",
@@ -118786,7 +118576,6 @@
       "vehicles": [
         "1982\u20132017 Buick Regal",
         "1980\u20131995 Cadillac Eldorado",
-        "1980\u20131995 Cadillac Fleetwood",
         "1980\u20131988 AMC Eagle",
         "1996\u20132002 BMW Z3",
         "1982\u20131992 Buick Century",
@@ -118798,6 +118587,7 @@
         "1987\u20131992 Cadillac Brougham",
         "1980\u20131993 Cadillac Commercial Chassis",
         "1980\u20131999 Cadillac DeVille",
+        "1980\u20131995 Cadillac Fleetwood",
         "1980\u20131994 Cadillac Seville",
         "1987\u20131995 Chevrolet Beretta",
         "1988\u20131994 Chevrolet C1500",
@@ -119172,7 +118962,6 @@
         "vehicle_labels": [
           "1982\u20132017 Buick Regal",
           "1980\u20131995 Cadillac Eldorado",
-          "1980\u20131995 Cadillac Fleetwood",
           "1980\u20131988 AMC Eagle",
           "1996\u20132002 BMW Z3",
           "1982\u20131992 Buick Century",
@@ -119184,6 +118973,7 @@
           "1987\u20131992 Cadillac Brougham",
           "1980\u20131993 Cadillac Commercial Chassis",
           "1980\u20131999 Cadillac DeVille",
+          "1980\u20131995 Cadillac Fleetwood",
           "1980\u20131994 Cadillac Seville",
           "1987\u20131995 Chevrolet Beretta",
           "1988\u20131994 Chevrolet C1500",
@@ -120205,7 +119995,6 @@
       ],
       "vehicles": [
         "1984\u20131995 Dodge Caravan",
-        "1981\u20131990 Dodge Omni",
         "1984\u20131995 Plymouth Voyager",
         "1983\u20131984 Chrysler E Class",
         "1990\u20131992 Chrysler Imperial",
@@ -120226,6 +120015,7 @@
         "1987\u20131992 Dodge Grand Caravan",
         "1985\u20131989 Dodge Lancer",
         "1984\u20131988 Dodge Mini Ram",
+        "1981\u20131990 Dodge Omni",
         "1982\u20131984 Dodge Rampage",
         "1987\u20131994 Dodge Shadow",
         "1989\u20131995 Dodge Spirit",
@@ -120579,7 +120369,6 @@
         ],
         "vehicle_labels": [
           "1984\u20131995 Dodge Caravan",
-          "1981\u20131990 Dodge Omni",
           "1984\u20131995 Plymouth Voyager",
           "1983\u20131984 Chrysler E Class",
           "1990\u20131992 Chrysler Imperial",
@@ -120600,6 +120389,7 @@
           "1987\u20131992 Dodge Grand Caravan",
           "1985\u20131989 Dodge Lancer",
           "1984\u20131988 Dodge Mini Ram",
+          "1981\u20131990 Dodge Omni",
           "1982\u20131984 Dodge Rampage",
           "1987\u20131994 Dodge Shadow",
           "1989\u20131995 Dodge Spirit",
@@ -124083,16 +123873,16 @@
         "AS26"
       ],
       "vehicles": [
-        "1992\u20132000 Dodge Grand Caravan",
-        "1991\u20131993 Chrysler Daytona",
         "1991\u20131993 Chrysler Dynasty",
+        "1991\u20132000 Dodge Caravan",
+        "1991\u20131993 Chrysler Daytona",
         "2000 Chrysler Grand Voyager",
         "1991\u20131995 Chrysler LeBaron",
         "2000 Chrysler Voyager",
-        "1991\u20132000 Dodge Caravan",
         "1992\u20131995 Dodge Dakota",
         "1991\u20131993 Dodge Daytona",
         "1991\u20131993 Dodge Dynasty",
+        "1992\u20132000 Dodge Grand Caravan",
         "1991\u20131994 Dodge Shadow",
         "1991\u20131995 Dodge Spirit",
         "1991\u20131995 Dodge Stealth",
@@ -124283,16 +124073,16 @@
           }
         ],
         "vehicle_labels": [
-          "1992\u20132000 Dodge Grand Caravan",
-          "1991\u20131993 Chrysler Daytona",
           "1991\u20131993 Chrysler Dynasty",
+          "1991\u20132000 Dodge Caravan",
+          "1991\u20131993 Chrysler Daytona",
           "2000 Chrysler Grand Voyager",
           "1991\u20131995 Chrysler LeBaron",
           "2000 Chrysler Voyager",
-          "1991\u20132000 Dodge Caravan",
           "1992\u20131995 Dodge Dakota",
           "1991\u20131993 Dodge Daytona",
           "1991\u20131993 Dodge Dynasty",
+          "1992\u20132000 Dodge Grand Caravan",
           "1991\u20131994 Dodge Shadow",
           "1991\u20131995 Dodge Spirit",
           "1991\u20131995 Dodge Stealth",
@@ -127306,16 +127096,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "ZBRAJGZJT2Y4UUJW56WC4VDN",
-      "ebay_item_id": "920269575213",
-      "condition_id": "3000",
-      "stock": 1,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Hand Tap",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Business & Industrial:CNC, Metalworking & Manufacturing:Metalworking Supplies:Taps:Hand Taps",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -127334,6 +127114,11 @@
         "fetched": true,
         "fetch_title": "7/8\"-9 NC Plug Hand Tap 4 Flute Square Drive Threading Tool Machinist Used Taps"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920269575213",
+      "ebay_type": "Hand Tap",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Business & Industrial:CNC, Metalworking & Manufacturing:Metalworking Supplies:Taps:Hand Taps",
       "images": [
         "../assets/pdp-gallery/6LA32CSBGHMP2R2IBTFFG23E/02.webp",
         "../assets/pdp-gallery/6LA32CSBGHMP2R2IBTFFG23E/03.webp",
@@ -127341,7 +127126,12 @@
         "../assets/pdp-gallery/6LA32CSBGHMP2R2IBTFFG23E/05.webp",
         "../assets/pdp-gallery/6LA32CSBGHMP2R2IBTFFG23E/06.webp",
         "../assets/pdp-gallery/6LA32CSBGHMP2R2IBTFFG23E/07.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "URGEWEED4AGRQJSJ3LPHNR3X",
@@ -129692,7 +129482,6 @@
       ],
       "vehicles": [
         "1980\u20131986 Chevrolet Camaro",
-        "1981\u20131990 Chevrolet Caprice",
         "1980\u20131986 Pontiac Firebird",
         "1980\u20131986 Buick Century",
         "1981\u20131989 Buick Electra",
@@ -129706,6 +129495,7 @@
         "1980\u20131993 Cadillac Seville",
         "1982\u20131986 Chevrolet C10",
         "1981\u20131986 Chevrolet C20 Suburban",
+        "1981\u20131990 Chevrolet Caprice",
         "1981\u20131991 Chevrolet Corvette",
         "1980\u20131986 Chevrolet El Camino",
         "1982\u20131986 Chevrolet G10",
@@ -130144,7 +129934,6 @@
         ],
         "vehicle_labels": [
           "1980\u20131986 Chevrolet Camaro",
-          "1981\u20131990 Chevrolet Caprice",
           "1980\u20131986 Pontiac Firebird",
           "1980\u20131986 Buick Century",
           "1981\u20131989 Buick Electra",
@@ -130158,6 +129947,7 @@
           "1980\u20131993 Cadillac Seville",
           "1982\u20131986 Chevrolet C10",
           "1981\u20131986 Chevrolet C20 Suburban",
+          "1981\u20131990 Chevrolet Caprice",
           "1981\u20131991 Chevrolet Corvette",
           "1980\u20131986 Chevrolet El Camino",
           "1982\u20131986 Chevrolet G10",
@@ -131516,11 +131306,11 @@
         "Standard LX-124"
       ],
       "vehicles": [
+        "1988\u20131992 Chrysler Dynasty",
         "1986 Chrysler Laser",
         "1986\u20131993 Chrysler LeBaron",
         "1986\u20131993 Dodge Daytona",
         "1987\u20131993 Chrysler Daytona",
-        "1988\u20131992 Chrysler Dynasty",
         "1986\u20131987 Chrysler New Yorker",
         "1987\u20131989 Dodge Aries",
         "1986\u20131995 Dodge Caravan",
@@ -131792,11 +131582,11 @@
           }
         ],
         "vehicle_labels": [
+          "1988\u20131992 Chrysler Dynasty",
           "1986 Chrysler Laser",
           "1986\u20131993 Chrysler LeBaron",
           "1986\u20131993 Dodge Daytona",
           "1987\u20131993 Chrysler Daytona",
-          "1988\u20131992 Chrysler Dynasty",
           "1986\u20131987 Chrysler New Yorker",
           "1987\u20131989 Dodge Aries",
           "1986\u20131995 Dodge Caravan",
@@ -132051,7 +131841,7 @@
         "../assets/pdp-gallery/CF67GX4WVYPRCX7QQ33AQD5K/05.webp"
       ],
       "condition_id": "1500",
-      "stock": 2,
+      "stock": 1,
       "interchange": []
     },
     {
@@ -132900,85 +132690,6 @@
       "stock": 1,
       "interchange": [],
       "vehicles": []
-    },
-    {
-      "id": "Y3WZX62TBWSDROVVI2WO7G66",
-      "name": "Autolite DOAF-11001-A Starter Motor NOS 1970 Ford Mustang Mercury Cougar 390",
-      "price": 89.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ac6bbe382cdcd915580da7cf7bd7a2ec3a7447cb/original.jpeg",
-      "url": "https://square.link/u/PLynOTEr",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "J3VENG443WOVHGLTA3K6J26D",
-      "part_numbers": [
-        "DOAF-11001-A",
-        "1A25C"
-      ],
-      "vehicles": [
-        "1970 Ford Mustang",
-        "1970 Mercury Cougar"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "DOAF-11001-A",
-          "1A25C"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 1970,
-            "year_to": 1970,
-            "make": "Ford",
-            "model": "Mustang",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1970,
-            "year_to": 1970,
-            "make": "Mercury",
-            "model": "Cougar",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1970 Ford Mustang",
-          "1970 Mercury Cougar"
-        ],
-        "raw_compat_rows": 83,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "920074126372",
-        "type": "Starter Motor",
-        "brand": "Autolite",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Starters, Alternators, ECUs & Wiring:Starter Motors",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Autolite DOAF-11001-A Starter Motor NOS 1970 Ford Mustang Mercury Cougar 390"
-      },
-      "vehicle_count_raw": 83,
-      "ebay_item_id": "920074126372",
-      "ebay_type": "Starter Motor",
-      "ebay_brand": "Autolite",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Starters, Alternators, ECUs & Wiring:Starter Motors",
-      "images": [
-        "../assets/pdp-gallery/Y3WZX62TBWSDROVVI2WO7G66/02.webp",
-        "../assets/pdp-gallery/Y3WZX62TBWSDROVVI2WO7G66/03.webp",
-        "../assets/pdp-gallery/Y3WZX62TBWSDROVVI2WO7G66/04.webp",
-        "../assets/pdp-gallery/Y3WZX62TBWSDROVVI2WO7G66/05.webp",
-        "../assets/pdp-gallery/Y3WZX62TBWSDROVVI2WO7G66/06.webp",
-        "../assets/pdp-gallery/Y3WZX62TBWSDROVVI2WO7G66/07.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
     },
     {
       "id": "F2WXPYAH536YKTKJDFH4BLI5",
@@ -133939,16 +133650,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "B6RZQP4IL565ZEP35K5AUQNQ",
-      "ebay_item_id": "920269751565",
-      "condition_id": "3000",
-      "stock": 1,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Braided Stainless Hose",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Home & Garden:Yard, Garden & Outdoor Living:Watering Equipment:Hoses",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -133967,13 +133668,23 @@
         "fetched": true,
         "fetch_title": "Braided Stainless Steel Flexible Hose Female Garden Hose Swivel Flanged End"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920269751565",
+      "ebay_type": "Braided Stainless Hose",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Home & Garden:Yard, Garden & Outdoor Living:Watering Equipment:Hoses",
       "images": [
         "../assets/pdp-gallery/VYXPIHMRXKMFQGMK2WEVRBZ4/02.webp",
         "../assets/pdp-gallery/VYXPIHMRXKMFQGMK2WEVRBZ4/03.webp",
         "../assets/pdp-gallery/VYXPIHMRXKMFQGMK2WEVRBZ4/04.webp",
         "../assets/pdp-gallery/VYXPIHMRXKMFQGMK2WEVRBZ4/05.webp",
         "../assets/pdp-gallery/VYXPIHMRXKMFQGMK2WEVRBZ4/06.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "LK6QITO74VS5ZTU6DBMYBZBX",
@@ -137004,11 +136715,11 @@
         "National 8610"
       ],
       "vehicles": [
-        "1980\u20131987 Chevrolet El Camino",
         "1980\u20131981 Buick Century",
         "1980\u20131987 Buick Regal",
         "1980\u20131996 Chevrolet Caprice",
         "1980 Chevrolet Chevette",
+        "1980\u20131987 Chevrolet El Camino",
         "1980\u20131996 Chevrolet Impala",
         "1980\u20131983 Chevrolet Malibu",
         "1980\u20131988 Chevrolet Monte Carlo",
@@ -137128,11 +136839,11 @@
           }
         ],
         "vehicle_labels": [
-          "1980\u20131987 Chevrolet El Camino",
           "1980\u20131981 Buick Century",
           "1980\u20131987 Buick Regal",
           "1980\u20131996 Chevrolet Caprice",
           "1980 Chevrolet Chevette",
+          "1980\u20131987 Chevrolet El Camino",
           "1980\u20131996 Chevrolet Impala",
           "1980\u20131983 Chevrolet Malibu",
           "1980\u20131988 Chevrolet Monte Carlo",
@@ -138903,12 +138614,12 @@
         "Chrysler 3822829"
       ],
       "vehicles": [
-        "1974\u20131977 Plymouth Trailduster",
         "1974\u20131983 Dodge Ramcharger",
         "1974 Dodge W100 Pickup",
         "1977\u20131983 Dodge W150",
         "1974 Dodge W200 Pickup",
-        "1981\u20131983 Dodge W250"
+        "1981\u20131983 Dodge W250",
+        "1974\u20131977 Plymouth Trailduster"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -138987,12 +138698,12 @@
           }
         ],
         "vehicle_labels": [
-          "1974\u20131977 Plymouth Trailduster",
           "1974\u20131983 Dodge Ramcharger",
           "1974 Dodge W100 Pickup",
           "1977\u20131983 Dodge W150",
           "1974 Dodge W200 Pickup",
-          "1981\u20131983 Dodge W250"
+          "1981\u20131983 Dodge W250",
+          "1974\u20131977 Plymouth Trailduster"
         ],
         "raw_compat_rows": 402,
         "source": "ebay_listing",
@@ -141691,16 +141402,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "V27B2YJ2NSRV4ICCRW3EHJIV",
-      "ebay_item_id": "920269772762",
-      "condition_id": "1500",
-      "stock": 1,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Heater Defroster Air Duct Hose",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air Conditioning & Heating:A/C Hoses & Fittings",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -141719,12 +141420,22 @@
         "fetched": true,
         "fetch_title": "Flexible Heater NOS Defroster Air Duct Hose 3 Inch Black Automotive HVAC Hoses"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920269772762",
+      "ebay_type": "Heater Defroster Air Duct Hose",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air Conditioning & Heating:A/C Hoses & Fittings",
       "images": [
         "../assets/pdp-gallery/ZG5ILOMQWFBK6VMTW5OZ7SEM/02.webp",
         "../assets/pdp-gallery/ZG5ILOMQWFBK6VMTW5OZ7SEM/03.webp",
         "../assets/pdp-gallery/ZG5ILOMQWFBK6VMTW5OZ7SEM/04.webp",
         "../assets/pdp-gallery/ZG5ILOMQWFBK6VMTW5OZ7SEM/05.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "SVARD32TJ4Q3Y5FJVAHBLYZD",
@@ -143643,18 +143354,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "CTKSGMFPEKFP7E6O7EXC5OXS",
-      "ebay_item_id": "920269847112",
-      "condition_id": "3000",
-      "stock": 1,
       "part_numbers": [
         "FSP090-DMCB1"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "AC Adapter",
-      "ebay_brand": "FSP",
-      "ebay_category": "Computers/Tablets & Networking:Laptop & Desktop Accessories:Laptop Power Adapters/Chargers",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -143675,12 +143377,21 @@
         "fetched": true,
         "fetch_title": "FSP NB90 FSP090-DMCB1 Laptop AC Adapter Charger 19V 4.74A 90W Power Supply"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920269847112",
+      "ebay_type": "AC Adapter",
+      "ebay_brand": "FSP",
+      "ebay_category": "Computers/Tablets & Networking:Laptop & Desktop Accessories:Laptop Power Adapters/Chargers",
       "images": [
         "../assets/pdp-gallery/44ZM5GC27QI6DJMFVZKDNXS6/02.webp",
         "../assets/pdp-gallery/44ZM5GC27QI6DJMFVZKDNXS6/03.webp",
         "../assets/pdp-gallery/44ZM5GC27QI6DJMFVZKDNXS6/04.webp",
         "../assets/pdp-gallery/44ZM5GC27QI6DJMFVZKDNXS6/05.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "ZKPSLAVG3RBQSTH4V74KYPP7",
@@ -145972,7 +145683,6 @@
       "vehicles": [
         "1985\u20131995 Chevrolet Astro",
         "1971\u20131974 Chevrolet Corvette",
-        "1971\u20131974 Chevrolet El Camino",
         "1973\u20131974 Buick Apollo",
         "1986 Buick Century",
         "1979 Buick Regal",
@@ -146002,6 +145712,7 @@
         "1971\u20131974 Chevrolet Chevelle",
         "1981\u20131986 Chevrolet Chevette",
         "1985 Chevrolet Citation II",
+        "1971\u20131974 Chevrolet El Camino",
         "1975\u20131995 Chevrolet G10",
         "1971\u20131974 Chevrolet G10 Van",
         "1975\u20131995 Chevrolet G20",
@@ -146396,7 +146107,6 @@
         "vehicle_labels": [
           "1985\u20131995 Chevrolet Astro",
           "1971\u20131974 Chevrolet Corvette",
-          "1971\u20131974 Chevrolet El Camino",
           "1973\u20131974 Buick Apollo",
           "1986 Buick Century",
           "1979 Buick Regal",
@@ -146426,6 +146136,7 @@
           "1971\u20131974 Chevrolet Chevelle",
           "1981\u20131986 Chevrolet Chevette",
           "1985 Chevrolet Citation II",
+          "1971\u20131974 Chevrolet El Camino",
           "1975\u20131995 Chevrolet G10",
           "1971\u20131974 Chevrolet G10 Van",
           "1975\u20131995 Chevrolet G20",
@@ -146472,6 +146183,7 @@
         "1983\u20131991 Chevrolet G20",
         "1983\u20131991 GMC G2500",
         "1983\u20131991 GMC G3500",
+        "1983\u20131996 GMC P6000",
         "1980\u20131991 Chevrolet B60",
         "1993\u20132000 Chevrolet B7",
         "2003\u20132008 Chevrolet C4500 Kodiak",
@@ -146496,7 +146208,6 @@
         "1979\u20131990 GMC C7000",
         "1990\u20131996 GMC C7000 Topkick",
         "1997\u20132002 GMC C7500 Topkick",
-        "1983\u20131996 GMC P6000",
         "1998 GMC T7500",
         "1992 International Harvester 4700",
         "1992 International Harvester 4700LP",
@@ -146879,6 +146590,7 @@
           "1983\u20131991 Chevrolet G20",
           "1983\u20131991 GMC G2500",
           "1983\u20131991 GMC G3500",
+          "1983\u20131996 GMC P6000",
           "1980\u20131991 Chevrolet B60",
           "1993\u20132000 Chevrolet B7",
           "2003\u20132008 Chevrolet C4500 Kodiak",
@@ -146903,7 +146615,6 @@
           "1979\u20131990 GMC C7000",
           "1990\u20131996 GMC C7000 Topkick",
           "1997\u20132002 GMC C7500 Topkick",
-          "1983\u20131996 GMC P6000",
           "1998 GMC T7500",
           "1992 International Harvester 4700",
           "1992 International Harvester 4700LP",
@@ -150377,9 +150088,9 @@
       ],
       "vehicles": [
         "1967\u20131974 Chevrolet C10 Suburban",
-        "1969\u20131973 Chevrolet Chevelle",
         "1961\u20131974 Chevrolet C10 Pickup",
         "1961\u20131974 Chevrolet C20 Pickup",
+        "1969\u20131973 Chevrolet Chevelle",
         "1970\u20131974 Chevrolet G10 Van",
         "1973 Chevrolet P10 Van"
       ],
@@ -150455,9 +150166,9 @@
         ],
         "vehicle_labels": [
           "1967\u20131974 Chevrolet C10 Suburban",
-          "1969\u20131973 Chevrolet Chevelle",
           "1961\u20131974 Chevrolet C10 Pickup",
           "1961\u20131974 Chevrolet C20 Pickup",
+          "1969\u20131973 Chevrolet Chevelle",
           "1970\u20131974 Chevrolet G10 Van",
           "1973 Chevrolet P10 Van"
         ],
@@ -150502,7 +150213,6 @@
       "vehicles": [
         "1959\u20131966 Buick LeSabre",
         "1953\u20131962 Cadillac DeVille",
-        "1959\u20131971 Chrysler 300",
         "1954\u20131958 Buick Century",
         "1959\u20131966 Buick Electra",
         "1959\u20131964 Buick Estate Wagon",
@@ -150528,6 +150238,7 @@
         "1958 Cadillac Series 70 Fleetwood Eldorado",
         "1942 Cadillac Series 75",
         "1946\u20131962 Cadillac Series 75 Fleetwood",
+        "1959\u20131971 Chrysler 300",
         "1975\u20131978 Chrysler Cordoba"
       ],
       "fitment_source": "ebay_listing",
@@ -150832,7 +150543,6 @@
         "vehicle_labels": [
           "1959\u20131966 Buick LeSabre",
           "1953\u20131962 Cadillac DeVille",
-          "1959\u20131971 Chrysler 300",
           "1954\u20131958 Buick Century",
           "1959\u20131966 Buick Electra",
           "1959\u20131964 Buick Estate Wagon",
@@ -150858,6 +150568,7 @@
           "1958 Cadillac Series 70 Fleetwood Eldorado",
           "1942 Cadillac Series 75",
           "1946\u20131962 Cadillac Series 75 Fleetwood",
+          "1959\u20131971 Chrysler 300",
           "1975\u20131978 Chrysler Cordoba"
         ],
         "raw_compat_rows": 765,
@@ -151454,13 +151165,13 @@
       "vehicles": [
         "1959\u20131966 Buick LeSabre",
         "1963\u20131966 Buick Riviera",
-        "1959\u20131971 Chrysler 300",
         "1954\u20131958 Buick Century",
         "1953\u20131958 Buick Roadmaster",
         "1954\u20131966 Buick Skylark",
         "1946\u20131962 Cadillac Commercial Chassis",
         "1953\u20131962 Cadillac DeVille",
         "1953\u20131962 Cadillac Eldorado",
+        "1959\u20131971 Chrysler 300",
         "1959\u20131975 Chrysler Imperial",
         "1977\u20131978 Chrysler LeBaron",
         "1959\u20131978 Chrysler New Yorker",
@@ -151938,13 +151649,13 @@
         "vehicle_labels": [
           "1959\u20131966 Buick LeSabre",
           "1963\u20131966 Buick Riviera",
-          "1959\u20131971 Chrysler 300",
           "1954\u20131958 Buick Century",
           "1953\u20131958 Buick Roadmaster",
           "1954\u20131966 Buick Skylark",
           "1946\u20131962 Cadillac Commercial Chassis",
           "1953\u20131962 Cadillac DeVille",
           "1953\u20131962 Cadillac Eldorado",
+          "1959\u20131971 Chrysler 300",
           "1959\u20131975 Chrysler Imperial",
           "1977\u20131978 Chrysler LeBaron",
           "1959\u20131978 Chrysler New Yorker",
@@ -153239,6 +152950,7 @@
         "33208"
       ],
       "vehicles": [
+        "1985\u20131993 Volkswagen Cabriolet",
         "1990\u20131998 Volkswagen Golf",
         "1971\u20131974 Audi 100 Series",
         "1980 Audi 4000",
@@ -153260,7 +152972,6 @@
         "1990\u20131991 Porsche 944",
         "1992\u20131995 Porsche 968",
         "1995\u20131999 Volkswagen Cabrio",
-        "1985\u20131993 Volkswagen Cabriolet",
         "1992\u20131994 Volkswagen Corrado",
         "1974\u20131980 Volkswagen Dasher",
         "1987\u20131993 Volkswagen Fox",
@@ -153547,6 +153258,7 @@
           }
         ],
         "vehicle_labels": [
+          "1985\u20131993 Volkswagen Cabriolet",
           "1990\u20131998 Volkswagen Golf",
           "1971\u20131974 Audi 100 Series",
           "1980 Audi 4000",
@@ -153568,7 +153280,6 @@
           "1990\u20131991 Porsche 944",
           "1992\u20131995 Porsche 968",
           "1995\u20131999 Volkswagen Cabrio",
-          "1985\u20131993 Volkswagen Cabriolet",
           "1992\u20131994 Volkswagen Corrado",
           "1974\u20131980 Volkswagen Dasher",
           "1987\u20131993 Volkswagen Fox",
@@ -155250,9 +154961,10 @@
       "vehicles": [
         "2005\u20132009 Buick LaCrosse",
         "2006\u20132008 Buick Lucerne",
+        "Chevrolet Lumina",
         "1995 Chevrolet Lumina Van"
       ],
-      "fitment_source": "ebay_listing",
+      "fitment_source": "ebay_listing+title",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -155281,6 +154993,16 @@
             "trim_count": null
           },
           {
+            "year_from": null,
+            "year_to": null,
+            "make": "Chevrolet",
+            "model": "Lumina",
+            "notes": "",
+            "source": "title",
+            "confidence": "low",
+            "trim_count": null
+          },
+          {
             "year_from": 1995,
             "year_to": 1995,
             "make": "Chevrolet",
@@ -155294,10 +155016,11 @@
         "vehicle_labels": [
           "2005\u20132009 Buick LaCrosse",
           "2006\u20132008 Buick Lucerne",
+          "Chevrolet Lumina",
           "1995 Chevrolet Lumina Van"
         ],
         "raw_compat_rows": 30,
-        "source": "ebay_listing",
+        "source": "ebay_listing+title",
         "confidence": "high",
         "ebay_item_id": "920263631994",
         "type": "Thermostat",
@@ -155334,14 +155057,14 @@
         "33478"
       ],
       "vehicles": [
-        "1989\u20131994 Isuzu Amigo",
-        "1981\u20131995 Isuzu Pickup",
         "1991\u20131997 Isuzu Rodeo",
         "1984\u20131991 Isuzu Trooper",
         "2000 Ford Mustang",
         "1994\u20131996 Honda Passport",
+        "1989\u20131994 Isuzu Amigo",
         "1981\u20131989 Isuzu I-Mark",
         "1983\u20131992 Isuzu Impulse",
+        "1981\u20131995 Isuzu Pickup",
         "1991\u20131993 Isuzu Stylus",
         "1984\u20131985 Mazda 626",
         "2008 Mazda B3000",
@@ -155730,14 +155453,14 @@
           }
         ],
         "vehicle_labels": [
-          "1989\u20131994 Isuzu Amigo",
-          "1981\u20131995 Isuzu Pickup",
           "1991\u20131997 Isuzu Rodeo",
           "1984\u20131991 Isuzu Trooper",
           "2000 Ford Mustang",
           "1994\u20131996 Honda Passport",
+          "1989\u20131994 Isuzu Amigo",
           "1981\u20131989 Isuzu I-Mark",
           "1983\u20131992 Isuzu Impulse",
+          "1981\u20131995 Isuzu Pickup",
           "1991\u20131993 Isuzu Stylus",
           "1984\u20131985 Mazda 626",
           "2008 Mazda B3000",
@@ -158890,8 +158613,8 @@
       ],
       "vehicles": [
         "1983\u20132000 Toyota Corolla",
-        "1980\u20131998 Toyota Tercel",
         "1996\u20132000 Toyota RAV4",
+        "1980\u20131998 Toyota Tercel",
         "1984\u20131989 Toyota Van"
       ],
       "fitment_source": "ebay_listing+title",
@@ -158947,8 +158670,8 @@
         ],
         "vehicle_labels": [
           "1983\u20132000 Toyota Corolla",
-          "1980\u20131998 Toyota Tercel",
           "1996\u20132000 Toyota RAV4",
+          "1980\u20131998 Toyota Tercel",
           "1984\u20131989 Toyota Van"
         ],
         "raw_compat_rows": 147,
@@ -159811,7 +159534,6 @@
         "337559"
       ],
       "vehicles": [
-        "1982\u20131996 Chevrolet Caprice",
         "1988\u20131990 Buick LeSabre",
         "1991\u20131996 Buick Roadmaster",
         "1987\u20131992 Cadillac Brougham",
@@ -159819,6 +159541,7 @@
         "1985\u20131995 Chevrolet Astro",
         "1985\u20131986 Chevrolet C10",
         "1991\u20132000 Chevrolet C3500",
+        "1982\u20131996 Chevrolet Caprice",
         "1986\u20131987 Chevrolet El Camino",
         "1988\u20131995 Chevrolet G10",
         "1988\u20131995 Chevrolet G20",
@@ -160163,7 +159886,6 @@
           }
         ],
         "vehicle_labels": [
-          "1982\u20131996 Chevrolet Caprice",
           "1988\u20131990 Buick LeSabre",
           "1991\u20131996 Buick Roadmaster",
           "1987\u20131992 Cadillac Brougham",
@@ -160171,6 +159893,7 @@
           "1985\u20131995 Chevrolet Astro",
           "1985\u20131986 Chevrolet C10",
           "1991\u20132000 Chevrolet C3500",
+          "1982\u20131996 Chevrolet Caprice",
           "1986\u20131987 Chevrolet El Camino",
           "1988\u20131995 Chevrolet G10",
           "1988\u20131995 Chevrolet G20",
@@ -161114,70 +160837,6 @@
       ],
       "condition_id": "1500",
       "stock": 8,
-      "interchange": []
-    },
-    {
-      "id": "GJ7OTIZCNPQJEBTFE4SDVTBN",
-      "name": "GM 1991744 Choke Cable 1961 Chevrolet Corvair 2.4 Dash to Engine NOS",
-      "price": 109.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/895a0cf4edad836eba789014f498dd5d3761a6cf/original.jpeg",
-      "url": "https://square.link/u/lkM5VNLS",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "SDPDRYZJWTARP5PND5ZMM6ES",
-      "part_numbers": [
-        "1991744"
-      ],
-      "vehicles": [
-        "1961 Chevrolet Corvair"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "1991744"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 1961,
-            "year_to": 1961,
-            "make": "Chevrolet",
-            "model": "Corvair",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1961 Chevrolet Corvair"
-        ],
-        "raw_compat_rows": 9,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "920102434793",
-        "type": "Choke Cable",
-        "brand": "GM",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Carburetor Parts",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "GM 1991744 Choke Cable 1961 Chevrolet Corvair 2.4 Dash to Engine NOS"
-      },
-      "vehicle_count_raw": 9,
-      "ebay_item_id": "920102434793",
-      "ebay_type": "Choke Cable",
-      "ebay_brand": "GM",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Carburetor Parts",
-      "images": [
-        "../assets/pdp-gallery/GJ7OTIZCNPQJEBTFE4SDVTBN/02.webp",
-        "../assets/pdp-gallery/GJ7OTIZCNPQJEBTFE4SDVTBN/03.webp",
-        "../assets/pdp-gallery/GJ7OTIZCNPQJEBTFE4SDVTBN/04.webp",
-        "../assets/pdp-gallery/GJ7OTIZCNPQJEBTFE4SDVTBN/05.webp",
-        "../assets/pdp-gallery/GJ7OTIZCNPQJEBTFE4SDVTBN/06.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
       "interchange": []
     },
     {
@@ -163569,16 +163228,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "ZGAYED72YWFHYJV6LHJ5763I",
-      "ebay_item_id": "920269939934",
-      "condition_id": "3000",
-      "stock": 1,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Ribbon Cable",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Computers/Tablets & Networking:Computer Cables & Connectors:Drive Cables & Adapters",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -163597,6 +163246,11 @@
         "fetched": true,
         "fetch_title": "Gray Ribbon Cable 3 Connector Internal Flat Data Cable Red Stripe Vintage PC"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920269939934",
+      "ebay_type": "Ribbon Cable",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Computers/Tablets & Networking:Computer Cables & Connectors:Drive Cables & Adapters",
       "images": [
         "../assets/pdp-gallery/J7G4MUP4LWY42ARIE6OQVT74/02.webp",
         "../assets/pdp-gallery/J7G4MUP4LWY42ARIE6OQVT74/03.webp",
@@ -163604,7 +163258,12 @@
         "../assets/pdp-gallery/J7G4MUP4LWY42ARIE6OQVT74/05.webp",
         "../assets/pdp-gallery/J7G4MUP4LWY42ARIE6OQVT74/06.webp",
         "../assets/pdp-gallery/J7G4MUP4LWY42ARIE6OQVT74/07.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "IWOURUNERVT6L3REFGHTTY5S",
@@ -164260,18 +163919,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "OTILTX54NHZ6U6LCA3E4CI3R",
-      "ebay_item_id": "920270050742",
-      "condition_id": "1500",
-      "stock": 1,
       "part_numbers": [
         "1586"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Carburetor Repair Kit",
-      "ebay_brand": "Hygrade",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Carburetor Parts",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -164292,11 +163942,20 @@
         "fetched": true,
         "fetch_title": "Hygrade 1586 Carburetor Repair Kit for Carter BBD 2-Barrel Carb Rebuild Overhaul"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920270050742",
+      "ebay_type": "Carburetor Repair Kit",
+      "ebay_brand": "Hygrade",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Carburetor Parts",
       "images": [
         "../assets/pdp-gallery/6N5XM662QMXQID45NPMUPLK4/02.webp",
         "../assets/pdp-gallery/6N5XM662QMXQID45NPMUPLK4/03.webp",
         "../assets/pdp-gallery/6N5XM662QMXQID45NPMUPLK4/04.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "6O2WQZ7MQVSSVPITZP3ECJY2",
@@ -168427,7 +168086,6 @@
         "1985\u20131989 Dodge Aries",
         "1985\u20131991 Dodge Caravan",
         "1985\u20131990 Dodge Daytona",
-        "1985\u20131990 Dodge Omni",
         "1987\u20131990 Dodge Shadow",
         "1987\u20131989 Chrysler Conquest",
         "1988\u20131989 Chrysler Dynasty",
@@ -168447,6 +168105,7 @@
         "1985\u20131989 Dodge Lancer",
         "1985 Dodge Mini Ram",
         "1990 Dodge Monaco",
+        "1985\u20131990 Dodge Omni",
         "1989\u20131990 Dodge Spirit",
         "1985\u20131987 Plymouth Caravelle",
         "1985\u20131986 Plymouth Horizon",
@@ -168761,7 +168420,6 @@
           "1985\u20131989 Dodge Aries",
           "1985\u20131991 Dodge Caravan",
           "1985\u20131990 Dodge Daytona",
-          "1985\u20131990 Dodge Omni",
           "1987\u20131990 Dodge Shadow",
           "1987\u20131989 Chrysler Conquest",
           "1988\u20131989 Chrysler Dynasty",
@@ -168781,6 +168439,7 @@
           "1985\u20131989 Dodge Lancer",
           "1985 Dodge Mini Ram",
           "1990 Dodge Monaco",
+          "1985\u20131990 Dodge Omni",
           "1989\u20131990 Dodge Spirit",
           "1985\u20131987 Plymouth Caravelle",
           "1985\u20131986 Plymouth Horizon",
@@ -168983,11 +168642,11 @@
         "ACDelco 14089936"
       ],
       "vehicles": [
+        "1987\u20131992 Chevrolet Beretta",
+        "1987\u20131992 Chevrolet Corsica",
         "1987\u20131994 Chevrolet G10",
         "1985\u20131994 Chevrolet G20",
         "1987\u20131995 GMC Jimmy",
-        "1987\u20131992 Chevrolet Beretta",
-        "1987\u20131992 Chevrolet Corsica",
         "1985\u20131989 Chevrolet P20",
         "1985\u20131994 GMC G2500",
         "1985\u20131994 GMC G3500",
@@ -169098,11 +168757,11 @@
           }
         ],
         "vehicle_labels": [
+          "1987\u20131992 Chevrolet Beretta",
+          "1987\u20131992 Chevrolet Corsica",
           "1987\u20131994 Chevrolet G10",
           "1985\u20131994 Chevrolet G20",
           "1987\u20131995 GMC Jimmy",
-          "1987\u20131992 Chevrolet Beretta",
-          "1987\u20131992 Chevrolet Corsica",
           "1985\u20131989 Chevrolet P20",
           "1985\u20131994 GMC G2500",
           "1985\u20131994 GMC G3500",
@@ -175142,16 +174801,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "EUX6MHQBW36JYVRIEWZX4KJ6",
-      "ebay_item_id": "920269800733",
-      "condition_id": "3000",
-      "stock": 1,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "PCIe Power Cable",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Computers/Tablets & Networking:Computer Cables & Connectors:Power Cables & Connectors",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -175170,13 +174819,23 @@
         "fetched": true,
         "fetch_title": "Modular PSU Cable 8 Pin to 6+2 Pin PCIe GPU Power Cable Black Sleeved Used"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920269800733",
+      "ebay_type": "PCIe Power Cable",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Computers/Tablets & Networking:Computer Cables & Connectors:Power Cables & Connectors",
       "images": [
         "../assets/pdp-gallery/Q753GDKIORJCDZ27FMKKPHUL/02.webp",
         "../assets/pdp-gallery/Q753GDKIORJCDZ27FMKKPHUL/03.webp",
         "../assets/pdp-gallery/Q753GDKIORJCDZ27FMKKPHUL/04.webp",
         "../assets/pdp-gallery/Q753GDKIORJCDZ27FMKKPHUL/05.webp",
         "../assets/pdp-gallery/Q753GDKIORJCDZ27FMKKPHUL/06.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "WSUV62NXQH4HGFQRO5STTT62",
@@ -176282,16 +175941,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "PSKIUPF4QLVUA6UJYURSQVJ6",
-      "ebay_item_id": "920269861877",
-      "condition_id": "1000",
-      "stock": 1,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "I/O Shield",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "Computers/Tablets & Networking:Computer Components & Parts:Motherboard Components & Accs:Motherboard Backplates",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -176310,13 +175959,23 @@
         "fetched": true,
         "fetch_title": "Motherboard I/O Shield Rear Backplate PS/2 6 USB LAN 6 Audio Jack Bracket"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920269861877",
+      "ebay_type": "I/O Shield",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "Computers/Tablets & Networking:Computer Components & Parts:Motherboard Components & Accs:Motherboard Backplates",
       "images": [
         "../assets/pdp-gallery/KGO26TVRM6OQRC7EVRENJGG3/02.webp",
         "../assets/pdp-gallery/KGO26TVRM6OQRC7EVRENJGG3/03.webp",
         "../assets/pdp-gallery/KGO26TVRM6OQRC7EVRENJGG3/04.webp",
         "../assets/pdp-gallery/KGO26TVRM6OQRC7EVRENJGG3/05.webp",
         "../assets/pdp-gallery/KGO26TVRM6OQRC7EVRENJGG3/06.webp"
-      ]
+      ],
+      "condition_id": "1000",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "FZRX7QAPWXCDVASS7T7KIZ2K",
@@ -177068,18 +176727,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "PXY5EJJ2PB7BDOYGKNZHDTDX",
-      "ebay_item_id": "920269769727",
-      "condition_id": "3000",
-      "stock": 1,
       "part_numbers": [
         "213-4812"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Alternator",
-      "ebay_brand": "NAPA Power",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Starters, Alternators, ECUs & Wiring:Alternators & Generators",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -177100,12 +176750,21 @@
         "fetched": true,
         "fetch_title": "NAPA Power 213-4812 Alternator Generator 12V 145 Amp Used Tested Working"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920269769727",
+      "ebay_type": "Alternator",
+      "ebay_brand": "NAPA Power",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Starters, Alternators, ECUs & Wiring:Alternators & Generators",
       "images": [
         "../assets/pdp-gallery/W6ZQIZKUTCPID2BUMNBBG4CL/02.webp",
         "../assets/pdp-gallery/W6ZQIZKUTCPID2BUMNBBG4CL/03.webp",
         "../assets/pdp-gallery/W6ZQIZKUTCPID2BUMNBBG4CL/04.webp",
         "../assets/pdp-gallery/W6ZQIZKUTCPID2BUMNBBG4CL/05.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "FPMNHUMHBNJO6KDO2ZKKXCOE",
@@ -177127,10 +176786,9 @@
         "26033578"
       ],
       "vehicles": [
-        "1992\u20131997 Chevrolet K1500 Suburban",
         "1988\u20131997 Chevrolet K1500"
       ],
-      "fitment_source": "ebay_listing+title",
+      "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
       "fitment": {
         "part_numbers": [
@@ -177153,24 +176811,13 @@
             "source": "ebay_compat",
             "confidence": "high",
             "trim_count": null
-          },
-          {
-            "year_from": 1992,
-            "year_to": 1997,
-            "make": "Chevrolet",
-            "model": "K1500 Suburban",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
           }
         ],
         "vehicle_labels": [
-          "1992\u20131997 Chevrolet K1500 Suburban",
           "1988\u20131997 Chevrolet K1500"
         ],
         "raw_compat_rows": 321,
-        "source": "ebay_listing+title",
+        "source": "ebay_listing",
         "confidence": "high",
         "ebay_item_id": "398315289331",
         "type": "Pinion Seal",
@@ -179125,7 +178772,6 @@
         "4238570"
       ],
       "vehicles": [
-        "1989\u20131995 Plymouth Acclaim",
         "1984\u20131993 Chrysler Daytona",
         "1988\u20131993 Chrysler Dynasty",
         "1983\u20131984 Chrysler E Class",
@@ -179133,6 +178779,7 @@
         "1984\u20131993 Dodge Daytona",
         "1988\u20131993 Dodge Dynasty",
         "1983\u20131990 Dodge Omni",
+        "1989\u20131995 Plymouth Acclaim",
         "1983\u20131988 Plymouth Caravelle",
         "1983\u20131990 Plymouth Horizon",
         "1983\u20131989 Plymouth Reliant",
@@ -179283,7 +178930,6 @@
           }
         ],
         "vehicle_labels": [
-          "1989\u20131995 Plymouth Acclaim",
           "1984\u20131993 Chrysler Daytona",
           "1988\u20131993 Chrysler Dynasty",
           "1983\u20131984 Chrysler E Class",
@@ -179291,6 +178937,7 @@
           "1984\u20131993 Dodge Daytona",
           "1988\u20131993 Dodge Dynasty",
           "1983\u20131990 Dodge Omni",
+          "1989\u20131995 Plymouth Acclaim",
           "1983\u20131988 Plymouth Caravelle",
           "1983\u20131990 Plymouth Horizon",
           "1983\u20131989 Plymouth Reliant",
@@ -180608,18 +180255,18 @@
         "National 475003"
       ],
       "vehicles": [
-        "1975\u20131976 Dodge D200",
-        "1975\u20131976 Dodge D300",
-        "1975\u20131976 Dodge W200",
-        "1975\u20131976 Dodge W300",
+        "1969\u20131974 Dodge D200 Pickup",
+        "1969\u20131974 Dodge W200 Pickup",
         "1971\u20131974 Dodge B300 Van",
         "1973\u20131976 Dodge CB300",
+        "1975\u20131976 Dodge D200",
         "1969\u20131974 Dodge D300 Pickup",
         "1969\u20131974 Dodge M300",
         "1974 Dodge M350",
         "1969\u20131974 Dodge P300 Van",
         "1972\u20131974 Dodge R300",
         "1971\u20131974 Dodge RM300",
+        "1975\u20131976 Dodge W200",
         "1969\u20131974 Dodge W300 Pickup",
         "1974 Plymouth PB300 Van"
       ],
@@ -180667,10 +180314,10 @@
             "trim_count": null
           },
           {
-            "year_from": 1975,
-            "year_to": 1976,
+            "year_from": 1969,
+            "year_to": 1974,
             "make": "Dodge",
-            "model": "D300",
+            "model": "D200 Pickup",
             "notes": "",
             "source": "title",
             "confidence": "low",
@@ -180747,10 +180394,10 @@
             "trim_count": null
           },
           {
-            "year_from": 1975,
-            "year_to": 1976,
+            "year_from": 1969,
+            "year_to": 1974,
             "make": "Dodge",
-            "model": "W300",
+            "model": "W200 Pickup",
             "notes": "",
             "source": "title",
             "confidence": "low",
@@ -180778,18 +180425,18 @@
           }
         ],
         "vehicle_labels": [
-          "1975\u20131976 Dodge D200",
-          "1975\u20131976 Dodge D300",
-          "1975\u20131976 Dodge W200",
-          "1975\u20131976 Dodge W300",
+          "1969\u20131974 Dodge D200 Pickup",
+          "1969\u20131974 Dodge W200 Pickup",
           "1971\u20131974 Dodge B300 Van",
           "1973\u20131976 Dodge CB300",
+          "1975\u20131976 Dodge D200",
           "1969\u20131974 Dodge D300 Pickup",
           "1969\u20131974 Dodge M300",
           "1974 Dodge M350",
           "1969\u20131974 Dodge P300 Van",
           "1972\u20131974 Dodge R300",
           "1971\u20131974 Dodge RM300",
+          "1975\u20131976 Dodge W200",
           "1969\u20131974 Dodge W300 Pickup",
           "1974 Plymouth PB300 Van"
         ],
@@ -183078,10 +182725,10 @@
       ],
       "vehicles": [
         "1980\u20131990 Cadillac DeVille",
-        "1986 Cadillac Fleetwood",
         "1980\u20131981 Buick Electra",
         "1980\u20131981 Buick Estate Wagon",
         "1980\u20131981 Buick LeSabre",
+        "1986 Cadillac Fleetwood",
         "1987\u20131990 Chevrolet Blazer",
         "1980\u20131986 Chevrolet C10",
         "1988\u20131990 Chevrolet C1500",
@@ -183524,10 +183171,10 @@
         ],
         "vehicle_labels": [
           "1980\u20131990 Cadillac DeVille",
-          "1986 Cadillac Fleetwood",
           "1980\u20131981 Buick Electra",
           "1980\u20131981 Buick Estate Wagon",
           "1980\u20131981 Buick LeSabre",
+          "1986 Cadillac Fleetwood",
           "1987\u20131990 Chevrolet Blazer",
           "1980\u20131986 Chevrolet C10",
           "1988\u20131990 Chevrolet C1500",
@@ -183909,16 +183556,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "65DYZSJOA2WTEJCFXKN5UUZ2",
-      "ebay_item_id": "920269805543",
-      "condition_id": "1500",
-      "stock": 1,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Shock Absorber",
-      "ebay_brand": "Unbranded",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Steering & Suspension:Shocks, Struts & Assemblies",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -183937,6 +183574,11 @@
         "fetched": true,
         "fetch_title": "NOS Heavy Duty Radial Tuned Shock Absorbers Matched Pair Red Rubber Bushing Eyes"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920269805543",
+      "ebay_type": "Shock Absorber",
+      "ebay_brand": "Unbranded",
+      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Steering & Suspension:Shocks, Struts & Assemblies",
       "images": [
         "../assets/pdp-gallery/B7JONU2OILEHGZF6XX5IFX7F/02.webp",
         "../assets/pdp-gallery/B7JONU2OILEHGZF6XX5IFX7F/03.webp",
@@ -183944,7 +183586,12 @@
         "../assets/pdp-gallery/B7JONU2OILEHGZF6XX5IFX7F/05.webp",
         "../assets/pdp-gallery/B7JONU2OILEHGZF6XX5IFX7F/06.webp",
         "../assets/pdp-gallery/B7JONU2OILEHGZF6XX5IFX7F/07.webp"
-      ]
+      ],
+      "condition_id": "1500",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "GZZTIR7UBCHHBMOANGAXYR4K",
@@ -188380,18 +188027,9 @@
       "category": "other",
       "checkout": true,
       "variation_id": "CRZ5WZ3JVCGO5ERTMMAYNZ7C",
-      "ebay_item_id": "920269643663",
-      "condition_id": "1000",
-      "stock": 1,
       "part_numbers": [
         "XC0012-0015"
       ],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Radio Harness Adapter",
-      "ebay_brand": "Red Wolf",
-      "ebay_category": "Consumer Electronics:Vehicle Electronics & GPS:Car Audio & Video Installation:Wire Harnesses",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -188412,12 +188050,21 @@
         "fetched": true,
         "fetch_title": "RED WOLF XC0012-0015 16 Pin Wiring Harness for Kenwood KDC KRC Radio Power Plug"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920269643663",
+      "ebay_type": "Radio Harness Adapter",
+      "ebay_brand": "Red Wolf",
+      "ebay_category": "Consumer Electronics:Vehicle Electronics & GPS:Car Audio & Video Installation:Wire Harnesses",
       "images": [
         "../assets/pdp-gallery/DOQXJBGNNQ5OZ2JMKUO4ILX7/02.webp",
         "../assets/pdp-gallery/DOQXJBGNNQ5OZ2JMKUO4ILX7/03.webp",
         "../assets/pdp-gallery/DOQXJBGNNQ5OZ2JMKUO4ILX7/04.webp",
         "../assets/pdp-gallery/DOQXJBGNNQ5OZ2JMKUO4ILX7/05.webp"
-      ]
+      ],
+      "condition_id": "1000",
+      "stock": 1,
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "T3BDB647STHC7KFVMJIXGC4A",
@@ -195184,7 +194831,6 @@
       "vehicles": [
         "1989\u20131995 Dodge Caravan",
         "1989\u20131996 Dodge Dakota",
-        "1988\u20131993 Dodge Dynasty",
         "1989\u20131993 Chrysler Daytona",
         "1988\u20131993 Chrysler Dynasty",
         "1989\u20131995 Chrysler LeBaron",
@@ -195193,6 +194839,7 @@
         "1990 Chrysler Town & Country",
         "1989 Dodge Aries",
         "1989\u20131993 Dodge Daytona",
+        "1988\u20131993 Dodge Dynasty",
         "1989\u20131995 Dodge Grand Caravan",
         "1989 Dodge Lancer",
         "1989\u20131994 Dodge Shadow",
@@ -195421,7 +195068,6 @@
         "vehicle_labels": [
           "1989\u20131995 Dodge Caravan",
           "1989\u20131996 Dodge Dakota",
-          "1988\u20131993 Dodge Dynasty",
           "1989\u20131993 Chrysler Daytona",
           "1988\u20131993 Chrysler Dynasty",
           "1989\u20131995 Chrysler LeBaron",
@@ -195430,6 +195076,7 @@
           "1990 Chrysler Town & Country",
           "1989 Dodge Aries",
           "1989\u20131993 Dodge Daytona",
+          "1988\u20131993 Dodge Dynasty",
           "1989\u20131995 Dodge Grand Caravan",
           "1989 Dodge Lancer",
           "1989\u20131994 Dodge Shadow",
@@ -196220,8 +195867,8 @@
         "RY-119"
       ],
       "vehicles": [
-        "1989\u20131995 Chrysler LeBaron",
         "1988 Chrysler Dynasty",
+        "1989\u20131995 Chrysler LeBaron",
         "1988\u20131991 Dodge Dynasty"
       ],
       "fitment_source": "ebay_listing",
@@ -196264,8 +195911,8 @@
           }
         ],
         "vehicle_labels": [
-          "1989\u20131995 Chrysler LeBaron",
           "1988 Chrysler Dynasty",
+          "1989\u20131995 Chrysler LeBaron",
           "1988\u20131991 Dodge Dynasty"
         ],
         "raw_compat_rows": 123,
@@ -197618,8 +197265,8 @@
         "TH-61"
       ],
       "vehicles": [
-        "1984\u20131986 Chrysler Laser",
         "1988\u20131990 Chrysler Dynasty",
+        "1984\u20131986 Chrysler Laser",
         "1988\u20131993 Dodge Dynasty"
       ],
       "fitment_source": "ebay_listing",
@@ -197662,8 +197309,8 @@
           }
         ],
         "vehicle_labels": [
-          "1984\u20131986 Chrysler Laser",
           "1988\u20131990 Chrysler Dynasty",
+          "1984\u20131986 Chrysler Laser",
           "1988\u20131993 Dodge Dynasty"
         ],
         "raw_compat_rows": 47,
@@ -200828,10 +200475,10 @@
         "045-0323"
       ],
       "vehicles": [
+        "1990\u20131996 Chevrolet Beretta",
         "1990\u20131999 Chevrolet Cavalier",
         "1994\u20132002 Chevrolet S10",
         "1993\u20131996 Buick Century",
-        "1990\u20131996 Chevrolet Beretta",
         "1990\u20131996 Chevrolet Corsica",
         "1994\u20132002 GMC Sonoma",
         "1995\u20132000 Pontiac Sunfire",
@@ -200937,10 +200584,10 @@
           }
         ],
         "vehicle_labels": [
+          "1990\u20131996 Chevrolet Beretta",
           "1990\u20131999 Chevrolet Cavalier",
           "1994\u20132002 Chevrolet S10",
           "1993\u20131996 Buick Century",
-          "1990\u20131996 Chevrolet Beretta",
           "1990\u20131996 Chevrolet Corsica",
           "1994\u20132002 GMC Sonoma",
           "1995\u20132000 Pontiac Sunfire",
@@ -200989,10 +200636,10 @@
         "PV1023"
       ],
       "vehicles": [
-        "1989\u20131994 Isuzu Amigo",
-        "1989\u20131995 Isuzu Pickup",
         "1989\u20131991 Isuzu Trooper",
         "1994\u20131996 Honda Passport",
+        "1989\u20131994 Isuzu Amigo",
+        "1989\u20131995 Isuzu Pickup",
         "1991\u20131997 Isuzu Rodeo"
       ],
       "fitment_source": "ebay_listing",
@@ -201060,10 +200707,10 @@
           }
         ],
         "vehicle_labels": [
-          "1989\u20131994 Isuzu Amigo",
-          "1989\u20131995 Isuzu Pickup",
           "1989\u20131991 Isuzu Trooper",
           "1994\u20131996 Honda Passport",
+          "1989\u20131994 Isuzu Amigo",
+          "1989\u20131995 Isuzu Pickup",
           "1991\u20131997 Isuzu Rodeo"
         ],
         "raw_compat_rows": 71,
@@ -207589,10 +207236,10 @@
         "611-065.1"
       ],
       "vehicles": [
-        "1984\u20131988 Nissan 200SX",
         "1991\u20131994 INFINITI G20",
         "1990\u20131994 INFINITI Q45",
-        "1993\u20131994 Mercury Villager"
+        "1993\u20131994 Mercury Villager",
+        "1984\u20131988 Nissan 200SX"
       ],
       "fitment_source": "ebay_listing",
       "fitment_confidence": "high",
@@ -207645,10 +207292,10 @@
           }
         ],
         "vehicle_labels": [
-          "1984\u20131988 Nissan 200SX",
           "1991\u20131994 INFINITI G20",
           "1990\u20131994 INFINITI Q45",
-          "1993\u20131994 Mercury Villager"
+          "1993\u20131994 Mercury Villager",
+          "1984\u20131988 Nissan 200SX"
         ],
         "raw_compat_rows": 46,
         "source": "ebay_listing",
@@ -207947,9 +207594,9 @@
         "WC37599"
       ],
       "vehicles": [
-        "1989\u20131993 Isuzu Amigo",
-        "1991\u20132004 Isuzu Rodeo",
         "1994\u20132002 Honda Passport",
+        "1991\u20132004 Isuzu Rodeo",
+        "1989\u20131993 Isuzu Amigo",
         "2002\u20132004 Isuzu Axiom",
         "1984\u20131995 Isuzu Pickup",
         "2001\u20132003 Isuzu Rodeo Sport",
@@ -208038,9 +207685,9 @@
           }
         ],
         "vehicle_labels": [
-          "1989\u20131993 Isuzu Amigo",
-          "1991\u20132004 Isuzu Rodeo",
           "1994\u20132002 Honda Passport",
+          "1991\u20132004 Isuzu Rodeo",
+          "1989\u20131993 Isuzu Amigo",
           "2002\u20132004 Isuzu Axiom",
           "1984\u20131995 Isuzu Pickup",
           "2001\u20132003 Isuzu Rodeo Sport",
@@ -208610,5 +208257,5 @@
       "vehicles": []
     }
   ],
-  "fitment_built": "2026-12-19T14:34:55Z"
+  "fitment_built": "2026-12-20T14:34:10Z"
 }
