@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20T14:34:10Z",
+  "updated": "2026-12-21T14:34:08Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1305,
+  "count": 1304,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -7014,72 +7014,6 @@
       ],
       "condition_id": "1000",
       "stock": 1
-    },
-    {
-      "id": "4LLDCPFRMRLWWAD6PDTSFZHX",
-      "name": "Carlson 17415 Rear Parking Brake Hardware Kit NOS 2006-2010 Hyundai Sonata",
-      "price": 30.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9b48732768cc9b8171ea0fa5ce0ba526ef96c5f7/original.jpeg",
-      "url": "https://square.link/u/VILn81ch",
-      "category": "brake",
-      "checkout": true,
-      "variation_id": "B2CR6GBPN5LVARU73I6URA3R",
-      "part_numbers": [
-        "17415",
-        "H17544",
-        "HW17415"
-      ],
-      "vehicles": [
-        "2006\u20132010 Hyundai Sonata"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "17415",
-          "H17544",
-          "HW17415"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 2006,
-            "year_to": 2010,
-            "make": "Hyundai",
-            "model": "Sonata",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "2006\u20132010 Hyundai Sonata"
-        ],
-        "raw_compat_rows": 30,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "398357173571",
-        "type": "Parking Brake Hardware Kit",
-        "brand": "Carlson",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Carlson 17415 Rear Parking Brake Hardware Kit NOS 2006-2010 Hyundai Sonata"
-      },
-      "vehicle_count_raw": 30,
-      "ebay_item_id": "398357173571",
-      "ebay_type": "Parking Brake Hardware Kit",
-      "ebay_brand": "Carlson",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Pad & Shoe Hardware",
-      "images": [
-        "../assets/pdp-gallery/4LLDCPFRMRLWWAD6PDTSFZHX/02.webp",
-        "../assets/pdp-gallery/4LLDCPFRMRLWWAD6PDTSFZHX/03.webp",
-        "../assets/pdp-gallery/4LLDCPFRMRLWWAD6PDTSFZHX/04.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
     },
     {
       "id": "4MZ6WUNUZP4F7WAAYYXBBKUO",
@@ -208257,5 +208191,5 @@
       "vehicles": []
     }
   ],
-  "fitment_built": "2026-12-20T14:34:10Z"
+  "fitment_built": "2026-12-21T14:34:08Z"
 }
