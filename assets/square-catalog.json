@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21T23:08:10Z",
+  "updated": "2026-12-23T14:34:20Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1303,
+  "count": 1301,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -28012,96 +28012,6 @@
       ],
       "condition_id": "1500",
       "stock": 1
-    },
-    {
-      "id": "MV4FACZJQKOQZGNFCYJA6MDF",
-      "name": "NJA R245 Relined Drum Brake Shoes 9.5x2 Chevrolet Camaro Chevelle Nova 69-79",
-      "price": 34.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/fcaab8469f1716b5c04f60c7e2ba2026da2e0664/original.jpeg",
-      "url": "https://square.link/u/I4WUnOr3",
-      "category": "brake",
-      "checkout": true,
-      "variation_id": "FMVLPUKMEZKV6PVDZJF4E4N2",
-      "part_numbers": [
-        "R245",
-        "242PG",
-        "Z242D"
-      ],
-      "vehicles": [
-        "1967\u20131981 Chevrolet Camaro",
-        "1967\u20131973 Chevrolet Chevelle",
-        "1969\u20131979 Chevrolet Nova"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "R245",
-          "242PG",
-          "Z242D"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 1967,
-            "year_to": 1981,
-            "make": "Chevrolet",
-            "model": "Camaro",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1967,
-            "year_to": 1973,
-            "make": "Chevrolet",
-            "model": "Chevelle",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1969,
-            "year_to": 1979,
-            "make": "Chevrolet",
-            "model": "Nova",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1967\u20131981 Chevrolet Camaro",
-          "1967\u20131973 Chevrolet Chevelle",
-          "1969\u20131979 Chevrolet Nova"
-        ],
-        "raw_compat_rows": 808,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "398391452944",
-        "type": "Drum Brake Shoe",
-        "brand": "NJA",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Shoes",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "NJA R245 Relined Drum Brake Shoes 9.5x2 Chevrolet Camaro Chevelle Nova 69-79"
-      },
-      "vehicle_count_raw": 808,
-      "ebay_item_id": "398391452944",
-      "ebay_type": "Drum Brake Shoe",
-      "ebay_brand": "NJA",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Brakes & Brake Parts:Brake Shoes",
-      "images": [
-        "../assets/pdp-gallery/MV4FACZJQKOQZGNFCYJA6MDF/02.webp",
-        "../assets/pdp-gallery/MV4FACZJQKOQZGNFCYJA6MDF/03.webp",
-        "../assets/pdp-gallery/MV4FACZJQKOQZGNFCYJA6MDF/04.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
     },
     {
       "id": "L65F3756PSQ2AZ4DLLLZESSB",
@@ -141064,6 +140974,53 @@
       "vehicles": []
     },
     {
+      "id": "75QFSIOCOPYTCA3B53LDDCQJ",
+      "name": "FitNation Echelon Flex Bike Folding Recumbent Exercise Bike Backrest Bands Used",
+      "price": 59.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8d2bf8b79726f29405e128179b88a9c13f5c1574/original.jpeg",
+      "url": "https://square.link/u/cLiMJrTH",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "7RPCSL6FHTJ6UEYYRS2XUXLX",
+      "ebay_item_id": "920283466537",
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Recumbent/Semi-Recumbent",
+      "ebay_brand": "FitNation",
+      "ebay_category": "Sporting Goods:Fitness, Running & Yoga:Cardio Equipment:Exercise Bikes",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [],
+        "interchange": [],
+        "vehicles": [],
+        "vehicle_labels": [],
+        "raw_compat_rows": 0,
+        "source": "ebay_listing",
+        "confidence": "medium",
+        "ebay_item_id": "920283466537",
+        "type": "Recumbent/Semi-Recumbent",
+        "brand": "FitNation",
+        "ebay_category": "Sporting Goods:Fitness, Running & Yoga:Cardio Equipment:Exercise Bikes",
+        "ebay_category_id": "58102",
+        "fetched": true,
+        "fetch_title": "FitNation Echelon Flex Bike Folding Recumbent Exercise Bike Backrest Bands Used"
+      },
+      "images": [
+        "../assets/pdp-gallery/75QFSIOCOPYTCA3B53LDDCQJ/02.webp",
+        "../assets/pdp-gallery/75QFSIOCOPYTCA3B53LDDCQJ/03.webp",
+        "../assets/pdp-gallery/75QFSIOCOPYTCA3B53LDDCQJ/04.webp",
+        "../assets/pdp-gallery/75QFSIOCOPYTCA3B53LDDCQJ/05.webp",
+        "../assets/pdp-gallery/75QFSIOCOPYTCA3B53LDDCQJ/06.webp",
+        "../assets/pdp-gallery/75QFSIOCOPYTCA3B53LDDCQJ/07.webp"
+      ]
+    },
+    {
       "id": "X6GZ3V7TK4MCW7S45HRFIMYH",
       "name": "FitzAll 41437A Trans Oil Temp Sensor F4A41 F4A42 F4A51 F5A51 OE 46386-39050 NOS",
       "price": 12.99,
@@ -194319,237 +194276,6 @@
       "stock": 1
     },
     {
-      "id": "ZDNALWPKEN34Y57SYZN54FVG",
-      "name": "Standard PS-155 Oil Pressure Switch NOS 82-86 Buick Skyhawk Chevy Citation",
-      "price": 19.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/bee45dd41e9da17f5c3e6239df9c1bf9ec57143b/original.jpeg",
-      "url": "https://square.link/u/y9BqFseN",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "S76KL5P7C7J2XSESRVRGBPP4",
-      "part_numbers": [
-        "PS-155"
-      ],
-      "vehicles": [
-        "1983\u20131986 Buick Skyhawk",
-        "1982\u20131985 Chevrolet Citation",
-        "1977\u20131985 Buick Century",
-        "1980\u20131981 Buick Skylark",
-        "1982\u20131986 Cadillac Cimarron",
-        "1979\u20131984 Chevrolet C60",
-        "1979\u20131986 Chevrolet C70",
-        "1986\u20131987 Chevrolet Camaro",
-        "1982\u20131986 Chevrolet Cavalier",
-        "1982\u20131986 Chevrolet Celebrity",
-        "1981\u20131988 Chevrolet Corvette",
-        "1983\u20131991 Chevrolet G20",
-        "1983\u20131991 Chevrolet G30",
-        "1985\u20131986 Chevrolet Monte Carlo",
-        "1987\u20131990 GMC C6000"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "PS-155"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 1977,
-            "year_to": 1985,
-            "make": "Buick",
-            "model": "Century",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1983,
-            "year_to": 1986,
-            "make": "Buick",
-            "model": "Skyhawk",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1980,
-            "year_to": 1981,
-            "make": "Buick",
-            "model": "Skylark",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1982,
-            "year_to": 1986,
-            "make": "Cadillac",
-            "model": "Cimarron",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1979,
-            "year_to": 1984,
-            "make": "Chevrolet",
-            "model": "C60",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1979,
-            "year_to": 1986,
-            "make": "Chevrolet",
-            "model": "C70",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1986,
-            "year_to": 1987,
-            "make": "Chevrolet",
-            "model": "Camaro",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1982,
-            "year_to": 1986,
-            "make": "Chevrolet",
-            "model": "Cavalier",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1982,
-            "year_to": 1986,
-            "make": "Chevrolet",
-            "model": "Celebrity",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1982,
-            "year_to": 1985,
-            "make": "Chevrolet",
-            "model": "Citation",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1981,
-            "year_to": 1988,
-            "make": "Chevrolet",
-            "model": "Corvette",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1983,
-            "year_to": 1991,
-            "make": "Chevrolet",
-            "model": "G20",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1983,
-            "year_to": 1991,
-            "make": "Chevrolet",
-            "model": "G30",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1985,
-            "year_to": 1986,
-            "make": "Chevrolet",
-            "model": "Monte Carlo",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1987,
-            "year_to": 1990,
-            "make": "GMC",
-            "model": "C6000",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1983\u20131986 Buick Skyhawk",
-          "1982\u20131985 Chevrolet Citation",
-          "1977\u20131985 Buick Century",
-          "1980\u20131981 Buick Skylark",
-          "1982\u20131986 Cadillac Cimarron",
-          "1979\u20131984 Chevrolet C60",
-          "1979\u20131986 Chevrolet C70",
-          "1986\u20131987 Chevrolet Camaro",
-          "1982\u20131986 Chevrolet Cavalier",
-          "1982\u20131986 Chevrolet Celebrity",
-          "1981\u20131988 Chevrolet Corvette",
-          "1983\u20131991 Chevrolet G20",
-          "1983\u20131991 Chevrolet G30",
-          "1985\u20131986 Chevrolet Monte Carlo",
-          "1987\u20131990 GMC C6000"
-        ],
-        "raw_compat_rows": 1002,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "398347273083",
-        "type": "Oil Pressure Switch",
-        "brand": "Standard Motor Products",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Engine Sensors & Switches",
-        "ebay_category_id": "262125",
-        "fetched": true,
-        "fetch_title": "Standard PS-155 Oil Pressure Switch NOS 82-86 Buick Skyhawk Chevy Citation"
-      },
-      "vehicle_count_raw": 1002,
-      "ebay_item_id": "398347273083",
-      "ebay_type": "Oil Pressure Switch",
-      "ebay_brand": "Standard Motor Products",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Engine Sensors & Switches",
-      "images": [
-        "../assets/pdp-gallery/ZDNALWPKEN34Y57SYZN54FVG/02.webp",
-        "../assets/pdp-gallery/ZDNALWPKEN34Y57SYZN54FVG/03.webp",
-        "../assets/pdp-gallery/ZDNALWPKEN34Y57SYZN54FVG/04.webp",
-        "../assets/pdp-gallery/ZDNALWPKEN34Y57SYZN54FVG/05.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
-    },
-    {
       "id": "K6XSAJJVZLNAO24PWXYZJLYQ",
       "name": "Standard PS-226 Oil Pressure Switch NOS Sender 1982-1999 Volkswagen Jetta Golf",
       "price": 24.99,
@@ -204080,56 +203806,6 @@
       "vehicles": []
     },
     {
-      "id": "E6RONW75GFZXXBQ6IHYPMYMT",
-      "name": "Used Nidec NSAE001N04 Tankless Water Heater Flow Control Valve Assembly Tested",
-      "price": 99.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4fbc7a833efbd73f8cba7cf366dcf638ffdbcae2/original.jpeg",
-      "url": "https://square.link/u/2sBrwMCd",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "HHVUKIIJCEUDNH42KKXJ7GGU",
-      "part_numbers": [
-        "NSAE001N04"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "medium",
-      "fitment": {
-        "part_numbers": [
-          "NSAE001N04"
-        ],
-        "interchange": [],
-        "vehicles": [],
-        "vehicle_labels": [],
-        "raw_compat_rows": 0,
-        "source": "ebay_listing",
-        "confidence": "medium",
-        "ebay_item_id": "920051389816",
-        "type": "Flow Control Valve",
-        "brand": "Nidec",
-        "ebay_category": "Home & Garden:Home Improvement:Heating, Cooling & Air:Water Heaters:Water Heater Parts",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Used Nidec NSAE001N04 Tankless Water Heater Flow Control Valve Assembly Tested"
-      },
-      "vehicle_count_raw": 0,
-      "ebay_item_id": "920051389816",
-      "ebay_type": "Flow Control Valve",
-      "ebay_brand": "Nidec",
-      "ebay_category": "Home & Garden:Home Improvement:Heating, Cooling & Air:Water Heaters:Water Heater Parts",
-      "images": [
-        "../assets/pdp-gallery/E6RONW75GFZXXBQ6IHYPMYMT/02.webp",
-        "../assets/pdp-gallery/E6RONW75GFZXXBQ6IHYPMYMT/03.webp",
-        "../assets/pdp-gallery/E6RONW75GFZXXBQ6IHYPMYMT/04.webp",
-        "../assets/pdp-gallery/E6RONW75GFZXXBQ6IHYPMYMT/05.webp",
-        "../assets/pdp-gallery/E6RONW75GFZXXBQ6IHYPMYMT/06.webp",
-        "../assets/pdp-gallery/E6RONW75GFZXXBQ6IHYPMYMT/07.webp"
-      ],
-      "condition_id": "3000",
-      "stock": 1,
-      "interchange": [],
-      "vehicles": []
-    },
-    {
       "id": "RGHKPYTQYG4SCVSYEN6N3HJF",
       "name": "Used Set of 4 Small Plate Casters Swivel Black Rubber Project Cart DIY",
       "price": 12.99,
@@ -208112,5 +207788,5 @@
       "vehicles": []
     }
   ],
-  "fitment_built": "2026-12-21T23:08:10Z"
+  "fitment_built": "2026-12-23T14:34:20Z"
 }
