@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T14:34:20Z",
+  "updated": "2026-12-24T14:34:12Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1301,
+  "count": 1300,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -140982,17 +140982,6 @@
       "category": "other",
       "checkout": true,
       "variation_id": "7RPCSL6FHTJ6UEYYRS2XUXLX",
-      "ebay_item_id": "920283466537",
-      "condition_id": "3000",
-      "stock": 1,
-      "pickup_only": true,
-      "part_numbers": [],
-      "interchange": [],
-      "vehicles": [],
-      "vehicle_count_raw": 0,
-      "ebay_type": "Recumbent/Semi-Recumbent",
-      "ebay_brand": "FitNation",
-      "ebay_category": "Sporting Goods:Fitness, Running & Yoga:Cardio Equipment:Exercise Bikes",
       "fitment_source": "ebay_listing",
       "fitment_confidence": "medium",
       "fitment": {
@@ -141011,6 +141000,11 @@
         "fetched": true,
         "fetch_title": "FitNation Echelon Flex Bike Folding Recumbent Exercise Bike Backrest Bands Used"
       },
+      "vehicle_count_raw": 0,
+      "ebay_item_id": "920283466537",
+      "ebay_type": "Recumbent/Semi-Recumbent",
+      "ebay_brand": "FitNation",
+      "ebay_category": "Sporting Goods:Fitness, Running & Yoga:Cardio Equipment:Exercise Bikes",
       "images": [
         "../assets/pdp-gallery/75QFSIOCOPYTCA3B53LDDCQJ/02.webp",
         "../assets/pdp-gallery/75QFSIOCOPYTCA3B53LDDCQJ/03.webp",
@@ -141018,7 +141012,13 @@
         "../assets/pdp-gallery/75QFSIOCOPYTCA3B53LDDCQJ/05.webp",
         "../assets/pdp-gallery/75QFSIOCOPYTCA3B53LDDCQJ/06.webp",
         "../assets/pdp-gallery/75QFSIOCOPYTCA3B53LDDCQJ/07.webp"
-      ]
+      ],
+      "condition_id": "3000",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": []
     },
     {
       "id": "X6GZ3V7TK4MCW7S45HRFIMYH",
@@ -192577,81 +192577,6 @@
       "interchange": []
     },
     {
-      "id": "MINBUI5G2W2625ZE2WEIP6Z3",
-      "name": "Standard Motor Products SG12 O2 Sensor 1.6 1.8 84-89 Honda Accord Acura Integra",
-      "price": 24.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a983b0d0d6eef34c073c3e5d77f0093e4186b76a/original.jpeg",
-      "url": "https://square.link/u/9KvuiMcM",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "PDHXVPFVHD5S76TACR6EE6TL",
-      "part_numbers": [
-        "SG12"
-      ],
-      "vehicles": [
-        "1984\u20131989 Honda Accord",
-        "1986\u20131991 Acura Integra"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "SG12"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 1986,
-            "year_to": 1991,
-            "make": "Acura",
-            "model": "Integra",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1984,
-            "year_to": 1989,
-            "make": "Honda",
-            "model": "Accord",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1984\u20131989 Honda Accord",
-          "1986\u20131991 Acura Integra"
-        ],
-        "raw_compat_rows": 75,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "398350698065",
-        "type": "Oxygen Sensor",
-        "brand": "Standard Motor Products",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exhaust & Emission Systems:Oxygen Sensors",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "Standard Motor Products SG12 O2 Sensor 1.6 1.8 84-89 Honda Accord Acura Integra"
-      },
-      "vehicle_count_raw": 75,
-      "ebay_item_id": "398350698065",
-      "ebay_type": "Oxygen Sensor",
-      "ebay_brand": "Standard Motor Products",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Exhaust & Emission Systems:Oxygen Sensors",
-      "images": [
-        "../assets/pdp-gallery/MINBUI5G2W2625ZE2WEIP6Z3/02.webp",
-        "../assets/pdp-gallery/MINBUI5G2W2625ZE2WEIP6Z3/03.webp",
-        "../assets/pdp-gallery/MINBUI5G2W2625ZE2WEIP6Z3/04.webp",
-        "../assets/pdp-gallery/MINBUI5G2W2625ZE2WEIP6Z3/05.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
-    },
-    {
       "id": "NNQF25GMSR6E5ZYBS2VUBNUB",
       "name": "Standard Motor Products SLS-131 Stoplight Switch NOS Skylark Riviera 91-91",
       "price": 19.99,
@@ -207788,5 +207713,5 @@
       "vehicles": []
     }
   ],
-  "fitment_built": "2026-12-23T14:34:20Z"
+  "fitment_built": "2026-12-24T14:34:12Z"
 }
