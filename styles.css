@@ -2915,6 +2915,10 @@ ul.pagination .disabled .page {
   width: 44px;
   height: 44px;
 }
+.pdp-cart-drawer .btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
 .pdp-cart-qty:disabled {
   opacity: 0.35;
   cursor: not-allowed;

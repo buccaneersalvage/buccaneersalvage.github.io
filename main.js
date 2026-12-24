@@ -100,6 +100,30 @@
   const CHECKOUT_API = "https://buc-square-checkout.jollyroger1480.workers.dev/checkout";
   const SLUGS_URL = "/assets/pdp-slugs.json?v=4c495f7b67"; // keep in sync with store.js (test_pdp_slugs)
   let pdpSlugs = Object.create(null);
+  // Published shipping rates (Square id -> dollars, null = no known rate). A cart saved
+  // before an item lost its rate must not check out with no shipping.
+  let shipRates = null;
+  let shipRatesAsked = false;
+  const QUOTE_NOTE =
+    "An item in your cart has no set shipping price. Remove it, or contact us for a shipping quote.";
+
+  function needsQuote(id) {
+    return !!shipRates && shipRates[id] === null;
+  }
+
+  function loadShipRates() {
+    if (shipRatesAsked) return;
+    shipRatesAsked = true;
+    fetch("/assets/ship-rates.json", { cache: "no-cache", credentials: "same-origin" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((rates) => {
+        if (rates && typeof rates === "object" && !Array.isArray(rates)) {
+          shipRates = rates;
+          render();
+        }
+      })
+      .catch(() => {});
+  }
 
   // The cart renders on pages at any depth (/, /p/, /v/, /c/, /b/, /shame/)
   // and its lines come from localStorage written on other pages, so relative
@@ -367,8 +391,10 @@
     // link — it has no way to encode "qty 2". Only show it at qty 1; any
     // higher quantity must go through "Checkout all items" (combined-cart
     // Worker), which actually knows the quantity and checks real stock.
+    const quote = needsQuote(it.id);
+    const ship = quote ? "Contact for shipping" : it.ship;
     const checkout =
-      it.qty === 1 && isSafeCheckout(it.checkout)
+      shipRates && !quote && it.qty === 1 && isSafeCheckout(it.checkout)
         ? `<a class="pdp-cart-line-pay" href="${escapeHtml(it.checkout)}" target="_blank" rel="noopener noreferrer">Checkout</a>`
         : "";
     const atCap = it.stock != null && it.qty >= it.stock;
@@ -377,7 +403,7 @@
       ${img}
       <div class="pdp-cart-line-meta">
         <a class="pdp-cart-line-title" href="${escapeHtml(pdp)}">${escapeHtml(it.title)}</a>
-        <p class="pdp-cart-line-price">${escapeHtml(it.price || money(it.cents))}${it.ship ? ` · ${escapeHtml(it.ship)}` : ""}</p>
+        <p class="pdp-cart-line-price">${escapeHtml(it.price || money(it.cents))}${ship ? ` · ${escapeHtml(ship)}` : ""}</p>
         <div class="pdp-cart-line-ops">
           <button type="button" class="pdp-cart-qty" data-cart-act="dec" data-id="${escapeHtml(it.id)}" aria-label="Fewer">−</button>
           <span class="pdp-cart-qty-n">${it.qty}</span>
@@ -412,6 +438,7 @@
   function render() {
     const items = load();
     const n = countOf(items);
+    if (n) loadShipRates();
     paintBadge(n);
     syncAddButtons(items);
     const body = document.getElementById("pdpCartBody");
@@ -438,10 +465,12 @@
       `</div>` +
       `<div class="pdp-cart-lines">${items.map(lineHtml).join("")}</div>` +
       `<p class="pdp-cart-price">Subtotal ${escapeHtml(money(sub))}</p>`;
+    const quote = items.some((it) => needsQuote(it.id));
     if (note) {
       note.hidden = false;
-      note.textContent =
-        items.length === 1
+      note.textContent = quote
+        ? QUOTE_NOTE
+        : items.length === 1
           ? "Local pickup by confirmed appointment only in Carbondale, PA. Checkout opens Square with this item's real shipping."
           : "Local pickup by confirmed appointment only in Carbondale, PA. Checkout opens one Square order for everything in the cart. Square will ask for a ship-to address; pickup is also fine.";
     }
@@ -449,8 +478,9 @@
       checkout.hidden = false;
       checkout.removeAttribute("hidden");
       checkout.removeAttribute("href");
-      checkout.removeAttribute("aria-disabled");
-      checkout.disabled = false;
+      checkout.disabled = quote;
+      if (quote) checkout.setAttribute("aria-disabled", "true");
+      else checkout.removeAttribute("aria-disabled");
       checkout.textContent = items.length > 1 ? "Checkout all items" : "Continue to checkout";
     }
   }
@@ -484,13 +514,14 @@
 
   async function startCheckout(btn) {
     const items = load();
-    if (!items.length) return;
+    if (!items.length || items.some((it) => needsQuote(it.id))) return;
     // Bug fixed 2026-08-19: this shortcut opened the item's pre-built (qty-1)
     // payment link for ANY single-item cart, silently dropping qty>1 instead
     // of checking out that many. Only take the shortcut at qty===1; anything
     // else falls through to the combined-cart Worker, which now also
     // enforces real stock (see cf-checkout-worker/src/index.js).
-    if (items.length === 1 && items[0].qty === 1 && isSafeCheckout(items[0].checkout)) {
+    // No rates loaded: the Worker checks the shipping instead of the saved link.
+    if (shipRates && items.length === 1 && items[0].qty === 1 && isSafeCheckout(items[0].checkout)) {
       window.open(items[0].checkout, "_blank", "noopener,noreferrer");
       return;
     }
@@ -512,12 +543,16 @@
         throw new Error((data && data.error) || "checkout_failed");
       }
       window.open(url, "_blank", "noopener,noreferrer");
-    } catch (_) {
+    } catch (err) {
       const note = document.querySelector("#pdpCartDrawer .pdp-cart-note");
       if (note) {
         note.hidden = false;
         note.textContent =
-          "Could not open combined checkout. Use Checkout on each line, or try again.";
+          err && err.message === "shipping_unknown"
+            ? QUOTE_NOTE
+            : shipRates
+              ? "Could not open combined checkout. Use Checkout on each line, or try again."
+              : "Could not open checkout. Please try again.";
       }
     } finally {
       if (btn && btn.isConnected) {
@@ -600,7 +635,7 @@
   }
 
   function catalogItemToCart(item, qty) {
-    if (!item || item.checkout === false) return null;
+    if (!item || item.checkout === false || item.ship_unknown === true) return null;
     return normalize({
       id: item.id,
       title: item.name,
@@ -623,7 +658,7 @@
     if (!wanted.length) return;
     let cat;
     try {
-      const res = await fetch("/assets/store-catalog.json?v=70629700ae", { credentials: "same-origin" });
+      const res = await fetch("/assets/store-catalog.json?v=eb2079d165", { credentials: "same-origin" });
       cat = await res.json();
     } catch (_) {
       return;

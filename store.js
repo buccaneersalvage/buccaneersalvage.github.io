@@ -6,7 +6,7 @@
    * Search + category + price filter + sort + pagination (not the full catalog at once).
    * Commerce-style facets; brand-dark gold cards; cores warn on-card.
    */
-  const CATALOG_URL = "assets/store-catalog.json?v=70629700ae";
+  const CATALOG_URL = "assets/store-catalog.json?v=eb2079d165";
   const SLUGS_URL = "assets/pdp-slugs.json?v=4c495f7b67"; // keep in sync with main.js (test_pdp_slugs)
   const CORE_WARN = "FOR PARTS OR REBUILD · UNTESTED · NO RETURNS";
   const DEFAULT_PAGE = 24;
@@ -1056,7 +1056,12 @@
       : `<div class="st-card-ph" aria-hidden="true"></div>`;
     const ribbon = core ? `<span class="st-ribbon">FOR PARTS · UNTESTED · NO RETURNS</span>` : "";
     const warn = core ? `<p class="st-warn">${escapeHtml(CORE_WARN)}</p>` : "";
-    const cta = core ? "View details - for parts · no returns" : "View details";
+    const shipUnknown = item.ship_unknown === true; // no known rate: not sold online
+    const cta = shipUnknown
+      ? "Contact for shipping"
+      : core
+      ? "View details - for parts · no returns"
+      : "View details";
     const tip = core
       ? "For parts or rebuild only. Untested. No returns. View product details."
       : "View product details";
@@ -1067,7 +1072,7 @@
         ? ` data-stock="${escapeAttr(String(Math.floor(stockN)))}"`
         : "";
     const addBtn =
-      checkoutUrl && /^https:\/\/(?:[\w-]+\.)?square\.link\//i.test(checkoutUrl)
+      !shipUnknown && checkoutUrl && /^https:\/\/(?:[\w-]+\.)?square\.link\//i.test(checkoutUrl)
         ? `<button type="button" class="st-add-cart pdp-add-cart" data-id="${escapeAttr(id)}" data-title="${escapeAttr(item.name || "")}" data-price="${escapeAttr(priceLabel)}" data-photo="${escapeAttr(imgUrl || fallback)}" data-checkout="${escapeAttr(checkoutUrl)}"${stockAttr}>Add to cart</button>`
         : "";
     const vehHint = Array.isArray(item.vehicles)
