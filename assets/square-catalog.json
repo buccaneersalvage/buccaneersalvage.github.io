@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25T14:34:42Z",
+  "updated": "2026-12-26T14:34:17Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1297,
+  "count": 1295,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -32751,95 +32751,6 @@
       ],
       "condition_id": "1500",
       "stock": 2
-    },
-    {
-      "id": "GMGS6SWN6G4NX27JJNDPPPLS",
-      "name": "1988-1991 WIX 33321 Fuel Filter w/ Bracket NOS Dodge Dakota Ramcharger 3.9L 5.2L",
-      "price": 15.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8a97326b26293e96d4e7201063c42294b0e8df27/original.jpeg",
-      "url": "https://square.link/u/z5vD43Sj",
-      "category": "filters",
-      "checkout": true,
-      "variation_id": "K7CI52PLHKM2IIZXBR5TF6LD",
-      "part_numbers": [
-        "33321"
-      ],
-      "interchange": [
-        "NAPA 3321"
-      ],
-      "vehicles": [
-        "1988\u20131991 Dodge Dakota",
-        "1988\u20131991 Dodge Ramcharger",
-        "1988\u20131993 Dodge"
-      ],
-      "fitment_source": "ebay_listing+title",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "33321"
-        ],
-        "interchange": [
-          "NAPA 3321"
-        ],
-        "vehicles": [
-          {
-            "year_from": 1988,
-            "year_to": 1993,
-            "make": "Dodge",
-            "model": "",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1988,
-            "year_to": 1991,
-            "make": "Dodge",
-            "model": "Dakota",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          },
-          {
-            "year_from": 1988,
-            "year_to": 1991,
-            "make": "Dodge",
-            "model": "Ramcharger",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1988\u20131991 Dodge Dakota",
-          "1988\u20131991 Dodge Ramcharger",
-          "1988\u20131993 Dodge"
-        ],
-        "raw_compat_rows": 4,
-        "source": "ebay_listing+title",
-        "confidence": "high",
-        "ebay_item_id": "920262835883",
-        "type": "Fuel Filter",
-        "brand": "WIX",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Fuel Filters",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "1988-1991 WIX 33321 Fuel Filter w/ Bracket NOS Dodge Dakota Ramcharger 3.9L 5.2L"
-      },
-      "vehicle_count_raw": 4,
-      "ebay_item_id": "920262835883",
-      "ebay_type": "Fuel Filter",
-      "ebay_brand": "WIX",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Fuel Filters",
-      "images": [
-        "../assets/pdp-gallery/GMGS6SWN6G4NX27JJNDPPPLS/02.webp",
-        "../assets/pdp-gallery/GMGS6SWN6G4NX27JJNDPPPLS/03.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1
     },
     {
       "id": "XFE7EJAA5HJDSTRC3YLKNQV6",
@@ -131171,54 +131082,6 @@
       "vehicles": []
     },
     {
-      "id": "562QJA5TLFZA5IWUHWJDAQHN",
-      "name": "AT&T CL2909 White Corded Telephone with Speakerphone, Caller ID & Call Waiting",
-      "price": 19.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/566e94f1e075e6241d9abe136c7ef52bd26041de/original.jpeg",
-      "url": "https://square.link/u/SpE3yrQp",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "4THY4YXHNACSE3JEHR3FX3HM",
-      "part_numbers": [
-        "CL2909"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "medium",
-      "fitment": {
-        "part_numbers": [
-          "CL2909"
-        ],
-        "interchange": [],
-        "vehicles": [],
-        "vehicle_labels": [],
-        "raw_compat_rows": 0,
-        "source": "ebay_listing",
-        "confidence": "medium",
-        "ebay_item_id": "920266248406",
-        "type": "Corded Telephone",
-        "brand": "AT&T",
-        "ebay_category": "Consumer Electronics:Home Telephones & Accessories:Corded Telephones",
-        "ebay_category_id": "41373",
-        "fetched": true,
-        "fetch_title": "AT&T CL2909 White Corded Telephone with Speakerphone, Caller ID & Call Waiting"
-      },
-      "vehicle_count_raw": 0,
-      "ebay_item_id": "920266248406",
-      "ebay_type": "Corded Telephone",
-      "ebay_brand": "AT&T",
-      "ebay_category": "Consumer Electronics:Home Telephones & Accessories:Corded Telephones",
-      "images": [
-        "../assets/pdp-gallery/562QJA5TLFZA5IWUHWJDAQHN/02.webp",
-        "../assets/pdp-gallery/562QJA5TLFZA5IWUHWJDAQHN/03.webp",
-        "../assets/pdp-gallery/562QJA5TLFZA5IWUHWJDAQHN/04.webp",
-        "../assets/pdp-gallery/562QJA5TLFZA5IWUHWJDAQHN/05.webp"
-      ],
-      "condition_id": "3000",
-      "stock": 1,
-      "interchange": [],
-      "vehicles": []
-    },
-    {
       "id": "F2WXPYAH536YKTKJDFH4BLI5",
       "name": "B&M Unimatic Shifter Cable Bracket Chrysler Torqueflite A727 A904 A999",
       "price": 17.99,
@@ -206426,5 +206289,5 @@
       "vehicles": []
     }
   ],
-  "fitment_built": "2026-12-25T14:34:42Z"
+  "fitment_built": "2026-12-26T14:34:17Z"
 }
