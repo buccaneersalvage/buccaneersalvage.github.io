@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26T14:34:17Z",
+  "updated": "2026-12-27T14:34:22Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1295,
+  "count": 1296,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -47755,171 +47755,6 @@
         "../assets/pdp-gallery/MQTDIDRUEAVPI4LGZ5YVFIRW/05.webp",
         "../assets/pdp-gallery/MQTDIDRUEAVPI4LGZ5YVFIRW/06.webp",
         "../assets/pdp-gallery/MQTDIDRUEAVPI4LGZ5YVFIRW/07.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1
-    },
-    {
-      "id": "R3SVLQZTYXRWFOR2PFHBON6X",
-      "name": "WIX 46077 Air Filter NOS 87-02 Jeep Cherokee Dodge Ram 1500 Comanche Wagoneer",
-      "price": 13.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2162e7afb5ad843fdb8953e9bb86dcad8470a594/original.jpeg",
-      "url": "https://square.link/u/Z6NB0IE4",
-      "category": "filters",
-      "checkout": true,
-      "variation_id": "KKLSGPCQVA4VPVXY7H25QKRU",
-      "part_numbers": [
-        "46077"
-      ],
-      "interchange": [
-        "WIX-46077",
-        "FleetFilter AF26007"
-      ],
-      "vehicles": [
-        "1987\u20132001 Jeep Cherokee",
-        "1997\u20132012 Dodge Dakota",
-        "1998\u20132003 Dodge Durango",
-        "2002 Dodge Ram 1500",
-        "2000\u20132001 Dodge Ram 2500",
-        "1987\u20131992 Jeep Comanche",
-        "1987\u20131990 Jeep Wagoneer",
-        "2006\u20132009 Mitsubishi Raider",
-        "2011 Ram Dakota"
-      ],
-      "fitment_source": "ebay_listing",
-      "fitment_confidence": "high",
-      "fitment": {
-        "part_numbers": [
-          "46077"
-        ],
-        "interchange": [
-          "WIX-46077",
-          "FleetFilter AF26007"
-        ],
-        "vehicles": [
-          {
-            "year_from": 1997,
-            "year_to": 2012,
-            "make": "Dodge",
-            "model": "Dakota",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1998,
-            "year_to": 2003,
-            "make": "Dodge",
-            "model": "Durango",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2002,
-            "year_to": 2002,
-            "make": "Dodge",
-            "model": "Ram 1500",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2000,
-            "year_to": 2001,
-            "make": "Dodge",
-            "model": "Ram 2500",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1987,
-            "year_to": 2001,
-            "make": "Jeep",
-            "model": "Cherokee",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1987,
-            "year_to": 1992,
-            "make": "Jeep",
-            "model": "Comanche",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 1987,
-            "year_to": 1990,
-            "make": "Jeep",
-            "model": "Wagoneer",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2006,
-            "year_to": 2009,
-            "make": "Mitsubishi",
-            "model": "Raider",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          },
-          {
-            "year_from": 2011,
-            "year_to": 2011,
-            "make": "Ram",
-            "model": "Dakota",
-            "notes": "",
-            "source": "ebay_compat",
-            "confidence": "high",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1987\u20132001 Jeep Cherokee",
-          "1997\u20132012 Dodge Dakota",
-          "1998\u20132003 Dodge Durango",
-          "2002 Dodge Ram 1500",
-          "2000\u20132001 Dodge Ram 2500",
-          "1987\u20131992 Jeep Comanche",
-          "1987\u20131990 Jeep Wagoneer",
-          "2006\u20132009 Mitsubishi Raider",
-          "2011 Ram Dakota"
-        ],
-        "raw_compat_rows": 662,
-        "source": "ebay_listing",
-        "confidence": "high",
-        "ebay_item_id": "398320816618",
-        "type": "Air Filter",
-        "brand": "WIX",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Air Filters",
-        "ebay_category_id": "",
-        "fetched": true,
-        "fetch_title": "WIX 46077 Air Filter NOS 87-02 Jeep Cherokee Dodge Ram 1500 Comanche Wagoneer"
-      },
-      "vehicle_count_raw": 662,
-      "ebay_item_id": "398320816618",
-      "ebay_type": "Air Filter",
-      "ebay_brand": "WIX",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Air & Fuel Delivery:Air Filters",
-      "images": [
-        "../assets/pdp-gallery/R3SVLQZTYXRWFOR2PFHBON6X/02.webp",
-        "../assets/pdp-gallery/R3SVLQZTYXRWFOR2PFHBON6X/03.webp",
-        "../assets/pdp-gallery/R3SVLQZTYXRWFOR2PFHBON6X/04.webp",
-        "../assets/pdp-gallery/R3SVLQZTYXRWFOR2PFHBON6X/05.webp"
       ],
       "condition_id": "1500",
       "stock": 1
@@ -160472,10 +160307,10 @@
     },
     {
       "id": "US7GIXPBWBWFTXGCKJLFLT4V",
-      "name": "GM 3989348 Valve Cover Grommet NOS Genuine General Motors OEM Sold Each",
-      "price": 15.99,
+      "name": "GM 3989348 Valve Cover Grommet NOS Genuine OEM - ONE (1) Single Grommet Only",
+      "price": 13.99,
       "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/267c7c14ab12eca469027270133e22c0bd544681/original.jpeg",
-      "url": "https://square.link/u/Du3mFHNy",
+      "url": "https://square.link/u/V0d5099s",
       "category": "other",
       "checkout": true,
       "variation_id": "4I2Y4KOJOHYKJEFB7XXKSLKK",
@@ -160516,7 +160351,7 @@
         "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engines & Engine Parts:Valvetrain Components:Rocker & Valve Covers",
         "ebay_category_id": "33627",
         "fetched": true,
-        "fetch_title": "GM 3989348 Valve Cover Grommet NOS Genuine General Motors OEM Sold Each"
+        "fetch_title": "GM 3989348 Valve Cover Grommet NOS Genuine OEM - ONE (1) Single Grommet Only"
       },
       "vehicle_count_raw": 1,
       "ebay_item_id": "920245923039",
@@ -200852,6 +200687,57 @@
       "vehicles": []
     },
     {
+      "id": "7OMMONVRWZPVD2YJSO5NU3EC",
+      "name": "Troy-Bilt 42010 24\" 8HP 2-Stage Gas Snow Blower + Spare Tecumseh Engine & Carb",
+      "price": 199.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/31e1f0b06286b6d3e8887e5a85b41673b496bd10/original.jpeg",
+      "url": "https://square.link/u/GJoYc8qK",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "GVH5RQEWHSGHTWO26FFUMHZN",
+      "ebay_item_id": "920295636740",
+      "condition_id": "7000",
+      "stock": 1,
+      "pickup_only": true,
+      "part_numbers": [
+        "42010"
+      ],
+      "interchange": [],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Two-Stage",
+      "ebay_brand": "Troy-Bilt",
+      "ebay_category": "Home & Garden:Yard, Garden & Outdoor Living:Outdoor Power Equipment:Snow Blowers",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [
+          "42010"
+        ],
+        "interchange": [],
+        "vehicles": [],
+        "vehicle_labels": [],
+        "raw_compat_rows": 0,
+        "source": "ebay_listing",
+        "confidence": "medium",
+        "ebay_item_id": "920295636740",
+        "type": "Two-Stage",
+        "brand": "Troy-Bilt",
+        "ebay_category": "Home & Garden:Yard, Garden & Outdoor Living:Outdoor Power Equipment:Snow Blowers",
+        "ebay_category_id": "42230",
+        "fetched": true,
+        "fetch_title": "Troy-Bilt 42010 24\" 8HP 2-Stage Gas Snow Blower + Spare Tecumseh Engine & Carb"
+      },
+      "images": [
+        "../assets/pdp-gallery/7OMMONVRWZPVD2YJSO5NU3EC/02.webp",
+        "../assets/pdp-gallery/7OMMONVRWZPVD2YJSO5NU3EC/03.webp",
+        "../assets/pdp-gallery/7OMMONVRWZPVD2YJSO5NU3EC/04.webp",
+        "../assets/pdp-gallery/7OMMONVRWZPVD2YJSO5NU3EC/05.webp",
+        "../assets/pdp-gallery/7OMMONVRWZPVD2YJSO5NU3EC/06.webp",
+        "../assets/pdp-gallery/7OMMONVRWZPVD2YJSO5NU3EC/07.webp"
+      ]
+    },
+    {
       "id": "BP3WAE6OTPH4X5HN7URTIPKZ",
       "name": "TRQ Front Rear Sway Bar End Links Set 95-07 Taurus Sable NOS",
       "price": 39.99,
@@ -204123,6 +204009,51 @@
       "vehicles": []
     },
     {
+      "id": "KQPJX7UBMEI4JXCXNSMZ6SK6",
+      "name": "Vintage Copper Switch Plate NOS Covers Lot of 6 Hammered Outlet Edmar Angelo",
+      "price": 34.99,
+      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77106a145bba6094f177d04ef20f53ee8a97f215/original.jpeg",
+      "url": "https://square.link/u/Uj7Csacs",
+      "category": "other",
+      "checkout": true,
+      "variation_id": "KLJFBSENRZ7ZZ523Q5HX5RBH",
+      "ebay_item_id": "920295446011",
+      "stock": 1,
+      "part_numbers": [],
+      "interchange": [],
+      "vehicles": [],
+      "vehicle_count_raw": 0,
+      "ebay_type": "Wall Plate",
+      "ebay_brand": "Edmar Creations",
+      "ebay_category": "Antiques:Architectural & Garden:Hardware:Switch Plates & Outlet Covers",
+      "fitment_source": "ebay_listing",
+      "fitment_confidence": "medium",
+      "fitment": {
+        "part_numbers": [],
+        "interchange": [],
+        "vehicles": [],
+        "vehicle_labels": [],
+        "raw_compat_rows": 0,
+        "source": "ebay_listing",
+        "confidence": "medium",
+        "ebay_item_id": "920295446011",
+        "type": "Wall Plate",
+        "brand": "Edmar Creations",
+        "ebay_category": "Antiques:Architectural & Garden:Hardware:Switch Plates & Outlet Covers",
+        "ebay_category_id": "162932",
+        "fetched": true,
+        "fetch_title": "Vintage Copper Switch Plate NOS Covers Lot of 6 Hammered Outlet Edmar Angelo"
+      },
+      "images": [
+        "../assets/pdp-gallery/KQPJX7UBMEI4JXCXNSMZ6SK6/02.webp",
+        "../assets/pdp-gallery/KQPJX7UBMEI4JXCXNSMZ6SK6/03.webp",
+        "../assets/pdp-gallery/KQPJX7UBMEI4JXCXNSMZ6SK6/04.webp",
+        "../assets/pdp-gallery/KQPJX7UBMEI4JXCXNSMZ6SK6/05.webp",
+        "../assets/pdp-gallery/KQPJX7UBMEI4JXCXNSMZ6SK6/06.webp",
+        "../assets/pdp-gallery/KQPJX7UBMEI4JXCXNSMZ6SK6/07.webp"
+      ]
+    },
+    {
       "id": "GQ4BXKCZB6AIQMCPFOQ2ZU6C",
       "name": "Vintage Darra-James Toolkraft 350 Drill Press Motor Mount Pivot Plate Used",
       "price": 21.99,
@@ -206289,5 +206220,5 @@
       "vehicles": []
     }
   ],
-  "fitment_built": "2026-12-26T14:34:17Z"
+  "fitment_built": "2026-12-27T14:34:22Z"
 }
