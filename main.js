@@ -98,7 +98,7 @@
   const MAX_QTY = 20;
   const MAX_LINES = 30;
   const CHECKOUT_API = "https://buc-square-checkout.jollyroger1480.workers.dev/checkout";
-  const SLUGS_URL = "/assets/pdp-slugs.json?v=5d45b74ce9"; // keep in sync with store.js (test_pdp_slugs)
+  const SLUGS_URL = "/assets/pdp-slugs.json?v=e1880ac8cf"; // keep in sync with store.js (test_pdp_slugs)
   let pdpSlugs = Object.create(null);
   // Published shipping rates (Square id -> dollars, null = no known rate). A cart saved
   // before an item lost its rate must not check out with no shipping.
@@ -658,7 +658,7 @@
     if (!wanted.length) return;
     let cat;
     try {
-      const res = await fetch("/assets/store-catalog.json?v=ea1c51d3b4", { credentials: "same-origin" });
+      const res = await fetch("/assets/store-catalog.json?v=b6a0bf136e", { credentials: "same-origin" });
       cat = await res.json();
     } catch (_) {
       return;
