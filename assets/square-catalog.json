@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-29T14:34:03Z",
+  "updated": "2026-12-30T18:02:57Z",
   "store": "https://buccaneersalvage.square.site/",
-  "count": 1290,
+  "count": 1289,
   "items": [
     {
       "id": "2J3FOCGYVJXELIPUTCWH3MQ4",
@@ -119103,68 +119103,6 @@
       "interchange": []
     },
     {
-      "id": "YDRXEGU437ELFX6H5GGAHBOI",
-      "name": "1982-1984 General Motors NOS 1616825 Temp Sender Cadillac Commercial 6.0L OEM",
-      "price": 12.99,
-      "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/04e029952e9f7ba519a994c6720b38786367ffec/original.jpeg",
-      "url": "https://square.link/u/TDaiVkOd",
-      "category": "other",
-      "checkout": true,
-      "variation_id": "HEIOQPSYGKA4PABHT3CW32BX",
-      "part_numbers": [
-        "1616825"
-      ],
-      "vehicles": [
-        "1982\u20131984 Cadillac Commercial Chassis"
-      ],
-      "fitment_source": "ebay_listing+title",
-      "fitment_confidence": "medium",
-      "fitment": {
-        "part_numbers": [
-          "1616825"
-        ],
-        "interchange": [],
-        "vehicles": [
-          {
-            "year_from": 1982,
-            "year_to": 1984,
-            "make": "Cadillac",
-            "model": "Commercial Chassis",
-            "notes": "",
-            "source": "title",
-            "confidence": "low",
-            "trim_count": null
-          }
-        ],
-        "vehicle_labels": [
-          "1982\u20131984 Cadillac Commercial Chassis"
-        ],
-        "raw_compat_rows": 1,
-        "source": "ebay_listing+title",
-        "confidence": "medium",
-        "ebay_item_id": "920248630587",
-        "type": "Sender, Temperature",
-        "brand": "General Motors",
-        "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engine Cooling Components:Temperature Sensors",
-        "ebay_category_id": "262123",
-        "fetched": true,
-        "fetch_title": "1982-1984 General Motors NOS 1616825 Temp Sender Cadillac Commercial 6.0L OEM"
-      },
-      "vehicle_count_raw": 1,
-      "ebay_item_id": "920248630587",
-      "ebay_type": "Sender, Temperature",
-      "ebay_brand": "General Motors",
-      "ebay_category": "eBay Motors:Parts & Accessories:Car & Truck Parts & Accessories:Engine Cooling Components:Temperature Sensors",
-      "images": [
-        "../assets/pdp-gallery/YDRXEGU437ELFX6H5GGAHBOI/02.webp",
-        "../assets/pdp-gallery/YDRXEGU437ELFX6H5GGAHBOI/03.webp",
-        "../assets/pdp-gallery/YDRXEGU437ELFX6H5GGAHBOI/04.webp"
-      ],
-      "condition_id": "1500",
-      "stock": 1,
-      "interchange": []
-    },
-    {
       "id": "KMOFOKITRJGHVED7VLH576T7",
       "name": "1982-1986 KEM E315 Ignition Module LX-217 Ford Escort EXP Mercury Lynx LN7 NOS",
       "price": 32.99,
@@ -164952,7 +164890,7 @@
         "../assets/pdp-gallery/CZIL634ZEYPSWJ5HXAFPYBWV/05.webp"
       ],
       "condition_id": "1500",
-      "stock": 2
+      "stock": 1
     },
     {
       "id": "GJ74UGLVEPGII2CLCHWYHVR5",
@@ -204963,5 +204901,5 @@
       "ebay_brand": ""
     }
   ],
-  "fitment_built": "2026-12-29T14:34:03Z"
+  "fitment_built": "2026-12-30T18:02:57Z"
 }
